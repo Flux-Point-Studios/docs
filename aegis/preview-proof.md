@@ -6,8 +6,9 @@ description: The next generation of the Sovereign Book on Cardano preview. Its l
 
 Every transaction below landed on Cardano preview, with test ADA and test tokens. The next generation
 of the Book launched there on 2026-11-18. The sales landed on 2026-11-18 to 2026-11-20, the
-settlements on 2026-11-21 and 2026-11-22, and a governed table change on 2026-11-23. Each hash opens
-that transaction on Cexplorer.
+settlements on 2026-11-21 and 2026-11-22, and a governed table change on 2026-11-23. Cover on the
+event slot that change added was sold on 2026-11-24 and claimed on 2026-11-26. Each hash opens that
+transaction on Cexplorer.
 
 The generation runs two instances. The ADA instance sells cover paid in tADA. The USDCx instance
 sells cover paid in preview USDCx, and its offers can also hold Liqwid qUSDCx receipts as backing.
@@ -19,20 +20,20 @@ Prices are in USD.
 |-------------|-------|
 | Both instances launched, with every applied script hash rebuilt and matched to its reference script on chain | Proven |
 | Sale on the ADA instance at the 20 tADA minimum premium | Proven, four times |
-| Sale on the USDCx instance at the 10 USDCx minimum premium | Proven, five times |
+| Sale on the USDCx instance at the 10 USDCx minimum premium | Proven, six times |
 | Treasury share paid in the transaction's treasury donation field | Proven on every sale that runs alone |
 | Buyer cancel with a 90% premium refund | Proven, three times |
 | Offer owner cancel | Proven, once |
-| A sale whose leg is backed partly by Liqwid qUSDCx receipts | Proven, five times |
+| A sale whose leg is backed partly by Liqwid qUSDCx receipts | Proven, six times |
 | A sale paid entirely in USDCx, with no net change to the buyer's ADA | Proven, twice, the second spending the tank the first one left |
 | A FluidTokens loan and its cover opened in one transaction | Proven, once |
-| Cover on a FluidTokens liquidation event, paid by a Claim after the protocol's own liquidation | Proven, once: 30 tADA paid |
+| Cover on a FluidTokens liquidation event, paid by a Claim after the protocol's own liquidation | Proven, twice: 30 tADA paid on the first event slot, and 17 USDCx of cover paid on the second |
 | Expire of a cover whose term ended with no event | Proven, once: 25 tADA returned |
 | A row added to the USDCx instance's asset table through proposal and enact | Proven, once |
 | Claim on a price feed | Open. No price Claim has run on this generation |
-| Claim paid in qUSDCx receipts | Open |
+| Claim paid in qUSDCx receipts | Proven, once: 12.75 USDCx and 244,286,630 qUSDCx |
 | Expire of the open sales | Due from 2026-11-27, see [The sales](#the-sales) |
-| Cover sold on the second event slot | Scheduled: a loan bound to the slot, a sale on it, the loan's liquidation and the Claim |
+| Cover sold on the second event slot | Proven, once: a loan bound to the slot, a sale on it, the loan's liquidation and the Claim, see [Cover on the second event slot](#cover-on-the-second-event-slot) |
 
 ## Launch
 
@@ -85,6 +86,7 @@ instances.
 | 8 | [5c368c492c31cf7d88f85fd27cff6666e857299781d11998993332f7d44f244b](https://preview.cexplorer.io/tx/5c368c492c31cf7d88f85fd27cff6666e857299781d11998993332f7d44f244b) | 4874443 | USDCx | ADA/USD | 36 USDCx | 10 USDCx | 0.125 | 2026-11-20 02:59:41 | 2026-11-27 02:59:41 | Open. Paid in USDCx only |
 | 9 | [8619d1a5fd55a65e54855f4d593732cc5a6912984fe9081aa8b8523d9ea5bf2c](https://preview.cexplorer.io/tx/8619d1a5fd55a65e54855f4d593732cc5a6912984fe9081aa8b8523d9ea5bf2c) | 4874556 | USDCx | USDT/USD | 50 USDCx | 10 USDCx | 0.90 | 2026-11-20 03:40:17 | 2026-11-27 03:40:17 | Buyer cancel |
 | 10 | [ec59f865247380193e18f097a73fe33840d8369f9a992d3572437ce795bd1b4f](https://preview.cexplorer.io/tx/ec59f865247380193e18f097a73fe33840d8369f9a992d3572437ce795bd1b4f) | 4874853 | USDCx | ADA/USD | 36 USDCx | 10 USDCx | 0.125 | 2026-11-20 05:38:13 | 2026-11-27 05:38:13 | Open. Paid in USDCx only |
+| 11 | [45f2c12b04d48d56d61c8d1941ee6423c38dbfd45af8f22f8ca7df6edc07643f](https://preview.cexplorer.io/tx/45f2c12b04d48d56d61c8d1941ee6423c38dbfd45af8f22f8ca7df6edc07643f) | 4890316 | USDCx | FluidTokens event, second slot | 17 USDCx | 10 USDCx | 0.5 | 2026-11-24 21:18:27 | 2026-12-01 21:18:27 | Claimed |
 
 Each premium is the instance's minimum except sale 7's 16.5 USDCx. These are test sheets chosen to
 exercise the path, and they are no guide to market pricing. An open sale can be expired 48 hours
@@ -201,13 +203,59 @@ A second event slot was added to the USDCx instance's asset table on 2026-11-23.
 | Offer on the new row | [506f60968c4518e544538c3da12fb16815630b3aa1c3001d44a550afb19d7c6a](https://preview.cexplorer.io/tx/506f60968c4518e544538c3da12fb16815630b3aa1c3001d44a550afb19d7c6a) | 4886960 | 21:10:05 | 15 tADA, 4 USDCx and 1,000,000,000 qUSDCx on the new slot's feed |
 
 The new row is an event row that accepts qUSDCx receipts as backing. No new generation was needed to
-add it. A loan bound to the slot, a sale on it, the loan's liquidation and the Claim are scheduled
-next.
+add it. The first cover on it is in [Cover on the second event slot](#cover-on-the-second-event-slot).
+
+## Cover on the second event slot
+
+The second slot, policy
+[`8b0ecc2d…`](https://preview.cexplorer.io/policy/8b0ecc2d957eb5321c40603627a32e93bdbbb086f0aa9429acfa0501),
+ran a cover through to its Claim between 2026-11-24 and 2026-11-26. A FluidTokens V4 loan was bound
+to the slot, the borrower bought cover on it from the USDCx instance, the lender liquidated the loan,
+and a Claim paid the cover from a leg backed partly by qUSDCx receipts.
+
+| Step | Tx | Height | Time (UTC) | Detail |
+|------|----|--------|------------|--------|
+| Loan | [066fd7a13c36c12b7ccb671948072b969ac1d42a3756cd7108a4d5f36d14271d](https://preview.cexplorer.io/tx/066fd7a13c36c12b7ccb671948072b969ac1d42a3756cd7108a4d5f36d14271d) | 4890152 | 2026-11-24 20:09:47 | Output 1 holds 400 tADA of collateral. The lending pool's output went from 170 tADA to 10 tADA, so the loan drew 160 tADA |
+| First slot reading | [d99f07fe2958852a53f6f31a438c073a725a7755c5e5c68ad0a0866d064c0c07](https://preview.cexplorer.io/tx/d99f07fe2958852a53f6f31a438c073a725a7755c5e5c68ad0a0866d064c0c07) | 4890180 | 2026-11-24 20:19:02 | Output 1: the slot reads 1.0, and the metadata names the loan's output |
+| Offer | [216cd0e2c7a71a5d87c019b0146adfb34ce16c50a814be01031e7c2d2ba02483](https://preview.cexplorer.io/tx/216cd0e2c7a71a5d87c019b0146adfb34ce16c50a814be01031e7c2d2ba02483) | 4890240 | 2026-11-24 20:44:42 | 15 tADA, 5 USDCx and 1,000,000,000 qUSDCx on the slot's feed |
+| Cover, 7 days | [45f2c12b04d48d56d61c8d1941ee6423c38dbfd45af8f22f8ca7df6edc07643f](https://preview.cexplorer.io/tx/45f2c12b04d48d56d61c8d1941ee6423c38dbfd45af8f22f8ca7df6edc07643f) | 4890316 | 2026-11-24 21:15:28 | Sale 11, 17 USDCx |
+| Liquidation | [0e1486e95290334a1f019c6b9e8104b57483023358e52f6a6ff2fb86d63e5aa1](https://preview.cexplorer.io/tx/0e1486e95290334a1f019c6b9e8104b57483023358e52f6a6ff2fb86d63e5aa1) | 4895524 | 2026-11-26 05:41:45 | The lender takes the 400 tADA collateral against a debt of 200.017557 tADA and burns the loan token |
+| Event reading | [f2155de8d44293b785fd52676f14340ea546e80c995c929e244be5d0b99081c4](https://preview.cexplorer.io/tx/f2155de8d44293b785fd52676f14340ea546e80c995c929e244be5d0b99081c4) | 4895653 | 2026-11-26 06:26:14 | Output 1: the slot reads 0.1, with the event time 05:41:45 |
+| Claim of sale 11 | [3d4708fddc61cd228a1679640ed914d8fd52cc965eb6c1f7b491f16d0a898b97](https://preview.cexplorer.io/tx/3d4708fddc61cd228a1679640ed914d8fd52cc965eb6c1f7b491f16d0a898b97) | 4895656 | 2026-11-26 06:27:30 | 12.75 USDCx and 244,286,630 qUSDCx paid to the borrower |
+
+**The sale.** Sale 11 sold 17 USDCx of cover at a strike of 0.5 on the second slot, for the 10 USDCx
+minimum premium and a 7-day term. Its one leg came from offer
+[216cd0e2c7a71a5d87c019b0146adfb34ce16c50a814be01031e7c2d2ba02483](https://preview.cexplorer.io/tx/216cd0e2c7a71a5d87c019b0146adfb34ce16c50a814be01031e7c2d2ba02483)
+output 0, and the leg's datum names that output. The leg holds 12.75 USDCx and 244,286,630 qUSDCx,
+so the receipts back the other 4.25 USDCx of coverage. The buyer's key is the borrower's key. The
+sale paid 0.2 USDCx to the protocol address and 0.347814 tADA in the treasury donation field, and it
+read the slot at 1.0 from
+[81853c3035d6edf9b455ac4b7a6da1b906a8b7de47854b90d28dd0f2e5c4f943](https://preview.cexplorer.io/tx/81853c3035d6edf9b455ac4b7a6da1b906a8b7de47854b90d28dd0f2e5c4f943)
+output 1, published at 21:09:41.
+
+**The liquidation.** By 2026-11-26 the loan's debt had grown to 200.017557 tADA, just over half of
+its 400 tADA collateral. The lender liquidated it through FluidTokens at 05:41:45, inside the cover's term.
+
+**Why the Claim came 46 minutes later.** The Aegis API acts on a FluidTokens spend only once it is
+120 blocks deep, so a rollback cannot leave a slot reporting a liquidation that is no longer on
+chain. The publisher then flips the slot. The liquidation landed at height 4895524 and the reading
+at 4895653, 129 blocks later. The reading named the loan in its metadata and set the slot to 0.1,
+with the liquidation's own time as the event time. The Claim landed 76 seconds after the reading.
+
+**The Claim.** It spent the position at
+[45f2c12b04d48d56d61c8d1941ee6423c38dbfd45af8f22f8ca7df6edc07643f](https://preview.cexplorer.io/tx/45f2c12b04d48d56d61c8d1941ee6423c38dbfd45af8f22f8ca7df6edc07643f)
+outputs 1 and 2, read the slot from
+[f2155de8d44293b785fd52676f14340ea546e80c995c929e244be5d0b99081c4](https://preview.cexplorer.io/tx/f2155de8d44293b785fd52676f14340ea546e80c995c929e244be5d0b99081c4)
+output 1 and burned the position's markers. All 5 of its script executions passed. As with the first
+Claim, the payout went to the insured key's address with no stake part,
+`addr_test1vrt5s2zk3q68m2xhf6hm5vq9h5u2jzf4wxd963a5rxkd90c858cjf`:
+12.75 USDCx, 244,286,630 qUSDCx and 4.001305 tADA, which is the ADA of the two spent outputs less
+the 0.761445 tADA network fee. It is the first Claim on this generation to pay out qUSDCx receipts.
 
 ## What this does not prove
 
 This is preview, with test ADA, test tokens and an unaudited generation, which will be audited at its code
-freeze. One Claim has run, on a FluidTokens liquidation event. No price feed has triggered a Claim on
-this generation, and no Claim has paid in qUSDCx receipts. The sales still open can be
+freeze. Two Claims have run, both on FluidTokens liquidation events. No price feed has triggered a
+Claim on this generation. The sales still open can be
 settled from 2026-11-27. The Babel-fee tank is our deployment of FluidTokens' Aquarium validators with its own
 oracle, and that combination has had no independent review.
