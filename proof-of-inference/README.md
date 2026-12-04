@@ -2,7 +2,7 @@
 
 **Orynq** is Flux Point Studios' verifiable-AI stack. It produces cryptographic proof that AI systems did what they claimed — signed receipts for AI behavior, threshold-certified by the [Materios blockchain](../materios/README.md) and immutably anchored to Cardano L1.
 
-> **Orynq supersedes Proof-of-Inference (PoI).** The earlier $AGENT-denominated PoI protocol — job fees in $AGENT, staker fee-shares, inference-pool bonds, and PoI governance — is retired and will not ship. $AGENT itself is being consolidated into cMATRA under the [cMATRA Token Merger](../materios/cmatra-token-merger/README.md). On Materios, Orynq services are paid as ordinary network fees (MATRA / MOTRA capacity), and network security is compensated with validator and attestor block rewards — see the [PoI Litepaper (Legacy)](litepaper.md) page for the full mapping.
+> **Orynq supersedes Proof-of-Inference (PoI).** The earlier $AGENT-denominated PoI protocol — job fees in $AGENT, staker fee-shares, inference-pool bonds, and PoI governance — is retired and will not ship. $AGENT itself was consolidated into cMATRA under the [cMATRA Token Merger](../materios/cmatra-token-merger/README.md). On Materios, Orynq services are paid as ordinary network fees (MOTRA capacity), and network security will be compensated with validator and attestor rewards in cMATRA — see the [PoI Litepaper (Legacy)](litepaper.md) page for the full mapping.
 
 ## Overview
 

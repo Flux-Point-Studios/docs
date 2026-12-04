@@ -13,7 +13,7 @@ Cardano L1 provides strong finality guarantees, but anchoring every individual A
 - **Batching**: Thousands of PoI receipts are collected, Merkle-hashed, and the root is periodically anchored to Cardano L1.
 - **Dedicated throughput**: 6-second block times with lightweight blocks optimized for receipt and blob data.
 - **Threshold attestation**: A committee of independent attesters must reach quorum before any batch is considered certified.
-- **Dual-token economics**: MATRA (transferable, stakeable) and MOTRA (non-transferable capacity token with generation and decay) provide a fee model that doesn't require users to hold volatile assets.
+- **Capacity-based fees**: fees are paid in MOTRA, a non-transferable capacity token with generation and decay, so using the chain never spends the network token. The network token, cMATRA, lives on Cardano and is planned to generate MOTRA ([FAQ Q49](cmatra-token-merger/faq.md#49-how-will-cmatra-generate-motra)).
 
 ## Architecture
 
@@ -48,8 +48,9 @@ Materios Chain          Cardano L1
 
 | Token | Type | Purpose |
 |-------|------|---------|
-| **MATRA** | Transferable (6 decimals) | Staking, governance, transfers |
-| **MOTRA** | Non-transferable | Capacity/fee token. Generated proportionally to MATRA balance, decays per block. Used to pay transaction fees without spending MATRA. |
+| **cMATRA** | Cardano native token (6 decimals) | The network token. Validator, delegator and attestor rewards are denominated in it; planned to generate MOTRA and to vote in Cardano governance contracts. |
+| **MATRA** | Chain-native balance (6 decimals) | The chain's internal balance. On mainnet, a fixed amount under one MATRA, held by the chain's own accounts for deposits; nothing is minted after genesis and no signed call moves it. On preprod, test MATRA from the faucet. |
+| **MOTRA** | Non-transferable (15 decimals) | Capacity/fee token. Generated per block from an account's MATRA balance today, planned from registered cMATRA; decays per block. Pays transaction fees. |
 
 ### On-Chain Pallets
 
@@ -57,7 +58,7 @@ Materios Chain          Cardano L1
 |--------|----------|
 | `OrinqReceipts` | PoI receipt storage, status tracking, content-based queries |
 | `Motra` | MOTRA generation, decay, fee estimation, congestion pricing |
-| `Balances` | MATRA transfers and account management |
+| `Balances` | MATRA balances, deposits, and (on preprod) transfers |
 | `Grandpa` | BFT finality (standard Substrate) |
 | `Aura` | Block authoring schedule (standard Substrate) |
 | `Sudo` | Governance (2-of-3 multisig, transitioning to Cardano governance contracts) |
@@ -68,7 +69,7 @@ Materios Chain          Cardano L1
 
 ### Preprod (active)
 
-> **🧪 Preprod is a public testnet, not mainnet.** Native token on this network is **tMATRA** — testnet tokens with no economic value. Operating a node here is for testing, demonstrating uptime, and previewing mainnet workflows; it is not a revenue stream. Mainnet (with real MATRA + economic rewards) launches per the [Mainnet Roadmap](mainnet-roadmap.md).
+> **🧪 Preprod is a public testnet.** Native token on this network is **tMATRA** — testnet tokens with no economic value. Operating a node here is for testing, demonstrating uptime, and previewing mainnet workflows; it is not a revenue stream. Mainnet, with rewards paid in cMATRA on Cardano, launches per the [Mainnet Roadmap](mainnet-roadmap.md).
 
 - **Chain**: `materios_preprod_v6` (`system_chain` reports `Materios Preprod v6`)
 - **Runtime version**: spec **235**, transaction version **4**

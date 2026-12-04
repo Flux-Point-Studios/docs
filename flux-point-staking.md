@@ -1,9 +1,8 @@
 ---
 description: >-
-  The legacy AGENT & SHARDS staking program has concluded. Unstake, claim, and
-  trade eligible legacy assets for cMATRA — the Cardano-side form of MATRA, the
-  network token of the Materios blockchain — before the redemption window
-  closes on December 4, 2026.
+  The legacy AGENT & SHARDS staking program has concluded. Eligible legacy
+  assets could be traded for cMATRA, the network token of the Materios
+  blockchain, until the redemption window closed on December 4, 2026.
 ---
 
 # Flux Point Staking (Program Concluded)
@@ -14,23 +13,19 @@ description: >-
 
 ## What to do now
 
-If you still have AGENT, SHARDS, or NFTs in a legacy staking position:
+If you still have AGENT, SHARDS, or NFTs in a legacy staking position, withdraw your staked assets (and any final claimed rewards) through the staking dApp at [fluxpoint.ada-anvil.io](https://fluxpoint.ada-anvil.io/en/) so they return to a wallet you control.
 
-1. **Unstake and claim.** Withdraw your staked assets (and any final claimed rewards) through the staking dApp at [fluxpoint.ada-anvil.io](https://fluxpoint.ada-anvil.io/en/) so they return to a wallet you control.
-2. **Surrender and redeem.** Trade eligible legacy assets — AGENT, SHARDS, Flux Point Team Pass, SE Brawlers, Brawl Pass: Enter the Dragon, and T1/T2 ADAM Launch Passes — for **cMATRA** at the official portal: [fluxpointstudios.com/matra-merger](https://fluxpointstudios.com/matra-merger).
-3. **Don't wait for the deadline.** The redemption window closes **December 4, 2026**, and the on-chain surrender path is permanently disabled after that date. See [Launch Readiness](materios/cmatra-token-merger/launch-readiness.md) and the [pre-launch checklist](materios/cmatra-token-merger/launch-readiness.md#pre-launch-checklist-for-holders).
-
-Read the [Legal & Disclaimers](materios/cmatra-token-merger/legal-and-disclaimers.md) before redeeming.
+The redemption window closed on **December 4, 2026**, and the on-chain surrender path is now permanently disabled. See [Launch Readiness](materios/cmatra-token-merger/launch-readiness.md) and the [Legal & Disclaimers](materios/cmatra-token-merger/legal-and-disclaimers.md).
 
 ***
 
 ## Going forward: one network token
 
-The era of many assets with bolted-on utility — and of Cardano-side staking programs paying out revenue-rewards — is over. Everything consolidates into **MATRA, the native network token of the [Materios blockchain](materios/README.md)**, whose utility is the network itself:
+The era of many assets with bolted-on utility — and of Cardano-side staking programs paying out revenue-rewards — is over. Everything consolidates into **cMATRA, the network token of the [Materios blockchain](materios/README.md)**, whose utility is the network itself:
 
-* **Delegate to earn block rewards.** Delegate to Cardano SPOs participating in Materios cross-validation, or stake and delegate MATRA to Materios validators as mainnet staking rolls out — the same way ADA holders delegate to Cardano stake pools and earn ADA. Rewards are protocol block rewards for securing the network, not revenue sharing. See [FAQ Q39–39b](materios/cmatra-token-merger/faq.md#39-how-are-validators-expected-to-be-rewarded).
-* **Use the network.** Holding MATRA generates MOTRA, the capacity token that pays Materios transaction fees.
-* **Govern the network.** MATRA carries governance weight as the chain decentralizes.
+* **Delegate to earn cMATRA (planned).** ADA delegators to Cardano SPOs that run Materios validators will receive cMATRA from the Validator Emissions sub-bucket, the same way ADA holders delegate to Cardano stake pools and earn ADA. Rates and dates are published before the first distribution, and no revenue share is involved. See [FAQ Q39–39b](materios/cmatra-token-merger/faq.md#39-how-are-validators-expected-to-be-rewarded).
+* **Use the network.** cMATRA is planned to generate MOTRA, the capacity token that pays Materios transaction fees ([FAQ Q49](materios/cmatra-token-merger/faq.md#49-how-will-cmatra-generate-motra)).
+* **Govern the network.** Materios governance is planned to move to Cardano smart contracts in which cMATRA holders vote.
 
 ***
 

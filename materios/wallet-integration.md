@@ -102,12 +102,16 @@ runtime upgrade. Until then, normalise.
 
 | Token | Decimals | Transferable | Role |
 |---|---|---|---|
-| **MATRA** | 6 | Yes | Staking, governance, transfers, balances |
+| **MATRA** | 6 | On preprod only | Balances and deposits; generates MOTRA |
 | **MOTRA** | 15 | **No** | Transaction fees only |
 
 MOTRA is a capacity token, not a currency. It is **generated passively from the MATRA an
 account holds**, decays if unused, and is burned when spent on fees. It cannot be
 transferred between accounts. The pattern mirrors NIGHT generating DUST on Midnight.
+
+This section describes preprod. On mainnet, MATRA is a fixed amount under one MATRA, held by
+the chain's own accounts, and no signed call moves it. The plan is for cMATRA on Cardano to
+generate MOTRA instead ([FAQ Q49](cmatra-token-merger/faq.md#49-how-will-cmatra-generate-motra)).
 
 Consequences for a wallet:
 

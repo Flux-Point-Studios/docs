@@ -54,14 +54,15 @@ The preprod network uses the same codebase, pallets, and protocols that will run
 | MOTRA projected balance | Done | Runtime v115 — `motra_getBalance` RPC returns projected balance for fresh accounts immediately. |
 | Preprod chain launch | Done | Runtime spec 235 — clean genesis (`materios_preprod_v6`), 5-seat committee, GRANDPA finality working. Operators bootstrap from the current-room snapshot. |
 | Validator key rotation | Done | Production keypairs (mnemonic-derived, April 12 2026). External validators joining. |
-| Cardano governance contracts | Planned | On-chain voting by MATRA/cMATRA holders via Cardano smart contracts |
+| Cardano governance contracts | Planned | On-chain voting by cMATRA holders via Cardano smart contracts |
 
 ### Token Economics
 
 | Milestone | Status | Details |
 |-----------|--------|---------|
-| Dual-token model (MATRA + MOTRA) | Done | MATRA for staking/governance, MOTRA for fees (generation + decay) |
-| cMATRA token merger | Planned | 7 legacy Cardano assets → cMATRA ([details](https://docs.fluxpointstudios.com/materios-partner-chain/cmatra-token-merger)) |
+| MOTRA fee token | Done | Non-transferable capacity token with generation and decay; generated from test MATRA on preprod |
+| cMATRA token merger | Window closed | 7 legacy Cardano assets → cMATRA; public redemption ran May 28 – December 4, 2026 ([details](https://docs.fluxpointstudios.com/materios-partner-chain/cmatra-token-merger)) |
+| cMATRA → MOTRA generation | Planned | Holders register a Cardano stake credential to a Materios account; cMATRA held there generates MOTRA. No bridge. |
 | Validator rewards (stake-weighted) | Planned | Transition from block-count to stake-weighted distribution |
 
 ***
@@ -70,7 +71,7 @@ The preprod network uses the same codebase, pallets, and protocols that will run
 
 ### 1. cMATRA Token Merger
 
-Seven legacy Cardano assets (AGENT, SHARDS, and 5 NFT collections) will consolidate into **cMATRA**, a Cardano-native transitional token. cMATRA will bridge to become native **MATRA** on the Materios mainnet.
+Seven legacy Cardano assets (AGENT, SHARDS, and 5 NFT collections) consolidated into **cMATRA**, a Cardano-native token, during the public redemption window. cMATRA stays on Cardano. The plan is for cMATRA held there to generate MOTRA on Materios directly, with no bridge ([FAQ Q49](cmatra-token-merger/faq.md#49-how-will-cmatra-generate-motra)).
 
 - Maximum supply: 1 billion cMATRA
 - **Public Redemption Pool:** 722.5M (72.25%)
@@ -79,18 +80,18 @@ Seven legacy Cardano assets (AGENT, SHARDS, and 5 NFT collections) will consolid
   - Attestor Emissions — 65M (6.5%)
   - Ecosystem Treasury — 40M (4%)
   - Strategic Allocation — 30M (3%) — long-term on-chain vesting
-  - Liquidity — 27.5M (2.75%) — POL, bridge peg reserve, CLOB maker rebates
-- 6-month public redemption window (open May 28 – December 4, 2026)
+  - Liquidity — 27.5M (2.75%) — POL, CLOB maker rebates, 5M unallocated until governance assigns it
+- 6-month public redemption window (May 28 – December 4, 2026, now closed)
 
 See the full merger specification: [cMATRA Token Merger](https://docs.fluxpointstudios.com/materios-partner-chain/cmatra-token-merger)
 
 ### 2. Stake-Weighted Validator Rewards
 
-Transition from the current block-count reward model to stake-weighted distribution, aligning validator incentives with network security contribution. Target scale: **1,000 validators + 3,000 attestors** at steady state, with per-validator target reward of ~5K MATRA/year and per-attestor target of ~2K MATRA/year.
+Transition from the current block-count reward model to stake-weighted distribution, aligning validator incentives with network security contribution. Target scale: **1,000 validators + 3,000 attestors** at steady state, with per-validator target reward of ~5K cMATRA/year and per-attestor target of ~2K cMATRA/year.
 
 ### 3. Cardano Governance
 
-Long-term governance will be managed through Cardano smart contracts, enabling MATRA/cMATRA holders to participate in on-chain governance proposals. This aligns with the Cardano Partner Chains vision where ADA holders benefit from partner chain participation.
+Long-term governance will be managed through Cardano smart contracts, enabling cMATRA holders to participate in on-chain governance proposals. This aligns with the Cardano Partner Chains vision where ADA holders benefit from partner chain participation.
 
 ### 4. Launch Liquidity
 
@@ -99,11 +100,11 @@ Seed the cMATRA/ADA and cMATRA/USDM markets on **SaturnSwap CLOB** (primary) wit
 - **SaturnSwap CLOB:** $250K book depth within 2% of mid at launch; resting orders at 25/50/100/200/400 bps from mid.
 - **Minswap AMM:** $75–100K depth.
 - **WingRiders AMM:** $25–50K depth.
-- **Maker-rebate program:** 5M MATRA over 24 months, 50% annual decay, ~15 bps rebate on 30 bps maker fee, 20% cap per MM address with two-sided-quote requirements.
+- **Maker-rebate program:** 5M cMATRA over 24 months, 50% annual decay, ~15 bps rebate on 30 bps maker fee, 20% cap per MM address with two-sided-quote requirements.
 
 ### 5. Strategic Fundraise
 
-A **Strategic Allocation** of 30M MATRA (3% of supply) is reserved for institutional partners who commit capital ahead of public launch. Allocations are subject to long-term on-chain vesting, with no liquidity ahead of schedule. Proceeds are intended to fund Protocol-Owned Liquidity seeding, security audits, and post-window team runway. Partner identities and commitment amounts will be disclosed on-chain at mint time.
+A **Strategic Allocation** of 30M cMATRA (3% of supply) is reserved for institutional partners who commit capital ahead of public launch. Allocations are subject to long-term on-chain vesting, with no liquidity ahead of schedule. Proceeds are intended to fund Protocol-Owned Liquidity seeding, security audits, and post-window team runway. Partner identities and commitment amounts will be disclosed on-chain at mint time.
 
 ***
 
@@ -125,15 +126,15 @@ A **Strategic Allocation** of 30M MATRA (3% of supply) is reserved for instituti
 
 ## Timeline
 
-The mainnet transition depends primarily on the cMATRA token merger, which requires a 6-month public redemption window (closes December 4, 2026). The merger defines the initial MATRA distribution, which is a prerequisite for stake-weighted rewards and Cardano governance.
+The mainnet transition depends primarily on the cMATRA token merger, whose 6-month public redemption window closed on December 4, 2026. The merger defines the initial cMATRA distribution, which is a prerequisite for stake-weighted rewards and Cardano governance. No mainnet date is set; it will be announced on the Materios channels.
 
 All infrastructure milestones (pipeline, anchoring, attestation, multisig governance, validator key rotation) are already complete. The remaining work is token economics and decentralization.
 
 ### Long-term sustainability
 
-Validator and attestor rewards are paid from the published **Network Incentives Reserve emission schedules** (115M Validator Emissions, 65M Attestor Emissions); the attestor pot (`mat/attr`) is the designated accrual account for attestor-side economics. Transaction fees themselves are paid in **MOTRA** — generated from MATRA holdings, decaying if unused, consumed when spent — so fee flow never burns, mints, or dilutes MATRA. Live pot balances, the v5.1 allocation table, and active vesting schedules are visible on the [Materios explorer's Tokenomics State panel](https://fluxpointstudios.com/materios/explorer#overview).
+Validator, delegator and attestor rewards come from the **Network Incentives Reserve emission sub-buckets** (115M Validator Emissions, 65M Attestor Emissions), in cMATRA on Cardano. Transaction fees themselves are paid in **MOTRA** — non-transferable, decaying if unused, consumed when spent, and planned to be generated from cMATRA ([FAQ Q49](cmatra-token-merger/faq.md#49-how-will-cmatra-generate-motra)) — so fee flow never burns, mints, or dilutes cMATRA. On mainnet, MATRA is a fixed amount under one MATRA, held by the chain's own accounts for deposits, and nothing is minted after genesis. Live pot balances, the v5.1 allocation table, and active vesting schedules are visible on the [Materios explorer's Tokenomics State panel](https://fluxpointstudios.com/materios/explorer#overview).
 
-At the 1,000-validator + 3,000-attestor target scale, the combined annual reward requirement is approximately 11M MATRA/year. The 180M combined Validator + Attestor Emissions sub-buckets provide ~16 years of runway at that scale on emissions alone — MOTRA fees are burned when spent and never fund rewards. With the unredeemed cMATRA rollover pallet (6-month post-launch trigger), residual redemption-pool balances flow back into the reserve sub-buckets on a governance-directed split, making the reserve effectively perpetual at any realistic level of network activity.
+At the 1,000-validator + 3,000-attestor target scale, the combined annual reward requirement is approximately 11M cMATRA/year. The 180M combined Validator + Attestor Emissions sub-buckets provide ~16 years of runway at that scale on emissions alone — MOTRA fees are burned when spent and never fund rewards. Unredeemed cMATRA in the public redemption pool is withdrawn to the project treasury after the window, for allocation decisions such as validator incentives or ecosystem development, determined by governance ([cMATRA Token Merger](cmatra-token-merger/README.md)).
 
 ***
 

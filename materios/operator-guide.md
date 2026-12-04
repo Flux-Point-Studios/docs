@@ -4,9 +4,9 @@ description: Overview of how to run a Materios partner-chain validator. Lead wit
 
 # Operator Guide
 
-> **Preprod is a public testnet.** Rewards on this network are paid in **tMATRA** (test tokens, no economic value). See [Mainnet Roadmap](mainnet-roadmap.md) for the path to real-MATRA rewards.
+> **Preprod is a public testnet.** Rewards on this network are paid in **tMATRA** (test tokens, no economic value). See [Mainnet Roadmap](mainnet-roadmap.md) for the path to mainnet rewards, paid in cMATRA.
 
-A Materios validator is a Substrate node that produces blocks and signs finality for the Materios partner-chain, with committee membership rotated each Cardano `mc_epoch` (~5 days on preprod) by IOG's Ariadne selection algorithm. Settlement anchors back to Cardano L1; rewards accrue on Materios.
+A Materios validator is a Substrate node that produces blocks and signs finality for the Materios partner-chain, with committee membership rotated each Cardano `mc_epoch` (~5 days on preprod) by IOG's Ariadne selection algorithm. Settlement anchors back to Cardano L1; mainnet rewards will be paid in cMATRA on Cardano.
 
 ## Paths to validate
 
@@ -93,12 +93,12 @@ New operators: **prefer the trustless SPO path.** It puts you in control of your
 
 ## Rewards
 
-| Pool | Reserve (mainnet design) | Per-event reward | Earners |
+| Pool | Reserve (mainnet design) | Paid on mainnet | Earners |
 |---|---|---|---|
-| Block production | 115M MATRA ([Validator Emissions](cmatra-token-merger/README.md#network-incentives-reserve-sub-buckets)) | Per-block credit, distributed at era end (~24 h) | Validators (SPO + permissioned) |
-| Attestation | 65M MATRA ([Attestor Emissions](cmatra-token-merger/README.md#network-incentives-reserve-sub-buckets)) | 10 per certification per signer, instant | All signers (validators + attestors) |
+| Block production | 115M cMATRA ([Validator Emissions](cmatra-token-merger/README.md#network-incentives-reserve-sub-buckets)) | Planned: cMATRA on Cardano, rates and dates published before the first distribution | Validators (SPO + permissioned), and delegators to SPO validators ([FAQ Q39a](cmatra-token-merger/faq.md#39a-how-do-cardano-spo-delegators-earn-cmatra)) |
+| Attestation | 65M cMATRA ([Attestor Emissions](cmatra-token-merger/README.md#network-incentives-reserve-sub-buckets)) | Planned: cMATRA on Cardano, monthly in arrears, per certification signed | Attestors |
 
-On preprod the same pools mint tMATRA at the same rates. tMATRA is not exchangeable; preprod participation is for operational hardening and leaderboard credit ahead of mainnet.
+On preprod the chain mints tMATRA instead: a per-block credit distributed at era end (~24 h), and 10 tMATRA per certification per signer, paid instantly. tMATRA is not exchangeable; preprod participation is for operational hardening and leaderboard credit ahead of mainnet.
 
 ## Security
 

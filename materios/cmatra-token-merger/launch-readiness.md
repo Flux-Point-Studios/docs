@@ -12,9 +12,9 @@ description: >-
 
 **May 28, 2026.** The redemption window opens on this date.
 
-* The redemption window is **6 months** long. It closes on **December 4, 2026** (originally November 28; extended by the 6 days the portal was paused). See [README → Window mechanics](README.md#window-mechanics) for the full window rules and [FAQ Q35](faq.md#35-what-happens-after-six-months) for what happens at expiry.
-* The live redemption portal is at [fluxpointstudios.com/matra-merger](https://fluxpointstudios.com/matra-merger).
-* The merger is live. Security is handled through **continuous adversarial testing** rather than a one-off audit. See [Attacked, with dates](#attacked-with-dates) and the [risk disclosures](legal-and-disclaimers.md#risk-disclosure) before redeeming.
+* The redemption window was **6 months** long. It closed on **December 4, 2026** at 23:59 UTC (originally November 28; extended by the 6 days the portal was paused). See [README → Window mechanics](README.md#window-mechanics) for the full window rules and [FAQ Q35](faq.md#35-what-happens-after-six-months) for what happens at expiry.
+* The redemption portal is at [fluxpointstudios.com/matra-merger](https://fluxpointstudios.com/matra-merger). Surrenders are no longer possible there.
+* The redemption window has closed. Security was handled through **continuous adversarial testing** rather than a one-off audit. See [Attacked, with dates](#attacked-with-dates) and the [risk disclosures](legal-and-disclaimers.md#risk-disclosure).
 
 ***
 
@@ -46,14 +46,14 @@ The rate table is locked for the full 6-month redemption window once published, 
 
 * **6 months** from the launch date.
 * Public surrenders are permanently disabled at the on-chain validator level once the deadline passes. Any unreleased cMATRA returns to the project treasury under [README → Deadline and After-Window Handling](README.md#deadline-and-after-window-handling).
-* **The deadline was extended once, by 6 days (from November 28 to December 4, 2026), to give back the time the redemption portal was paused for maintenance (November 6–12).** There will be no further extension and no late-surrender mechanism. Holders should redeem well before the deadline.
+* **The deadline was extended once, by 6 days (from November 28 to December 4, 2026), to give back the time the redemption portal was paused for maintenance (November 6–12).** There will be no further extension and no late-surrender mechanism.
 
 ***
 
 ## Where cMATRA Lands
 
-* **Cardano-native at launch.** cMATRA is minted on Cardano under the merger policy; you receive it in the same Cardano wallet that signed the surrender transaction. It is the Cardano-side form of MATRA, the network token of the Materios blockchain — see [What You Are Redeeming For](README.md#what-you-are-redeeming-for).
-* **Materios bridge is future work.** The bridge that moves cMATRA into MATRA on the Materios partner chain is not yet operational. See [FAQ Q37](faq.md#37-do-i-need-to-bridge-to-materios-immediately-after-redeeming) for the intended onboarding flow (Cardano-first, address association, bridge or lock into Materios later as the flow matures).
+* **Cardano-native at launch.** cMATRA is minted on Cardano under the merger policy; you receive it in the same Cardano wallet that signed the surrender transaction. It is the network token of the Materios blockchain — see [What You Are Redeeming For](README.md#what-you-are-redeeming-for).
+* **No bridge.** cMATRA stays on Cardano. The plan is for it to generate MOTRA on Materios directly; see [FAQ Q49](faq.md#49-how-will-cmatra-generate-motra).
 
 ***
 
@@ -94,5 +94,5 @@ Before the redemption window opens:
 
 ***
 
-**Version:** 1.1 | **Launch:** May 28, 2026 | **Window closes:** December 4, 2026 | **Last updated:** November 12, 2026\
+**Version:** 1.2 | **Launch:** May 28, 2026 | **Window closed:** December 4, 2026 | **Last updated:** December 5, 2026\
 **Owner:** Flux Point Studios.

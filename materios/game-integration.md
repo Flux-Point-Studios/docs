@@ -8,7 +8,7 @@ Materios provides **on-chain proof that a game score is real**. When a player fi
 
 This gives you tamper-proof, publicly auditable leaderboards with zero backend trust.
 
-> **Permissionless by default.** Submitting receipts to Materios does not require an API key — any sr25519 keypair can sign and submit. Games need MATRA, which generates the MOTRA capacity that pays TX fees (free from the faucet on testnet). Blob uploads also use sr25519 signature auth with no API key. The **Orynq managed service** (API key) is an optional offering for studios that want Flux Point Studios to manage the full pipeline on their behalf.
+> **Permissionless by default.** Submitting receipts to Materios does not require an API key — any sr25519 keypair can sign and submit. Games need MOTRA capacity to pay TX fees. On preprod it is generated from test MATRA, free from the faucet; on mainnet the plan is for cMATRA to generate it ([FAQ Q49](cmatra-token-merger/faq.md#49-how-will-cmatra-generate-motra)). Blob uploads also use sr25519 signature auth with no API key. The **Orynq managed service** (API key) is an optional offering for studios that want Flux Point Studios to manage the full pipeline on their behalf.
 
 ***
 
@@ -360,4 +360,4 @@ The current threshold is **2 of 10** committee members. This means at least 2 in
 
 ### Can I run my own attestor?
 
-Yes. Anyone can run a cert daemon and earn **tMATRA** (testnet tokens, no economic value) for every receipt they help certify on preprod. Real-MATRA economics start at mainnet — see [Mainnet Roadmap](mainnet-roadmap.md). See the [Attestor Guide](operator-guide.md#attestor-only) for the one-command setup.
+Yes. Anyone can run a cert daemon and earn **tMATRA** (testnet tokens, no economic value) for every receipt they help certify on preprod. Mainnet attestor rewards will be paid in cMATRA on Cardano — see [Mainnet Roadmap](mainnet-roadmap.md). See the [Attestor Guide](operator-guide.md#attestor-permissionless) for the one-command setup.

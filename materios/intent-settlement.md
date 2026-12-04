@@ -26,7 +26,7 @@ Materios's intent-settlement pallet inverts the failure modes of category (2):
 | One operator decides settlement | M-of-N committee, any N-M can be offline |
 | No cryptographic provenance | Public on-chain, **every sig verifies sr25519 against canonical bytes the pallet rebuilds from chain state** |
 | Operator can frontrun | Committee cannot frontrun — they sign chain-state-derived digests, not orderings |
-| No skin in the game | Slashable MATRA bond per attestor (#286 follow-on shipping) |
+| No skin in the game | Slashable cMATRA bond per attestor (planned) |
 
 The committee's job isn't to **decide** — it's to **observe and confirm**. The pallet defines exactly which Cardano L1 fact must be true for the settlement to be valid; the committee's signature is just a multi-party witness that the fact is true. Anyone running a follower node can refute a forged settlement.
 
@@ -233,7 +233,7 @@ The cert-daemon is open source. Anyone can run it; the on-chain pallet is the ga
 3. Operator funds a Kupo + Ogmios pair pointing at their own Cardano node. (Public Materios infrastructure includes a fallback, but independent observation is the point.)
 4. Daemon starts polling, signing, peer-sharing. Refusals are logged at WARNING with the specific fact mismatch — operators can grep `settle_attestor: REFUSE` to audit any disagreement.
 
-No bond, no whitelist, no committee admission tx today. The single gate is the partner-chain candidate selection on Cardano L1 — the same mechanism that gates Materios block production. As mainnet approaches, a slashable MATRA bond per attestor will be the second gate.
+No bond, no whitelist, no committee admission tx today. The single gate is the partner-chain candidate selection on Cardano L1 — the same mechanism that gates Materios block production. A slashable cMATRA bond per attestor is planned as the second gate.
 
 ***
 
@@ -245,8 +245,8 @@ No bond, no whitelist, no committee admission tx today. The single gate is the p
 | **Spec-221** (expire path) | Live | Symmetric attested-expire for stale intents |
 | **MON Phase 1** (oracle rail) | Q2 2026 | Aegis publishers post prices to Materios pallet-oracle as a second output rail |
 | **Perp engine v0** | Q3 2026 | i128 positions, premium-index funding, pull-based oracle |
-| **MM rebate program v0** | Q3 2026 | 5M MATRA over 24 months, bonded-permissionless |
-| **Slashable attestor bond** | Q3 2026 | Cryptoeconomic gate per committee member |
+| **MM rebate program v0** | Planned | 5M cMATRA over 24 months, bonded-permissionless |
+| **Slashable attestor bond** | Planned | Cryptoeconomic gate per committee member |
 | **Cross-chain intent dApp** | Q4 2026 | First-party SDK for posting intents + watching settlements |
 
 ***

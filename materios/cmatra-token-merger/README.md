@@ -1,29 +1,31 @@
 ---
 description: >-
-  Seven legacy Cardano assets are consolidating into cMATRA — the Cardano-side
-  form of MATRA, the native network token of the Materios blockchain. This page
-  covers the eligibility rules and redemption model.
+  Seven legacy Cardano assets were consolidated into cMATRA, the network token
+  of the Materios blockchain. This page covers the eligibility rules and the
+  redemption model.
 ---
 
 # cMATRA Token Merger
 
-Seven legacy Cardano assets are being consolidated into **cMATRA**, the Cardano-side transitional token for [Materios](https://materios.fluxpointstudios.com). cMATRA is intended to converge into **MATRA**, the native network token of the Materios blockchain.
+Seven legacy Cardano assets were consolidated into **cMATRA**, the Cardano-side token for [Materios](https://materios.fluxpointstudios.com), during the public redemption window. The plan is for cMATRA held on Cardano to generate MOTRA, the capacity token that pays Materios fees, directly and with no bridge. That is not live yet; see [FAQ Q49](faq.md#49-how-will-cmatra-generate-motra).
 
-> **Before you redeem:** read the [Legal & Disclaimers](legal-and-disclaimers.md) and check the [Launch Readiness](launch-readiness.md) status board for the live launch date, audit posture, and support channel.
+> **The redemption window closed on December 4, 2026.** The [Legal & Disclaimers](legal-and-disclaimers.md) and [Launch Readiness](launch-readiness.md) pages keep the terms and the launch record.
 
 ***
 
 ## What You Are Redeeming For
 
-When you surrender a legacy asset, you are trading it in for one thing: **the network token of the Materios blockchain**. MATRA is to Materios what ADA is to Cardano — the asset that secures the chain, meters its capacity, and carries its governance.
+A legacy asset surrendered in the merger was traded for one thing: **cMATRA, the network token of the Materios blockchain**, held on Cardano.
 
-* **Staking and delegation.** Holders can earn additional MATRA by delegating — to Cardano SPOs that participate in Materios cross-validation (Minotaur), and to Materios validators as mainnet staking rolls out — the same way ADA holders delegate to stake pools and earn block rewards. These rewards are **protocol block rewards paid by the network for securing it**, funded by the published Validator and Attestor Emissions schedules. They are not payments from Flux Point Studios and not a share of any company's revenue.
-* **Network capacity.** Holding MATRA generates [MOTRA](faq.md#6-what-is-motra), the non-transferable capacity token that pays transaction fees — so using the network never requires spending the network token itself.
-* **Governance.** MATRA is the transferable, stakeable governance asset of the Materios chain as its governance decentralizes.
+* **Rewards for securing the network.** Cardano SPOs that run Materios validators will earn cMATRA, and ADA delegators to those pools will receive cMATRA in proportion to their stake, the same way ADA holders delegate to stake pools and earn ADA; rates and dates are published before the first distribution. Attestors will earn cMATRA for the certifications they sign. These rewards are **protocol rewards for securing the network**, funded by the Validator and Attestor Emissions sub-buckets. They are not payments from Flux Point Studios and not a share of any company's revenue. See [FAQ Q39–39b](faq.md#39-how-are-validators-expected-to-be-rewarded).
+* **Network capacity.** cMATRA is planned to generate [MOTRA](faq.md#6-what-is-motra), the non-transferable capacity token that pays transaction fees, so using the network never requires spending the token itself. This is not live yet ([FAQ Q49](faq.md#49-how-will-cmatra-generate-motra)).
+* **Governance.** Materios governance is planned to move to Cardano smart contracts in which cMATRA holders vote ([Mainnet Roadmap](../mainnet-roadmap.md)).
+
+MATRA, the balance native to the Materios chain, is a different thing: on mainnet it is a fixed amount under one MATRA, held by the chain's own accounts for deposits. See [FAQ Q5](faq.md#5-what-exactly-is-cmatra).
 
 ### Why one network token
 
-Flux Point's early ecosystem spread utility across seven separate assets — two fungible tokens and five NFT collections, each with its own bolted-on perks. That chapter is closed. The merger consolidates everything into a single asset with a single job: **MATRA is the utility token of the Materios blockchain, and its utility is the network itself.** There are no revenue-sharing programs, no app-by-app reward schemes, and no Cardano-side staking program for cMATRA. Hold it to use the chain, delegate it to help secure the chain and earn block rewards, and vote with it as governance opens up.
+Flux Point's early ecosystem spread utility across seven separate assets — two fungible tokens and five NFT collections, each with its own bolted-on perks. That chapter is closed. The merger consolidates everything into a single asset with a single job: **cMATRA is the utility token of the Materios blockchain, and its utility is the network itself.** There are no revenue-sharing programs, no app-by-app reward schemes, and no Cardano-side staking program for cMATRA. Hold it to use the chain, delegate ADA to a participating pool to help secure the chain and earn cMATRA, and vote with it as governance opens up.
 
 ***
 
@@ -31,12 +33,12 @@ Flux Point's early ecosystem spread utility across seven separate assets — two
 
 | Item                         | Value                                          |
 | ---------------------------- | ---------------------------------------------- |
-| Output token                 | cMATRA / MATRA                                 |
+| Output token                 | cMATRA                                         |
 | Max supply                   | 1,000,000,000                                  |
 | Decimals                     | 6                                              |
 | Network Incentives Reserve   | 277,500,000 (27.75%)                           |
 | Public Redemption Pool       | 722,500,000 (72.25%)                           |
-| Public window                | 6 months from launch — closes **December 4, 2026** |
+| Public window                | 6 months from launch — closed **December 4, 2026** (23:59 UTC) |
 | Public model                 | Surrender legacy assets, receive cMATRA        |
 | Snapshot role                | Audit baseline, not normal fungible entitlement |
 
@@ -69,21 +71,21 @@ The merger uses a fixed supply model with a **Network Incentives Reserve** carve
 
 * The **27.75% Network Incentives Reserve (277.5M cMATRA)** is non-circulating at launch and funds long-term network security, ecosystem growth, strategic partnerships, and launch liquidity. It is not a later inflation switch — it is part of the genesis supply plan.
 * The **72.25% Public Redemption Pool (722.5M cMATRA)** is the only pool used for ordinary public redemptions. Network Incentives sub-bucket distributions do not draw from this pool.
-* **Fee model — no MATRA burn.** Transaction fees are paid in **MOTRA**, the non-transferable capacity token generated from MATRA holdings (it decays if unused and is consumed when spent). Fee flow therefore never burns, mints, or dilutes MATRA. Validator and attestor incentives draw on the genesis reserve emission schedules; the attestor pot (`mat/attr`) is the designated accrual account for attestor-side economics, visible live on the [Materios explorer](https://fluxpointstudios.com/materios/explorer#overview).
+* **Fee model — no cMATRA burn.** Transaction fees are paid in **MOTRA**, the non-transferable capacity token, planned to be generated from cMATRA holdings ([FAQ Q49](faq.md#49-how-will-cmatra-generate-motra)); it decays if unused and is consumed when spent. Fee flow therefore never burns, mints, or dilutes cMATRA. Validator, delegator and attestor rewards come from the genesis reserve emission sub-buckets, in cMATRA on Cardano.
 * **Team treasury softening** is handled through explicit waiver and disclosure. Team treasury balances locked in on-chain DAOs are waived from the public rate denominator and receive cMATRA directly at mint time at the same published rate. This reduces the surrender pool by the carve amount (~26.7M cMATRA at v5.1 rates) but does not change public rates. See [FAQ](faq.md) for details.
 
 ### Network Incentives Reserve sub-buckets
 
-| Sub-bucket                    | MATRA      | % of 1B  | Purpose                                                         |
+| Sub-bucket                    | cMATRA     | % of 1B  | Purpose                                                         |
 | ----------------------------- | ---------: | -------: | --------------------------------------------------------------- |
 | Validator Emissions           | 115,000,000 |  11.5%  | Block-production rewards schedule; Cardano SPO cross-validation |
 | Attestor Emissions            |  65,000,000 |   6.5%  | Threshold-attestation rewards + bond/slash economics            |
 | Ecosystem Treasury            |  40,000,000 |   4.0%  | Grants, dev funding, governance-directed programs               |
 | Strategic Allocation          |  30,000,000 |   3.0%  | Strategic/institutional partners (long-term on-chain vesting)   |
-| Liquidity (total)             |  27,500,000 |  2.75%  | Bridge peg reserve, Protocol-Owned Liquidity, maker rebates     |
+| Liquidity (total)             |  27,500,000 |  2.75%  | Protocol-Owned Liquidity, maker rebates, 5M unallocated         |
 | **Total reserve**             | **277,500,000** | **27.75%** |                                                        |
 
-The Liquidity bucket breaks down as 5M for bridge peg reserve, 17.5M for Protocol-Owned DEX Liquidity (POL), and 5M for maker rebates on the CLOB launch venue.
+The Liquidity bucket breaks down as 17.5M for Protocol-Owned DEX Liquidity (POL), 5M for maker rebates on the CLOB launch venue, and 5M unallocated. The unallocated 5M was the bridge peg reserve. Materios no longer needs a bridge, so it is held until governance assigns it.
 
 ***
 
@@ -94,13 +96,13 @@ Materios is launching cMATRA on **[SaturnSwap](https://saturnswap.io)**, a Centr
 * **Primary venue — SaturnSwap CLOB:** cMATRA/ADA and cMATRA/USDM pairs, seeded with resting orders at 25/50/100/200/400 bps from mid. Target book depth: $250K within 2% of mid at launch. CLOB gives better capital efficiency and price discovery than AMMs for a launch of this size; native maker-rebate economics are also a better fit than fixed-schedule LP mining.
 * **Secondary venues — AMMs:** [Minswap](https://minswap.org) ($75–100K depth) and [WingRiders](https://www.wingriders.com) ($25–50K depth) for users and routers that only interact with AMMs. These act as arbitrage targets against the CLOB.
 
-A CLOB-primary launch is enabled by SaturnSwap's CIP-68 Liftoff integration, which lets new tokens list with full order-book functionality on day one rather than waiting for AMM liquidity to deepen. The maker-rebate program funded by the Liquidity sub-bucket (5M MATRA over 24 months, 50% annual decay, paid in MATRA at ~15 bps of a 30 bps maker fee, 20% cap per market-maker address with two-sided-quote requirements) keeps spread tight from the first block.
+A CLOB-primary launch is enabled by SaturnSwap's CIP-68 Liftoff integration, which lets new tokens list with full order-book functionality on day one rather than waiting for AMM liquidity to deepen. The maker-rebate program funded by the Liquidity sub-bucket (5M cMATRA over 24 months, 50% annual decay, paid in cMATRA at ~15 bps of a 30 bps maker fee, 20% cap per market-maker address with two-sided-quote requirements) keeps spread tight from the first block.
 
 ***
 
 ## Strategic Allocation
 
-The 30M MATRA Strategic Allocation sub-bucket (3% of supply) is reserved for institutional partners who commit capital to the network ahead of the public launch.
+The 30M cMATRA Strategic Allocation sub-bucket (3% of supply) is reserved for institutional partners who commit capital to the network ahead of the public launch.
 
 * **Vesting:** All strategic allocations are subject to long-term on-chain vesting, with no liquidity ahead of schedule.
 * **Purpose:** The strategic round is expected to fund Protocol-Owned Liquidity seeding, security audits, and runway for team expansion beyond the redemption window.
@@ -139,7 +141,7 @@ A public holder redeems by **actually controlling and surrendering an eligible l
 
 ### Window mechanics
 
-* The standard public window is **6 months** from the published launch date, extended by the 6 days the redemption portal was down for maintenance in November 2026. It closes **December 4, 2026**.
+* The standard public window is **6 months** from the published launch date, extended by the 6 days the redemption portal was down for maintenance in November 2026. It closed on **December 4, 2026** at 23:59 UTC.
 * A **fixed rate table** is published before the window opens.
 * The rate table remains fixed for the full window unless a documented governance-approved correction is required for a launch bug or reconciliation error.
 * Holders can redeem in **multiple transactions** during the window.
@@ -319,10 +321,10 @@ Surrendered legacy assets are **not** intended to remain in free circulation. Wh
 
 ## Deadline and After-Window Handling
 
-* The ordinary public window closes on **December 4, 2026**.
-* After the deadline, the normal public surrender path is permanently closed. The on-chain validator enforces this — the `ProcessSurrender` spending path is disabled after the deadline.
+* The ordinary public window closed on **December 4, 2026** at 23:59 UTC.
+* The normal public surrender path is now permanently closed. The on-chain validator enforces this — the `ProcessSurrender` spending path is disabled after the deadline.
 * Any unreleased cMATRA remaining in the pool is withdrawn by the administrator and returned to the project treasury for future allocation decisions (validator incentives, ecosystem development, or other uses to be determined by governance).
-* **The deadline was extended once, by 6 days (November 28 → December 4, 2026), to give back the time the redemption portal was paused for maintenance (November 6–12).** There will be no further extension and no late-surrender mechanism. Holders should redeem well before the deadline.
+* **The deadline was extended once, by 6 days (November 28 → December 4, 2026), to give back the time the redemption portal was paused for maintenance (November 6–12).** There will be no further extension and no late-surrender mechanism.
 
 ***
 
@@ -358,7 +360,9 @@ If earlier reports, Discord posts, or snapshot-era drafts conflict with this doc
 
 ***
 
-**Version:** 4.3 | **Date:** November 18, 2026 | **Status:** Public — redemption window open (closes December 4, 2026)
+**Version:** 4.4 | **Date:** December 5, 2026 | **Status:** Public — redemption window closed December 4, 2026
+
+**What changed in 4.4 (December 2026):** the public redemption window closed on December 4, 2026 at 23:59 UTC, and the page now says so. There will be no bridge: the plan is for cMATRA to generate MOTRA on Materios directly ([FAQ Q49](faq.md#49-how-will-cmatra-generate-motra)). The 5M bridge peg reserve inside the Liquidity sub-bucket is now unallocated until governance assigns it, and the published split is unchanged. cMATRA is the network token: rewards and the planned governance contracts use it, and MATRA is the chain's internal balance ([FAQ Q5](faq.md#5-what-exactly-is-cmatra)). For what Flux Point Studios' focus on Aegis means for Materios, see [FAQ Q44–Q48](faq.md#flux-points-focus-and-materios). Eligibility and rates are unchanged.
 
 **What changed in 4.3 (November 2026):** the deadline was extended from November 28 to **December 4, 2026** — exactly the 6 days the redemption portal was down for maintenance in November. There will be no further extension. Eligibility, rates and all other terms are unchanged. New portal safeguards: wallets linked to the drain and other known-compromised keys are refused; pass-type assets that moved recently wait 72 hours before they can be surrendered; at most 4M cMATRA per transaction and 15M per day.
 

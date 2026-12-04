@@ -4,7 +4,7 @@ description: Trustless registration recipe — bind a Cardano preprod stake pool
 
 # SPO Onboarding (Preprod)
 
-> **Preprod is a public testnet.** Rewards are paid in **tMATRA** (no economic value). See [Mainnet Roadmap](mainnet-roadmap.md) for the path to real-MATRA rewards.
+> **Preprod is a public testnet.** Rewards are paid in **tMATRA** (no economic value). See [Mainnet Roadmap](mainnet-roadmap.md) for the path to mainnet rewards, paid in cMATRA.
 
 This recipe takes a Cardano preprod SPO from zero to a producing Materios validator. No FPS approval is required; selection is driven by Ariadne over your Cardano-side stake.
 
