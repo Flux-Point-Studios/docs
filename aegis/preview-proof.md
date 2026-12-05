@@ -7,8 +7,8 @@ description: The next generation of the Sovereign Book on Cardano preview. Its l
 Every transaction below landed on Cardano preview, with test ADA and test tokens. The next generation
 of the Book launched there on 2026-11-18. The sales landed on 2026-11-18 to 2026-11-20, the
 settlements on 2026-11-21 and 2026-11-22, and a governed table change on 2026-11-23. Cover on the
-event slot that change added was sold on 2026-11-24 and claimed on 2026-11-26. Each hash opens that
-transaction on Cexplorer.
+event slot that change added was sold on 2026-11-24 and claimed on 2026-11-26. The five sales still
+open after that expired on 2026-11-28 and 2026-12-01. Each hash opens that transaction on Cexplorer.
 
 The generation runs two instances. The ADA instance sells cover paid in tADA. The USDCx instance
 sells cover paid in preview USDCx, and its offers can also hold Liqwid qUSDCx receipts as backing.
@@ -28,11 +28,11 @@ Prices are in USD.
 | A sale paid entirely in USDCx, with no net change to the buyer's ADA | Proven, twice, the second spending the tank the first one left |
 | A FluidTokens loan and its cover opened in one transaction | Proven, once |
 | Cover on a FluidTokens liquidation event, paid by a Claim after the protocol's own liquidation | Proven, twice: 30 tADA paid on the first event slot, and 17 USDCx of cover paid on the second |
-| Expire of a cover whose term ended with no event | Proven, once: 25 tADA returned |
+| Expire of a cover whose term ended with no event | Proven, six times, see [The Expires](#the-expires) |
+| Expire of a leg backed partly by qUSDCx receipts | Proven, three times: the receipts went back with the leg |
 | A row added to the USDCx instance's asset table through proposal and enact | Proven, once |
 | Claim on a price feed | Open. No price Claim has run on this generation |
 | Claim paid in qUSDCx receipts | Proven, once: 12.75 USDCx and 244,286,630 qUSDCx |
-| Expire of the open sales | Due from 2026-11-27, see [The sales](#the-sales) |
 | Cover sold on the second event slot | Proven, once: a loan bound to the slot, a sale on it, the loan's liquidation and the Claim, see [Cover on the second event slot](#cover-on-the-second-event-slot) |
 
 ## Launch
@@ -76,21 +76,21 @@ instances.
 
 | Sale | Tx | Height | Instance | Feed | Coverage | Premium | Strike | Start (UTC) | Expiry (UTC) | Outcome |
 |------|----|--------|----------|------|----------|---------|--------|-------------|--------------|---------|
-| 1 | [cf447ae7bebb43c66ceb07644a7e8db142e9baf901529d13e2dd5ff436522e67](https://preview.cexplorer.io/tx/cf447ae7bebb43c66ceb07644a7e8db142e9baf901529d13e2dd5ff436522e67) | 4870491 | ADA | ADA/USD | 50 tADA | 20 tADA | 0.104 | 2026-11-18 22:09:03 | 2026-11-25 22:09:03 | Open |
-| 2 | [0c522553a6b4259de39f2b54ccbee6e119cb4740447ab4df473b93617f284faf](https://preview.cexplorer.io/tx/0c522553a6b4259de39f2b54ccbee6e119cb4740447ab4df473b93617f284faf) | 4871054 | ADA | ADA/USD | 25 tADA | 20 tADA | 0.103979 | 2026-11-19 02:17:35 | 2026-11-26 02:17:35 | Open. Sold with a FluidTokens loan |
+| 1 | [cf447ae7bebb43c66ceb07644a7e8db142e9baf901529d13e2dd5ff436522e67](https://preview.cexplorer.io/tx/cf447ae7bebb43c66ceb07644a7e8db142e9baf901529d13e2dd5ff436522e67) | 4870491 | ADA | ADA/USD | 50 tADA | 20 tADA | 0.104 | 2026-11-18 22:09:03 | 2026-11-25 22:09:03 | Expired |
+| 2 | [0c522553a6b4259de39f2b54ccbee6e119cb4740447ab4df473b93617f284faf](https://preview.cexplorer.io/tx/0c522553a6b4259de39f2b54ccbee6e119cb4740447ab4df473b93617f284faf) | 4871054 | ADA | ADA/USD | 25 tADA | 20 tADA | 0.103979 | 2026-11-19 02:17:35 | 2026-11-26 02:17:35 | Expired. Sold with a FluidTokens loan |
 | 3 | [3f365d6b8aa9ce90b547bf1ad503fdb35226b6adec305e369f2aaed6354fb273](https://preview.cexplorer.io/tx/3f365d6b8aa9ce90b547bf1ad503fdb35226b6adec305e369f2aaed6354fb273) | 4872938 | USDCx | ADA/USD | 50 USDCx | 10 USDCx | 0.104 | 2026-11-19 16:22:13 | 2026-12-04 16:22:13 | Buyer cancel |
 | 4 | [140a27f9f3d4af8354629d8116971f60fb537c7c11219e6f9051632a1cb1747f](https://preview.cexplorer.io/tx/140a27f9f3d4af8354629d8116971f60fb537c7c11219e6f9051632a1cb1747f) | 4873275 | ADA | FluidTokens event | 25 tADA | 20 tADA | 0.5 | 2026-11-19 18:49:46 | 2026-11-20 18:49:46 | Expired |
 | 5 | [44c3c22bd42dcb865499f8ca6abf9e98d395e7819a2e55fa1a1ac9e7acb10f86](https://preview.cexplorer.io/tx/44c3c22bd42dcb865499f8ca6abf9e98d395e7819a2e55fa1a1ac9e7acb10f86) | 4873349 | ADA | FluidTokens event | 30 tADA | 20 tADA | 0.5 | 2026-11-19 19:19:39 | 2026-11-22 19:19:39 | Claimed |
 | 6 | [d3f8902dbc194ad1c6e338f6d086bffd28e8741f99ea1572b684cdd02f3304a2](https://preview.cexplorer.io/tx/d3f8902dbc194ad1c6e338f6d086bffd28e8741f99ea1572b684cdd02f3304a2) | 4873593 | USDCx | ADA/USD | 30 USDCx | 10 USDCx | 0.11 | 2026-11-19 21:01:31 | 2026-11-26 21:01:31 | Buyer cancel |
-| 7 | [93ddcf57a64ed201db564cd6cc0bde5f033d38402d5f2c36521bd80a64449dcb](https://preview.cexplorer.io/tx/93ddcf57a64ed201db564cd6cc0bde5f033d38402d5f2c36521bd80a64449dcb) | 4873797 | USDCx | ADA/USD | 600 USDCx | 16.5 USDCx | 0.0987 | 2026-11-19 22:24:33 | 2026-11-26 22:24:33 | Open |
-| 8 | [5c368c492c31cf7d88f85fd27cff6666e857299781d11998993332f7d44f244b](https://preview.cexplorer.io/tx/5c368c492c31cf7d88f85fd27cff6666e857299781d11998993332f7d44f244b) | 4874443 | USDCx | ADA/USD | 36 USDCx | 10 USDCx | 0.125 | 2026-11-20 02:59:41 | 2026-11-27 02:59:41 | Open. Paid in USDCx only |
+| 7 | [93ddcf57a64ed201db564cd6cc0bde5f033d38402d5f2c36521bd80a64449dcb](https://preview.cexplorer.io/tx/93ddcf57a64ed201db564cd6cc0bde5f033d38402d5f2c36521bd80a64449dcb) | 4873797 | USDCx | ADA/USD | 600 USDCx | 16.5 USDCx | 0.0987 | 2026-11-19 22:24:33 | 2026-11-26 22:24:33 | Expired |
+| 8 | [5c368c492c31cf7d88f85fd27cff6666e857299781d11998993332f7d44f244b](https://preview.cexplorer.io/tx/5c368c492c31cf7d88f85fd27cff6666e857299781d11998993332f7d44f244b) | 4874443 | USDCx | ADA/USD | 36 USDCx | 10 USDCx | 0.125 | 2026-11-20 02:59:41 | 2026-11-27 02:59:41 | Expired. Paid in USDCx only |
 | 9 | [8619d1a5fd55a65e54855f4d593732cc5a6912984fe9081aa8b8523d9ea5bf2c](https://preview.cexplorer.io/tx/8619d1a5fd55a65e54855f4d593732cc5a6912984fe9081aa8b8523d9ea5bf2c) | 4874556 | USDCx | USDT/USD | 50 USDCx | 10 USDCx | 0.90 | 2026-11-20 03:40:17 | 2026-11-27 03:40:17 | Buyer cancel |
-| 10 | [ec59f865247380193e18f097a73fe33840d8369f9a992d3572437ce795bd1b4f](https://preview.cexplorer.io/tx/ec59f865247380193e18f097a73fe33840d8369f9a992d3572437ce795bd1b4f) | 4874853 | USDCx | ADA/USD | 36 USDCx | 10 USDCx | 0.125 | 2026-11-20 05:38:13 | 2026-11-27 05:38:13 | Open. Paid in USDCx only |
+| 10 | [ec59f865247380193e18f097a73fe33840d8369f9a992d3572437ce795bd1b4f](https://preview.cexplorer.io/tx/ec59f865247380193e18f097a73fe33840d8369f9a992d3572437ce795bd1b4f) | 4874853 | USDCx | ADA/USD | 36 USDCx | 10 USDCx | 0.125 | 2026-11-20 05:38:13 | 2026-11-27 05:38:13 | Expired. Paid in USDCx only |
 | 11 | [45f2c12b04d48d56d61c8d1941ee6423c38dbfd45af8f22f8ca7df6edc07643f](https://preview.cexplorer.io/tx/45f2c12b04d48d56d61c8d1941ee6423c38dbfd45af8f22f8ca7df6edc07643f) | 4890316 | USDCx | FluidTokens event, second slot | 17 USDCx | 10 USDCx | 0.5 | 2026-11-24 21:18:27 | 2026-12-01 21:18:27 | Claimed |
 
 Each premium is the instance's minimum except sale 7's 16.5 USDCx. These are test sheets chosen to
-exercise the path, and they are no guide to market pricing. An open sale can be expired 48 hours
-after its expiry, so sale 1 is the first due, from 2026-11-27 22:09:03.
+exercise the path, and they are no guide to market pricing. A sale can be expired 48 hours after its
+expiry; the Expires are in [The Expires](#the-expires).
 
 Every sale except sale 2 carries the relay's mark at metadata label 1986. Sale 2 was built together
 with the loan beside it and carries none. The validators do not read the mark.
@@ -118,6 +118,25 @@ leg to its underwriter: [ad2f5100c8203639e66cc1464c9ba3584af2673738647431c15204d
 [34fae59e6f92e3e14419384d148a2bdcb7779fa908e9eefc880e0d7d35ea69ce](https://preview.cexplorer.io/tx/34fae59e6f92e3e14419384d148a2bdcb7779fa908e9eefc880e0d7d35ea69ce)
 (height 4874599). Its whole contents went to the owner's key under the offer's own stake credential,
 less the 0.273097 tADA network fee.
+
+## The Expires
+
+The five ADA/USD sales still open on 2026-11-26 ran their terms with no trigger. ADA's lowest price
+in any of those terms was 0.13319 USD on Coinbase, at 2026-11-21 06:15 UTC, above every strike. Each
+was expired after the 48-hour grace that follows its term. Each Expire burned the position's markers
+and returned the leg to its underwriter under the same stake credential.
+
+| Sale | Tx | Height | Time (UTC) | Returned |
+|------|----|--------|------------|----------|
+| 7 | [f3207c9f13476a126816c09ea64527ed424a17640c3640c565c05e030bd45e20](https://preview.cexplorer.io/tx/f3207c9f13476a126816c09ea64527ed424a17640c3640c565c05e030bd45e20) | 4906016 | 2026-11-28 23:04:42 | 450 USDCx and 8,622,102,701 qUSDCx |
+| 1 | [bcb888e3d8704341ceee4c8fdf811b2ec11da664a3715af28b40edc1e83166e5](https://preview.cexplorer.io/tx/bcb888e3d8704341ceee4c8fdf811b2ec11da664a3715af28b40edc1e83166e5) | 4914346 | 2026-12-01 03:10:27 | 50 tADA |
+| 10 | [e232613f3428c8e4c5ef49fbc21c0d6d97535fe0e5466069635497039dce5a75](https://preview.cexplorer.io/tx/e232613f3428c8e4c5ef49fbc21c0d6d97535fe0e5466069635497039dce5a75) | 4914371 | 2026-12-01 03:20:33 | 27 USDCx and 517,326,163 qUSDCx |
+| 2 | [2df70e717f8240e199ae60436d7d10082c2dfc251839249d4516afc59fc7bd2d](https://preview.cexplorer.io/tx/2df70e717f8240e199ae60436d7d10082c2dfc251839249d4516afc59fc7bd2d) | 4914399 | 2026-12-01 03:30:14 | 25 tADA |
+| 8 | [c7c94045d367e9c99f005657649a47bd8cc8e551b09e6aba839aa228c0a99bb7](https://preview.cexplorer.io/tx/c7c94045d367e9c99f005657649a47bd8cc8e551b09e6aba839aa228c0a99bb7) | 4914423 | 2026-12-01 03:40:37 | 27 USDCx and 517,326,163 qUSDCx |
+
+The legs of sales 7, 8 and 10 held qUSDCx receipts, and the receipts went back with them. The sixth
+Expire, of sale 4, is under [FluidTokens liquidation cover](#fluidtokens-liquidation-cover). Every
+sale on this generation has now settled.
 
 ## Liqwid receipts as backing
 
@@ -256,6 +275,5 @@ the 0.761445 tADA network fee. It is the first Claim on this generation to pay o
 
 This is preview, with test ADA, test tokens and an unaudited generation, which will be audited at its code
 freeze. Two Claims have run, both on FluidTokens liquidation events. No price feed has triggered a
-Claim on this generation. The sales still open can be
-settled from 2026-11-27. The Babel-fee tank is our deployment of FluidTokens' Aquarium validators with its own
+Claim on this generation. The Babel-fee tank is our deployment of FluidTokens' Aquarium validators with its own
 oracle, and that combination has had no independent review.
