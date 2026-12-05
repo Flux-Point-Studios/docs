@@ -18,7 +18,7 @@ next generation on Cardano preview, both with test ADA.
 | Network | State |
 |---------|-------|
 | Preprod | The Sovereign Book is deployed and has run the full lifecycle: Barrier cover on ADA and Depeg cover on USDC sold, buyer cancels, five Expires, and one Claim paid on a real ADA fall through a sold strike. A SaturnSwap swap sold with its cover in one transaction is on chain too. See [Preprod Proof](preprod-proof.md). |
-| Preview | The next generation is live, with its ADA and USDCx instances, since 2026-11-18. Ten sales, three buyer cancels, one Claim paid on a FluidTokens liquidation and one Expire are on chain, as is a row added to the asset table through governance. See [Preview Proof](preview-proof.md). |
+| Preview | The next generation is live, with its ADA and USDCx instances, since 2026-11-18. Eleven sales are on chain and all have settled: three buyer cancels, two Claims paid on FluidTokens liquidations and six Expires. A row added to the asset table through governance is on chain too. See [Preview Proof](preview-proof.md). |
 | Mainnet | New cover sales have been paused since 2026-09-04 for the move to the Book. The prior vault generation remains deployed, and its liquidity providers can withdraw. |
 | Audit | No generation of the Book has been independently audited yet. The next generation will be audited at its code freeze, before any mainnet launch. |
 
@@ -112,9 +112,9 @@ It will be audited at its code freeze. Mainnet comes after that audit. Its trans
 | Integration | State |
 |-------------|-------|
 | SaturnSwap swap-plus-insure | Live on preprod. One transaction fills a SaturnSwap V3 order and sells USDC Depeg cover from the Book, signed in a mobile wallet. See [The Depeg sales](preprod-proof.md#the-depeg-sales). The SaturnSwap interface for it is not yet on SaturnSwap's public site |
-| FluidTokens V4 liquidation cover | Live on preview. A loan's liquidation through FluidTokens paid a 30 tADA Claim, and a loan and its cover have opened in one transaction. See [FluidTokens liquidation cover](preview-proof.md#fluidtokens-liquidation-cover) |
+| FluidTokens V4 liquidation cover | Live on preview. Two loans' liquidations through FluidTokens paid Claims, 30 tADA on the first event slot and 17 USDCx of cover on the second, and a loan and its cover have opened in one transaction. See [FluidTokens liquidation cover](preview-proof.md#fluidtokens-liquidation-cover) |
 | Indigo | Sold on the prior generation, not yet relaunched on the Book |
-| Liqwid | Live on preview. USDCx offers hold qUSDCx receipts from Liqwid's preview market as backing, and five sales have drawn on them. See [Liqwid receipts as backing](preview-proof.md#liqwid-receipts-as-backing). No Claim has paid in receipts yet |
+| Liqwid | Live on preview. USDCx offers hold qUSDCx receipts from Liqwid's preview market as backing, and six sales have drawn on them. See [Liqwid receipts as backing](preview-proof.md#liqwid-receipts-as-backing). One Claim has paid partly in receipts, and three Expires returned them to their underwriters |
 | Babel fees | Live on preview. A buyer pays the premium and every ADA part of a sale in USDCx through a tank built on FluidTokens' Aquarium validators. See [Paying in USDCx with no ADA](preview-proof.md#paying-in-usdcx-with-no-ada) |
 | Surf | Surf's services relaunched in November 2026. Re-integration against the Book to follow, with no date set |
 | Lending and credit lines | Cover that pays before a borrower's position reaches liquidation or recovery. Design stage, see [Cover for Lending Positions](lending-cover.md) |
