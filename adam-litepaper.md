@@ -53,7 +53,7 @@ sweep / revoke (owner key) ─────────────────�
 
 ADAM v2 has not launched publicly. At launch it requires no pass and no subscription; usage is billed per transaction.
 
-T1/T2 ADAM Launch Pass holders are covered by the [cMATRA Token Merger](materios/cmatra-token-merger/faq.md#33a-i-hold-a-t1-or-t2-adam-launch-pass-will-i-lose-access-to-adam-if-i-surrender-it) (redemption window closes December 4, 2026). Surrendering a pass does not cost you ADAM access.
+T1/T2 ADAM Launch Pass holders are covered by the [cMATRA Token Merger](materios/cmatra-token-merger/faq.md#33a-i-hold-a-t1-or-t2-adam-launch-pass-will-i-lose-access-to-adam-if-i-surrender-it) (the redemption window closed on December 4, 2026). Surrendering a pass did not cost ADAM access.
 
 ***
 

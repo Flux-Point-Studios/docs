@@ -6,7 +6,7 @@ description: >-
 
 # Proof-of-Inference Litepaper (Legacy)
 
-> **Superseded — kept for the record.** Proof-of-Inference (PoI) evolved into **[Orynq](README.md)**, Flux Point Studios' verifiable-AI stack on the [Materios blockchain](../materios/README.md). The $AGENT-based economics described in the original litepaper — job fees paid in $AGENT, the 70/28/1/1 fee split, epoch-rolled staker payouts, inference-pool bonds, and $AGENT-weighted governance — are **retired and will not ship**. There are no $AGENT rewards, staker fee-shares, or PoI governance going forward. $AGENT is being consolidated into **cMATRA** under the [cMATRA Token Merger](../materios/cmatra-token-merger/README.md); holders can surrender it at the [official portal](https://fluxpointstudios.com/matra-merger) until **December 4, 2026**.
+> **Superseded — kept for the record.** Proof-of-Inference (PoI) evolved into **[Orynq](README.md)**, Flux Point Studios' verifiable-AI stack on the [Materios blockchain](../materios/README.md). The $AGENT-based economics described in the original litepaper — job fees paid in $AGENT, the 70/28/1/1 fee split, epoch-rolled staker payouts, inference-pool bonds, and $AGENT-weighted governance — are **retired and will not ship**. There are no $AGENT rewards, staker fee-shares, or PoI governance going forward. $AGENT was consolidated into **cMATRA** under the [cMATRA Token Merger](../materios/cmatra-token-merger/README.md), whose redemption window closed on **December 4, 2026**.
 
 ***
 
@@ -21,11 +21,11 @@ The verification idea was right. The token economics wrapped around it were not 
 | PoI-era design                                        | Current equivalent                                                                                                          |
 | ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
 | Signed inference receipts, anchored on Cardano (2222) | **Orynq receipts** — threshold-attested on Materios, batch-anchored to Cardano L1 under label **8746**                       |
-| $AGENT as gas / Babel-fee job payments                | Ordinary **Materios network fees** — MATRA holdings generate MOTRA capacity, which pays per-receipt fees                     |
-| 28% staker fee-share, epoch-rolled payouts            | **Retired.** Network security is compensated with validator and attestor **block rewards** from published emission schedules |
+| $AGENT as gas / Babel-fee job payments                | Ordinary **Materios network fees** — paid in MOTRA capacity, planned to be generated from cMATRA                              |
+| 28% staker fee-share, epoch-rolled payouts            | **Retired.** Network security will be compensated with validator and attestor **rewards in cMATRA** from the emission sub-buckets |
 | $AGENT inference-pool bonds and slashing              | **Attestor bond/slash economics** on Materios (Attestor Emissions sub-bucket)                                                |
-| PoI governance ($AGENT-weighted voting)               | **Retired.** Materios chain governance, carried by MATRA as governance decentralizes                                         |
-| $AGENT token                                          | Consolidating into **cMATRA → MATRA**, the network token of the Materios blockchain, via the merger                          |
+| PoI governance ($AGENT-weighted voting)               | **Retired.** Materios chain governance, planned to move to Cardano contracts in which cMATRA holders vote                     |
+| $AGENT token                                          | Consolidated into **cMATRA**, the network token of the Materios blockchain, via the merger                                   |
 
 ## Where to go instead
 

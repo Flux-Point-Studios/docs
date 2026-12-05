@@ -26,7 +26,7 @@ The Witness Network inverts all three:
 |---|---|---|
 | Who decides "up"? | The operator | M-of-N independent phones |
 | Cryptographic provenance | None | Android Key Attestation chain rooted at Google's hardware CA |
-| Skin in the game | None | Slashable MATRA bond per attestor (v2) |
+| Skin in the game | None | Slashable cMATRA bond per attestor (v2) |
 
 The same Android Key Attestation chain that banks use to gate sensitive operations is what gates a Witness Network attestor. A divergent attestation is provable on chain, in real time, by anyone.
 
@@ -151,9 +151,9 @@ End-to-end install-to-first-probe takes under 60 seconds in practice on a clean 
 
 ### Compensation
 
-v1 ships in observe-only mode. v2 (Q3 2026) introduces:
+v1 ships in observe-only mode. v2 (planned, no date) introduces:
 
-- **MATRA reward emission** per attested probe
+- **cMATRA rewards** per attested probe
 - **Slashable bond** for divergent attestations
 - **Heat-map dashboard** ranking attestors by uptime + agreement
 
@@ -180,7 +180,7 @@ Every new Witness multiplies the network's value to the others:
 
 - **More witnesses → more URLs covered → better-grained uptime maps.** Adding a phone in Manila doesn't dilute the network — it adds an observation point the others can't replicate.
 - **More witnesses → harder to corrupt a result.** An adversary controlling 10% of witnesses can't move the threshold M-of-N reading. The cost of attack scales with N.
-- **More witnesses → more MATRA demand.** v2 rewards scale with total network capacity, sized to keep marginal-witness incentives positive.
+- **More witnesses → more cMATRA demand.** v2 rewards scale with total network capacity, sized to keep marginal-witness incentives positive.
 
 The network is permissionless. We don't gatekeep on country, carrier, device model, or operator identity. The TEE attestation is the gate.
 
@@ -211,7 +211,7 @@ Periodic Materios checkpoints anchor to Cardano L1 via metadata-label-2222. A Wi
 | Phase | Quarter | Deliverable |
 |---|---|---|
 | **v1: Live** | Q2 2026 | TEE-attested URL probe, multi-arch verifier, APK self-registration, on-chain anchoring (DONE) |
-| **v2: Rewards + slashing** | Q3 2026 | MATRA reward emission, slashable bond, divergent-attestation auto-dispute |
+| **v2: Rewards + slashing** | Planned | cMATRA rewards, slashable bond, divergent-attestation auto-dispute |
 | **v3: Probe diversity** | Q4 2026 | TLS-CT, RPC liveness, version-drift, geographic-latency probes |
 | **v4: Subscriber API** | Q1 2027 | Pay-per-query gateway over the witness dataset (consume from any chain via x402 or Cardano metadata) |
 | **v5: Federated sub-networks** | Q2 2027 | Domain-scoped witness pools (e.g. "all Manila witnesses", "all Pixel 9+ witnesses") for SLO-shaped queries |

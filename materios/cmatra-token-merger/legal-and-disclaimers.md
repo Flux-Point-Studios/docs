@@ -7,13 +7,13 @@ description: >-
 
 # Legal & Disclaimers
 
-This page sets the legal context for participating in the cMATRA Token Merger. Read it before you redeem. The redemption window closes on **December 4, 2026**. The counsel-approved disclosures rendered on the live [redemption portal](https://fluxpointstudios.com/matra-merger) and the FPS [Terms of Service](https://fluxpointstudios.com/tos) are the canonical form; if anything here conflicts with the portal disclosures or the ToS, the portal and the ToS control.
+This page sets the legal context for the cMATRA Token Merger. The redemption window closed on **December 4, 2026**. The counsel-approved disclosures rendered on the live [redemption portal](https://fluxpointstudios.com/matra-merger) and the FPS [Terms of Service](https://fluxpointstudios.com/tos) are the canonical form; if anything here conflicts with the portal disclosures or the ToS, the portal and the ToS control.
 
 ***
 
 ## Not Investment Advice
 
-cMATRA and MATRA are **utility tokens**. MATRA is the native network token of the Materios blockchain; cMATRA is its Cardano-side transitional form. Their intended use is operating, securing, and governing the network — not investment.
+cMATRA is a **utility token**: the network token of the Materios blockchain, held on Cardano. Its intended use is operating, securing, and governing the network — not investment. MATRA is the Materios chain's internal balance ([FAQ Q5](faq.md#5-what-exactly-is-cmatra)).
 
 * Nothing on this page — or anywhere else in the cMATRA docs, the FPS Discord, the litepaper, or the rate table — constitutes investment advice, financial advice, legal advice, or tax advice.
 * Nothing here constitutes an offer to sell, or a solicitation of an offer to buy, a security in any jurisdiction.
@@ -22,7 +22,7 @@ cMATRA and MATRA are **utility tokens**. MATRA is the native network token of th
 
 ### Staking rewards are network rewards, not revenue share
 
-Any MATRA a holder may earn through delegation or validation is a **protocol-level block reward** paid by the Materios network for validation work and delegated security — the same category as Cardano's ADA staking rewards. Such rewards:
+Any cMATRA a holder may earn through delegation, validation or attestation is a **protocol-level reward** paid for validation work and delegated security — the same category as Cardano's ADA staking rewards. Such rewards:
 
 * are funded by the published Validator and Attestor Emissions sub-buckets — not by Flux Point Studios;
 * are **not** interest, dividends, revenue share, profit share, or any other claim on FPS or any affiliate;
@@ -40,12 +40,12 @@ Participating in the cMATRA merger carries real risk. The following list is not 
 
 * The Cardano-side merger contracts and the Materios chain are software. Software has bugs.
 * AI red-team attacks, peer review, and a public testnet (`materios_preprod_v6`) reduce, but do not eliminate, the chance of a critical bug surfacing during or after launch.
-* A bug in the surrender script, the cMATRA minting script, the bridge contracts, or the Materios runtime could result in **loss of funds, frozen funds, or incorrect minting**.
+* A bug in the surrender script, the cMATRA minting script, or the Materios runtime could result in **loss of funds, frozen funds, or incorrect minting**.
 * See [Attacked, with dates](launch-readiness.md#attacked-with-dates) for how the code is tested.
 
 ### Market risk
 
-* cMATRA and MATRA will be traded on at least one CLOB and on AMM secondary venues. Trading is voluntary and subject to ordinary market forces.
+* cMATRA will be traded on at least one CLOB and on AMM secondary venues. Trading is voluntary and subject to ordinary market forces.
 * **Price can go to zero.** No protocol mechanism guarantees a floor.
 * **Liquidity can disappear.** Maker rebates, Protocol-Owned Liquidity, and other Liquidity sub-bucket programs are designed to keep depth healthy, but none of them are price guarantees. If maker quotes are pulled, spreads widen and slippage rises.
 * **Volatility is normal at launch.** Initial price discovery on a new token routinely produces 30%+ daily swings. Do not redeem capital you cannot afford to see at half price.
@@ -54,7 +54,6 @@ Participating in the cMATRA merger carries real risk. The following list is not 
 
 * The merger is operated by Flux Point Studios under the Materios protocol. The on-chain validators, the publishing scripts, and the launch package are operated by humans.
 * **Admin keys exist.** A multisig-controlled administrator key holds permissions over the merger contracts (e.g. closing the surrender path at the deadline, withdrawing unreleased cMATRA from the public pool after expiry). Key compromise, key holder coercion, or operator error are non-zero risks.
-* **Bridges are not yet operational.** cMATRA at launch is a Cardano-native asset. The Materios bridge — which moves cMATRA into MATRA on the Materios chain — is future work. See [FAQ Q37](faq.md#37-do-i-need-to-bridge-to-materios-immediately-after-redeeming). When the bridge ships, it introduces its own counterparty surface (validator signers, peg reserve solvency).
 * **Wallet and custodian risk.** If your Cardano wallet is compromised, or if you delegate custody to a third party (exchange, custodian, contract), you can lose access to your cMATRA. Materios cannot recover lost or stolen tokens.
 
 ### Regulatory risk
@@ -95,7 +94,7 @@ The full counsel-approved restricted-persons clause, dispute-resolution terms (U
 **Token redemption may be a taxable event in your jurisdiction.**
 
 * No part of this site is tax advice.
-* Consult a qualified tax professional licensed in your jurisdiction before redeeming or trading cMATRA or MATRA.
+* Consult a qualified tax professional licensed in your jurisdiction before redeeming or trading cMATRA.
 * Materios will not file or remit tax on your behalf, and does not issue tax forms beyond what is legally required of the operating entity.
 * Keep your own records: surrender transaction hashes, on-chain timestamps, the rate at which you redeemed, and any subsequent trades. Block explorers are public but transient — back up the data you need.
 
@@ -134,5 +133,5 @@ If anything on this page conflicts with the final launch package, the final laun
 
 ***
 
-**Version:** 1.1 | **Launch:** May 28, 2026 | **Window closes:** December 4, 2026 | **Last updated:** July 31, 2026\
+**Version:** 1.2 | **Launch:** May 28, 2026 | **Window closed:** December 4, 2026 | **Last updated:** December 5, 2026\
 **Owner:** Flux Point Studios.

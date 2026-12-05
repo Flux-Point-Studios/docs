@@ -8,11 +8,11 @@ Welcome to the official documentation for Flux Point Studios products and protoc
 <td><a href=".gitbook/assets/logo.png">logo.png</a></td>
 </tr>
 <tr>
-<td><a href="materios/">Materios Partner Chain</a><br>Substrate-based partner chain for certified data anchoring and AI verification, secured by MATRA — its native network token</td>
+<td><a href="materios/">Materios Partner Chain</a><br>Substrate-based partner chain for certified data anchoring and AI verification, with cMATRA as its network token</td>
 <td><a href=".gitbook/assets/logo.png">logo.png</a></td>
 </tr>
 <tr>
-<td><a href="materios/cmatra-token-merger/README.md">cMATRA Token Merger</a><br>Trade 7 legacy assets for cMATRA — the Cardano-side form of the Materios network token</td>
+<td><a href="materios/cmatra-token-merger/README.md">cMATRA Token Merger</a><br>How 7 legacy assets became cMATRA, the Materios network token</td>
 <td><a href=".gitbook/assets/logo.png">logo.png</a></td>
 </tr>
 <tr>
@@ -40,8 +40,8 @@ Welcome to the official documentation for Flux Point Studios products and protoc
 ## Quick Links
 
 - **[Aegis](aegis/)** - Parametric cover from the Sovereign Book, on preprod. See the [on-chain proof](aegis/preprod-proof.md)
-- **[Materios Partner Chain](materios/README.md)** - The blockchain behind MATRA: consensus, nodes, SPO onboarding, roadmap
-- **[cMATRA Token Merger](materios/cmatra-token-merger/README.md)** - Surrender legacy assets for the Materios network token — window closes December 4, 2026
+- **[Materios Partner Chain](materios/README.md)** - The blockchain behind cMATRA: consensus, nodes, SPO onboarding, roadmap
+- **[cMATRA Token Merger](materios/cmatra-token-merger/README.md)** - How legacy assets became cMATRA, the Materios network token — the redemption window closed December 4, 2026
 - **[SaturnSwap](saturnswap/)** - Cardano-native order-book DEX
 - **[Orynq](proof-of-inference/README.md)** - Verifiable AI: attested receipts anchored via Materios to Cardano
 - **[Orynq SDK](proof-of-inference/orynq-sdk.md)** - Anchor AI process traces
