@@ -119,9 +119,12 @@ It will be audited at its code freeze. Mainnet comes after that audit. Its trans
 | Surf | Surf's services relaunched in November 2026. Re-integration against the Book to follow, with no date set |
 | Lending and credit lines | Cover that pays before a borrower's position reaches liquidation or recovery. Design stage, see [Cover for Lending Positions](lending-cover.md) |
 
-The published TypeScript SDK,
-[`@fluxpointstudios/aegis-sdk`](https://www.npmjs.com/package/@fluxpointstudios/aegis-sdk), targets
-the prior generation. Its re-cut against the Book is part of the SaturnSwap work.
+The TypeScript SDK, [aegis-sdk](https://github.com/Flux-Point-Studios/aegis-sdk), carries the
+Book client on its main branch: cover requests, quotes, a check of each presented sale against the
+buyer's own chain reads, underwriter offers, the buyer's cancel and the `aegis-book` CLI, on
+preview. The npm release
+[`@fluxpointstudios/aegis-sdk`](https://www.npmjs.com/package/@fluxpointstudios/aegis-sdk)
+`1.0.5-v4.0` still targets the prior generation until the next release.
 
 ## Earlier generations
 

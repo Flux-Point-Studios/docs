@@ -62,7 +62,9 @@ its marks and the cover verifies the signature.
 An app that builds its own transactions can place the cover sale beside its own steps in one
 transaction, as SaturnSwap does with a swap. On preview, one transaction has opened a FluidTokens
 loan and sold its cover to the borrower. The quote and build routes are part of the hosted API.
-A Book client for the TypeScript SDK is not published yet.
+The TypeScript SDK's Book client covers the same flow from the buyer's side, with a check of the
+presented sale against the buyer's own chain reads before signing; see
+[`src/book.ts`](https://github.com/Flux-Point-Studios/aegis-sdk/blob/main/src/book.ts).
 
 ## Cover on the liquidation event
 
