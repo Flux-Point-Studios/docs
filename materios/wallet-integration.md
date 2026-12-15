@@ -4,7 +4,7 @@ Materios is a Substrate chain, but it is **not** a stock Substrate chain. Two de
 will break an integration that assumes the defaults, and both fail in ways that are easy
 to misdiagnose. Read this page before writing signing code.
 
-Everything below was verified against live preprod on 2026-08-25.
+The connection facts were re-read from live preprod on 2026-12-15; the rest was verified on 2026-08-25.
 
 ## Connection facts
 
@@ -13,8 +13,8 @@ Everything below was verified against live preprod on 2026-08-25.
 | RPC (WebSocket) | `wss://materios.fluxpointstudios.com/preprod-rpc` |
 | Chain | `Materios Preprod v6` |
 | Genesis hash | `0x0e46e33f639a56cc8780fd871d9a15e16d99af248526f907cb560cb40849f7bf` |
-| Spec version | 235 |
-| **Transaction version** | **4** |
+| Spec version | 243 |
+| **Transaction version** | **7** |
 | Block time | 6 seconds |
 | Finality | GRANDPA |
 | `system_properties.ss58Format` | 42 |

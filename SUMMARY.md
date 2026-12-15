@@ -16,6 +16,7 @@
 * [Overview](materios/README.md)
 * [Wallet & SDK Integration](materios/wallet-integration.md)
 * [Mainnet Roadmap](materios/mainnet-roadmap.md)
+* [Mainnet Genesis](materios/mainnet-genesis.md)
 * [Cardano L1 Anchoring](materios/cardano-anchoring.md)
 * [Intent Settlement](materios/intent-settlement.md)
 * [Node Requirements](materios/node-requirements.md)
