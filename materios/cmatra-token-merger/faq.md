@@ -531,7 +531,7 @@ Updates come through the Materios channels.
 
 ### 47. When is Materios mainnet?
 
-No date is set. The [Mainnet Roadmap](../mainnet-roadmap.md) lists what remains, and the date will be announced on the Materios channels. Until then Materios runs as a preprod network that anchors to Cardano mainnet.
+Mainnet genesis was fixed on 15 December 2026, and block 1 can be authored no earlier than 20 December 2026, 22:00 UTC. [Mainnet Genesis](../mainnet-genesis.md) has the genesis hash and the Cardano transactions behind it, and the network is announced live on the Materios channels once its launch checks pass. The preprod network keeps running as the test network.
 
 ### 48. Is cMATRA tied to Aegis?
 
@@ -549,5 +549,5 @@ The Cardano registration contract is merged in [matra-token-merger](https://gith
 
 ***
 
-**Version:** 7.4 | **Date:** December 5, 2026 | **Status:** Public — redemption window closed December 4, 2026\
+**Version:** 7.5 | **Date:** December 15, 2026 | **Status:** Public — redemption window closed December 4, 2026\
 **Companion documents:** Litepaper, eligibility rules, fixed rate table, legacy reward reconciliation package, validator incentives spec

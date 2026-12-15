@@ -1,10 +1,22 @@
 ---
-description: Materios mainnet readiness tracker — current status and remaining milestones
+description: Materios mainnet tracker — genesis set, block 1 from 20 December 2026, and the milestones after launch
 ---
 
 # Mainnet Roadmap
 
-Materios is currently running as a **preprod network** (`materios_preprod_v6`, runtime spec 235) with live data, real game integrations, and mainnet Cardano anchoring. This page tracks what's done and what remains before the network is designated as mainnet.
+Materios mainnet's genesis was fixed on 15 December 2026, and block 1 can be authored no earlier than **20 December 2026, 22:00 UTC** ([Mainnet Genesis](mainnet-genesis.md)). The **preprod network** (`materios_preprod_v6`, runtime spec 243) keeps running as the test network, with live data, real game integrations and mainnet Cardano anchoring. This page tracks what's done and what remains.
+
+***
+
+## Mainnet: Genesis Set
+
+- **Cardano setup done** — governance initialised, D-parameter (4, 0) and the 4 launch validators registered on Cardano mainnet on 15 December 2026
+- **Genesis lock** — 1 cMATRA locked on Cardano under a 2-of-3 treasury native script, its datum the genesis hash, backs the 0.941763 MATRA genesis issues
+- **Reproducible** — the release node builds from source to the same sha256, and the chain spec was built four times on three machines with identical bytes
+- **Signed off** — the launch manifest is signed by the launch key pinned in the materios repository, and every sudo and guardian key has proved possession
+- **Block 1** — no earlier than 20 December 2026, 22:00 UTC, the first session of Cardano epoch 675
+
+Hashes, transactions and the steps before block 1: [Mainnet Genesis](mainnet-genesis.md).
 
 ***
 
@@ -20,7 +32,7 @@ The Materios preprod network (`materios_preprod_v6`) is fully operational with r
 - **Runtime overrides** — IOG IDP-None fallback + Ariadne output dedup ship as `--wasm-runtime-overrides`; upstream fixes pending
 - **GRANDPA finality** — Working with 4 permissioned validators (Gemtek, 2× GMKtec Ultra 6, MacBook Pro M1 native arm64)
 
-The preprod network uses the same codebase, pallets, and protocols that will run on mainnet. The transition is about token economics and governance, not a rewrite. The previous staging/preview network is deprecated.
+Preprod runs the same codebase, pallets and protocols as mainnet. The previous staging/preview network is deprecated.
 
 ***
 
@@ -54,6 +66,9 @@ The preprod network uses the same codebase, pallets, and protocols that will run
 | MOTRA projected balance | Done | Runtime v115 — `motra_getBalance` RPC returns projected balance for fresh accounts immediately. |
 | Preprod chain launch | Done | Runtime spec 235 — clean genesis (`materios_preprod_v6`), 5-seat committee, GRANDPA finality working. Operators bootstrap from the current-room snapshot. |
 | Validator key rotation | Done | Production keypairs (mnemonic-derived, April 12 2026). External validators joining. |
+| Mainnet genesis | Done | 15 December 2026 — Cardano setup, genesis lock, chain spec built four times, launch key pinned ([details](mainnet-genesis.md)) |
+| Mainnet block 1 | Scheduled | No earlier than 20 December 2026, 22:00 UTC |
+| Governance keys to an offline signing station | Planned | After launch: sudo and guardian keys on hardware cards, the Cardano governance authority to a multisig |
 | Cardano governance contracts | Planned | On-chain voting by cMATRA holders via Cardano smart contracts |
 
 ### Token Economics
@@ -110,25 +125,29 @@ A **Strategic Allocation** of 30M cMATRA (3% of supply) is reserved for institut
 
 ## Network Parameters
 
-| Parameter | Current (preprod) | Mainnet target |
-|-----------|------------------|----------------|
-| Runtime version | spec 235, tx version 4 (MATRA 6-dec, MOTRA 15-dec) | TBD |
-| Chain ID | `materios_preprod_v6` | `materios` |
+| Parameter | Preprod | Mainnet (at block 1) |
+|-----------|---------|----------------------|
+| Runtime version | spec 243, tx version 7 (MATRA 6-dec, MOTRA 15-dec) | spec 244, tx version 7 (MATRA 6-dec, MOTRA 15-dec) |
+| Chain ID | `materios_preprod_v6` | `materios_mainnet` |
 | Block time | 6 seconds | 6 seconds |
 | Finality | GRANDPA BFT | GRANDPA BFT |
-| Validators | 4 permissioned cores + 1 SPO-registered (D = `(15, 1)`) | 7–15+ |
-| Attestation threshold | 2-of-N | 2-of-N (scales with committee) |
+| Validators | 4 permissioned cores + 1 SPO-registered (D = `(15, 1)`) | 4 permissioned (D = `(4, 0)`); registered seats open by a D-parameter update |
+| Attestation threshold | 2-of-N | 2-of-3 |
 | Cardano anchoring | Mainnet, label `8746` | Same |
-| Governance | 2-of-3 multisig | Cardano governance contracts |
+| Governance | 2-of-3 multisig | 2-of-3 sudo multisig and 2-of-2 guardian; Cardano governance contracts planned |
 | WASM overrides | None needed | None |
 
 ***
 
 ## Timeline
 
-The mainnet transition depends primarily on the cMATRA token merger, whose 6-month public redemption window closed on December 4, 2026. The merger defines the initial cMATRA distribution, which is a prerequisite for stake-weighted rewards and Cardano governance. No mainnet date is set; it will be announced on the Materios channels.
+| Date | Milestone |
+|------|-----------|
+| 4 December 2026 | cMATRA public redemption window closed |
+| 15 December 2026 | Mainnet genesis fixed: Cardano setup and genesis lock on Cardano mainnet |
+| 20 December 2026, 22:00 UTC | Earliest block 1; the network is announced live once the launch preflight passes against the running validators |
 
-All infrastructure milestones (pipeline, anchoring, attestation, multisig governance, validator key rotation) are already complete. The remaining work is token economics and decentralization.
+The cMATRA token merger defines the initial cMATRA distribution, which stake-weighted rewards and Cardano governance build on. After launch the remaining work is token economics and decentralization: cMATRA → MOTRA generation, registered validator seats, stake-weighted rewards and Cardano governance contracts.
 
 ### Long-term sustainability
 

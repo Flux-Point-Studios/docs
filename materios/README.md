@@ -67,12 +67,22 @@ Materios Chain          Cardano L1
 
 ## Current Network
 
+### Mainnet (genesis set)
+
+- **Chain**: `materios_mainnet` (`Materios`)
+- **Genesis hash**: `0x045fc1e5e730b19f25bdc6371eb6cf0821609456d67243fb6a11442b1d595836`
+- **Runtime version**: spec **244**, transaction version **7**
+- **Block 1**: no earlier than 20 December 2026, 22:00 UTC
+- **Validators**: 4 permissioned, D-parameter `(4, 0)`
+- **Governance**: 2-of-3 multisig sudo, 2-of-2 guardian
+- **Details**: [Mainnet Genesis](mainnet-genesis.md). RPC, bootnodes and the raw chain spec are published when the network goes live.
+
 ### Preprod (active)
 
 > **🧪 Preprod is a public testnet.** Native token on this network is **tMATRA** — testnet tokens with no economic value. Operating a node here is for testing, demonstrating uptime, and previewing mainnet workflows; it is not a revenue stream. Mainnet, with rewards paid in cMATRA on Cardano, launches per the [Mainnet Roadmap](mainnet-roadmap.md).
 
 - **Chain**: `materios_preprod_v6` (`system_chain` reports `Materios Preprod v6`)
-- **Runtime version**: spec **235**, transaction version **4**
+- **Runtime version**: spec **243**, transaction version **7**
 - **Token decimals**: MATRA 6, MOTRA 15
 - **Validators**: 5-seat committee — 4 FPS permissioned cores + 1 SPO-registered seat
 - **D-parameter**: `(15, 1)` — 15 permissioned seats, 1 registered seat
@@ -84,7 +94,7 @@ Materios Chain          Cardano L1
 - **Gateway**: `https://materios.fluxpointstudios.com/preprod-blobs`
 - **Explorer**: [fluxpointstudios.com/materios/explorer](https://fluxpointstudios.com/materios/explorer)
 - **Genesis hash**: `0x0e46e33f639a56cc8780fd871d9a15e16d99af248526f907cb560cb40849f7bf`
-- **Node bootstrap**: restore the current-room snapshot, not a from-genesis replay — see [Current-snapshot bootstrap](current-snapshot-bootstrap.md).
+- **Node bootstrap**: restore the current-room snapshot. A fresh node replaying preprod from genesis stalls at block 0; [Current-snapshot bootstrap](current-snapshot-bootstrap.md) has the recipe.
 
 > **Integrating a wallet or SDK?** Materios has two deviations from a stock Substrate
 > chain that will break a naive integration: a non-standard fee extension and an SS58
@@ -99,6 +109,7 @@ The original preview/staging network (`materios_staging`, runtime 115, 5 validat
 
 ## Next Steps
 
+- [Mainnet Genesis](mainnet-genesis.md) — The mainnet genesis, its Cardano transactions and the steps before block 1
 - [Mainnet Roadmap](mainnet-roadmap.md) — Current status and remaining milestones for mainnet
 - [Cardano L1 Anchoring](cardano-anchoring.md) — Metadata format for Materios checkpoint transactions on Cardano mainnet
 - [Operator Guide](operator-guide.md) — Become an attestation operator with a single command
