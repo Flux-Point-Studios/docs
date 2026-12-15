@@ -30,7 +30,7 @@ The Materios preprod network (`materios_preprod_v6`) is fully operational with r
 - **Permissionless SPO validators** — Cardano preprod SPOs can register via `smart-contracts register` and compete for the open registered committee seat (D = `(15, 1)`); see [SPO Onboarding](spo-onboarding.md)
 - **~12-second certification** — Receipts go from submitted to certified in approximately 12 seconds
 - **Runtime overrides** — IOG IDP-None fallback + Ariadne output dedup ship as `--wasm-runtime-overrides`; upstream fixes pending
-- **GRANDPA finality** — Working with 4 permissioned validators (Gemtek, 2× GMKtec Ultra 6, MacBook Pro M1 native arm64)
+- **GRANDPA finality** — Working with 4 permissioned validators
 
 Preprod runs the same codebase, pallets and protocols as mainnet. The previous staging/preview network is deprecated.
 

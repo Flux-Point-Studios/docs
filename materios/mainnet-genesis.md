@@ -19,13 +19,13 @@ Materios mainnet's genesis was fixed on **15 December 2026**. Block 1 can be aut
 | Runtime code hash (blake2-256 of `:code`) | `0x69b70928a946b5a11386e820bde2c9890cfbb39be9957b9db5e095a9e56828b7` |
 | Node release | `materios-node` built from commit [`18c2c4ac`](https://github.com/Flux-Point-Labs/materios/commit/18c2c4ac3aa467840e7f30e2e3bd612aac6c4113), sha256 `0x35a8405b13c1db77b64a478628a0540af79f7f775a13fbdd664bf1f77297d744` |
 
-The raw chain spec is published with the bootnode list when the network goes live, and its sha256 must match the one above. After block 1, the launch preflight runs its full check against the running validators. The network is announced live only after that check passes.
+The raw chain spec is published when the network goes live, and its sha256 must match the one above. The bootnode list is published alongside it, outside the spec file. After block 1, the launch preflight runs its full check against the running validators. The network is announced live only after that check passes.
 
 ***
 
 ## How it was built
 
-**The node** builds reproducibly from source. On any machine with Docker and git:
+**The node** builds reproducibly from source. On any machine with Docker and git (a Linux host that is not x86-64 also needs amd64 emulation, which Docker Desktop includes):
 
 ```
 git clone https://github.com/Flux-Point-Labs/materios && cd materios
@@ -40,7 +40,7 @@ The script pins the Rust image by digest and builds for x86-64 Linux, which is w
 
 - twice on the Flux Point Studios build host (x86-64 Linux);
 - once on a validator, with the release node it runs;
-- once on a separate Apple-silicon Mac. That build compiled the node itself from source for x86-64, ran under emulation with no network access, and reported its hashes before seeing ours.
+- once on a separate Apple-silicon Mac. That machine compiled the node from source for x86-64, built the spec with it under emulation and with no network access, and reported its hashes before seeing ours.
 
 The launch manifest is checked by the launch preflight in [`tools/launch-preflight`](https://github.com/Flux-Point-Labs/materios/tree/4a89b167040885acd091d31c279bc9bc8188f220/tools/launch-preflight), which refuses a genesis that breaks any of its rules. The manifest is signed by the launch key pinned in [`launch_keys.json`](https://github.com/Flux-Point-Labs/materios/blob/4a89b167040885acd091d31c279bc9bc8188f220/tools/launch-preflight/launch_keys.json) at commit `4a89b167`.
 
@@ -66,7 +66,7 @@ The partner-chain setup and the genesis lock are Cardano mainnet transactions:
 
 ### The genesis lock
 
-Genesis issues **941,763 MATRA base units (0.941763 MATRA)**. That is the whole supply of the chain-native balance, held by the chain's own accounts for deposits; nothing is minted after genesis.
+Genesis issues **941,763 MATRA base units (0.941763 MATRA)**. That is the whole supply of the chain-native balance, held by the chain's own accounts for their deposits and the MOTRA their calls cost. The runtime mints nothing after genesis. Only a sudo call, which waits in a public timelock the guardian can veto, can change the issuance.
 
 It is backed by **1 cMATRA** (1,000,000 base units) locked on Cardano at [`addr1w9cvjxfr37fd5rnglfutm287rrs98zgg7zr9lekd5awh3hck0p4cm`](https://cexplorer.io/address/addr1w9cvjxfr37fd5rnglfutm287rrs98zgg7zr9lekd5awh3hck0p4cm). That address is a native script that needs 2 of 3 treasury keyholders to spend. The lock output carries the genesis hash as its inline datum, so it backs this chain and no other.
 
@@ -87,7 +87,7 @@ The preflight refuses a genesis if its lock:
 | Block time / finality | 6 seconds / GRANDPA |
 | Attestation committee | 3 attestors, threshold 2 |
 | Sudo | 2-of-3 multisig |
-| Guardian | 2-of-2 multisig |
+| Guardian | 2-of-2 multisig that can veto a timelocked sudo call during its delay |
 | Proofs of possession | Each sudo and guardian member key signed a challenge bound to this genesis; the signatures are in the signed manifest |
 | Cardano governance authority | One key at launch (its policy is readable on chain) |
 
@@ -105,6 +105,6 @@ After launch:
 2. After Cardano epoch 675 begins (20 December 2026, 21:44:51 UTC), the genesis-stage preflight runs again against a Cardano mainnet index. On 15 December it refused only the start date.
 3. The validators start, and block 1 is authored in the session from 22:00 UTC.
 4. The full launch preflight runs against the running validators. When it passes, the network is announced live with its RPC endpoint, bootnodes and chain spec.
-5. Day-one services follow: the public RPC, the blob gateway, the attestation daemons and Cardano anchoring.
+5. Then the public RPC, the blob gateway, the attestation daemons and Cardano anchoring come up. Each is announced when it runs.
 
 The [Mainnet Roadmap](mainnet-roadmap.md) tracks the milestones after launch.

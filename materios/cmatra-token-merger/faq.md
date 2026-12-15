@@ -523,7 +523,7 @@ The focus change does not change cMATRA. It stays on Cardano, and the fixed supp
 
 Development continues where Materios is used today: anchoring. The chain stays maintained and open to new users and partners:
 
-* Cardano SPOs can register as validators ([SPO Onboarding](../spo-onboarding.md)).
+* Cardano SPOs can register as validators on preprod ([SPO Onboarding](../spo-onboarding.md)). Mainnet launches with 0 registered seats; a D-parameter update opens them.
 * Operators can join the attestation committee ([Operator Guide](../operator-guide.md)).
 * Builders can anchor data to Cardano through Materios ([Cardano L1 Anchoring](../cardano-anchoring.md)).
 

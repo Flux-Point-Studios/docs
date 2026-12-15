@@ -79,7 +79,7 @@ Materios Chain          Cardano L1
 
 ### Preprod (active)
 
-> **🧪 Preprod is a public testnet.** Native token on this network is **tMATRA** — testnet tokens with no economic value. Operating a node here is for testing, demonstrating uptime, and previewing mainnet workflows; it is not a revenue stream. Mainnet, with rewards paid in cMATRA on Cardano, launches per the [Mainnet Roadmap](mainnet-roadmap.md).
+> **🧪 Preprod is a public testnet.** Native token on this network is **tMATRA** — testnet tokens with no economic value. Operating a node here is for testing, demonstrating uptime, and previewing mainnet workflows; it is not a revenue stream. Mainnet block 1 is scheduled for 20 December 2026 ([Mainnet Genesis](mainnet-genesis.md)); rewards paid in cMATRA on Cardano are planned on the [Mainnet Roadmap](mainnet-roadmap.md).
 
 - **Chain**: `materios_preprod_v6` (`system_chain` reports `Materios Preprod v6`)
 - **Runtime version**: spec **243**, transaction version **7**
