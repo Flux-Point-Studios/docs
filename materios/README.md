@@ -67,19 +67,19 @@ Materios Chain          Cardano L1
 
 ## Current Network
 
-### Mainnet (genesis set)
+### Mainnet (live)
 
 - **Chain**: `materios_mainnet` (`Materios`)
 - **Genesis hash**: `0x045fc1e5e730b19f25bdc6371eb6cf0821609456d67243fb6a11442b1d595836`
 - **Runtime version**: spec **244**, transaction version **7**
-- **Block 1**: no earlier than 20 December 2026, 22:00 UTC
-- **Validators**: 4 permissioned, D-parameter `(4, 0)`
+- **Block 1**: `0xb4542fabf6ab8edd0a2582f7819bdf08e905c605cbd0547a81b20f996a284ddd`, 20 December 2026, 22:41:06 UTC
+- **Validators**: 4 permissioned seats, D-parameter `(4, 0)`; 3 author blocks until the fourth seat moves to a new host
 - **Governance**: 2-of-3 multisig sudo, 2-of-2 guardian
-- **Details**: [Mainnet Genesis](mainnet-genesis.md). RPC, bootnodes and the raw chain spec are published when the network goes live.
+- **Details**: [Mainnet Genesis](mainnet-genesis.md). The public RPC, the bootnodes and the raw chain spec are published together.
 
 ### Preprod (active)
 
-> **🧪 Preprod is a public testnet.** Native token on this network is **tMATRA** — testnet tokens with no economic value. Operating a node here is for testing, demonstrating uptime, and previewing mainnet workflows; it is not a revenue stream. Mainnet block 1 is scheduled for 20 December 2026 ([Mainnet Genesis](mainnet-genesis.md)); rewards paid in cMATRA on Cardano are planned on the [Mainnet Roadmap](mainnet-roadmap.md).
+> **🧪 Preprod is a public testnet.** Native token on this network is **tMATRA** — testnet tokens with no economic value. Operating a node here is for testing, demonstrating uptime, and previewing mainnet workflows; it is not a revenue stream. Mainnet has been live since 20 December 2026 ([Mainnet Genesis](mainnet-genesis.md)); rewards paid in cMATRA on Cardano are planned on the [Mainnet Roadmap](mainnet-roadmap.md).
 
 - **Chain**: `materios_preprod_v6` (`system_chain` reports `Materios Preprod v6`)
 - **Runtime version**: spec **243**, transaction version **7**
@@ -109,7 +109,7 @@ The original preview/staging network (`materios_staging`, runtime 115, 5 validat
 
 ## Next Steps
 
-- [Mainnet Genesis](mainnet-genesis.md) — The mainnet genesis, its Cardano transactions and the steps before block 1
+- [Mainnet Genesis](mainnet-genesis.md) — The mainnet genesis, its Cardano transactions and block 1
 - [Mainnet Roadmap](mainnet-roadmap.md) — Current status and remaining milestones for mainnet
 - [Cardano L1 Anchoring](cardano-anchoring.md) — Metadata format for Materios checkpoint transactions on Cardano mainnet
 - [Operator Guide](operator-guide.md) — Become an attestation operator with a single command

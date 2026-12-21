@@ -523,7 +523,7 @@ The focus change does not change cMATRA. It stays on Cardano, and the fixed supp
 
 Development continues where Materios is used today: anchoring. The chain stays maintained and open to new users and partners:
 
-* Cardano SPOs can register as validators on preprod ([SPO Onboarding](../spo-onboarding.md)). Mainnet launches with 0 registered seats; a D-parameter update opens them.
+* Cardano SPOs can register as validators on preprod ([SPO Onboarding](../spo-onboarding.md)). Mainnet launched with 0 registered seats; a D-parameter update opens them.
 * Operators can join the attestation committee ([Operator Guide](../operator-guide.md)).
 * Builders can anchor data to Cardano through Materios ([Cardano L1 Anchoring](../cardano-anchoring.md)).
 
@@ -531,7 +531,7 @@ Updates come through the Materios channels.
 
 ### 47. When is Materios mainnet?
 
-Mainnet genesis was fixed on 15 December 2026, and block 1 can be authored no earlier than 20 December 2026, 22:00 UTC. [Mainnet Genesis](../mainnet-genesis.md) has the genesis hash and the Cardano transactions behind it, and the network is announced live on the Materios channels once its launch checks pass. The preprod network keeps running as the test network.
+Mainnet is live. Its genesis was fixed on 15 December 2026, block 1 was authored on 20 December 2026 at 22:41:06 UTC, and the launch checks passed against the running validators at 22:45:31 UTC. [Mainnet Genesis](../mainnet-genesis.md) has the genesis hash, the block 1 hash and the Cardano transactions behind them. The public RPC is announced on the Materios channels when it runs. The preprod network keeps running as the test network.
 
 ### 48. Is cMATRA tied to Aegis?
 

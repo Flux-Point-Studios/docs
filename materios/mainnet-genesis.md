@@ -1,10 +1,10 @@
 ---
-description: Materios mainnet genesis — what is fixed, how it was built, the Cardano transactions behind it, and what remains before block 1
+description: Materios mainnet genesis — what is fixed, how it was built, the Cardano transactions behind it, and block 1
 ---
 
 # Mainnet Genesis
 
-Materios mainnet's genesis was fixed on **15 December 2026**. Block 1 can be authored no earlier than **20 December 2026, 22:00 UTC**: the first Materios session that starts in Cardano epoch 675. That is the first epoch whose committee data includes the validators registered on Cardano on 15 December. A partner chain reads its committee from the Cardano ledger two epochs back.
+Materios mainnet's genesis was fixed on **15 December 2026**. **Block 1 was authored on 20 December 2026 at 22:41:06 UTC**, in Cardano epoch 675. That is the first epoch whose committee data includes the validators registered on Cardano on 15 December. A partner chain reads its committee from the Cardano ledger two epochs back. The launch preflight passed against the running validators at 22:45:31 UTC, and the network is live.
 
 ***
 
@@ -15,11 +15,12 @@ Materios mainnet's genesis was fixed on **15 December 2026**. Block 1 can be aut
 | Chain | `materios_mainnet` (`Materios`), token `MATRA`, 6 decimals, SS58 prefix 42 |
 | **Genesis hash** | **`0x045fc1e5e730b19f25bdc6371eb6cf0821609456d67243fb6a11442b1d595836`** |
 | Raw chain spec, sha256 | `a15daf1d87d8668e06381c3635502c43d7d7cc122d4bb8a79ad1c2ee5bb4cac2` (1,803,281 bytes) |
+| **Block 1** | **`0xb4542fabf6ab8edd0a2582f7819bdf08e905c605cbd0547a81b20f996a284ddd`**, 20 December 2026, 22:41:06 UTC |
 | Runtime | `materios` spec 244, transaction version 7 |
 | Runtime code hash (blake2-256 of `:code`) | `0x69b70928a946b5a11386e820bde2c9890cfbb39be9957b9db5e095a9e56828b7` |
 | Node release | `materios-node` built from commit [`18c2c4ac`](https://github.com/Flux-Point-Labs/materios/commit/18c2c4ac3aa467840e7f30e2e3bd612aac6c4113), sha256 `0x35a8405b13c1db77b64a478628a0540af79f7f775a13fbdd664bf1f77297d744` |
 
-The raw chain spec is published when the network goes live, and its sha256 must match the one above. The bootnode list is published alongside it, outside the spec file. After block 1, the launch preflight runs its full check against the running validators. The network is announced live only after that check passes.
+The raw chain spec and the bootnode list are published together with the public RPC endpoint. The spec's sha256 must match the one above, and the bootnode list sits outside the spec file.
 
 ***
 
@@ -83,8 +84,8 @@ The preflight refuses a genesis if its lock:
 
 | | At block 1 |
 |---|---|
-| Validators | 4 permissioned validators run by Flux Point Studios. D-parameter (4, 0): registered (SPO) seats are 0 at launch, and the Cardano governance authority can open them by updating the D-parameter. |
-| Block time / finality | 6 seconds / GRANDPA |
+| Validators | 4 permissioned seats held by Flux Point Studios. D-parameter (4, 0): registered (SPO) seats are 0 at launch, and the Cardano governance authority can open them by updating the D-parameter. Three validators author blocks from block 1. The fourth seat moves to a new host through a Cardano governance update, and its slots stay empty until then. |
+| Block time / finality | 6-second slots / GRANDPA |
 | Attestation committee | 3 attestors, threshold 2 |
 | Sudo | 2-of-3 multisig |
 | Guardian | 2-of-2 multisig that can veto a timelocked sudo call during its delay |
@@ -99,12 +100,12 @@ After launch:
 
 ***
 
-## Before block 1
+## Launch
 
-1. Each validator receives the raw chain spec, checks its sha256 against the one above, and stages its node without starting it.
-2. After Cardano epoch 675 begins (20 December 2026, 21:44:51 UTC), the genesis-stage preflight runs again against a Cardano mainnet index. On 15 December it refused only the start date.
-3. The validators start, and block 1 is authored in the session from 22:00 UTC.
-4. The full launch preflight runs against the running validators. When it passes, the network is announced live with its RPC endpoint, bootnodes and chain spec.
-5. Then the public RPC, the blob gateway, the attestation daemons and Cardano anchoring come up. Each is announced when it runs.
+1. Each validator received the raw chain spec, checked its sha256 against the one above, and staged its node without starting it.
+2. Cardano epoch 675 began at 21:44:51 UTC on 20 December 2026. The genesis-stage preflight passed against a Cardano mainnet index at 22:01 UTC.
+3. The validators started at 22:01 UTC. Block 1 came at 22:41:06 UTC, after the validators' Cardano index caught up to the Cardano tip and finished building its indexes.
+4. The full launch preflight passed against the running validators at 22:45:31 UTC, signed by the pinned launch key.
+5. Next come the public RPC with the bootnodes and the raw chain spec, then the blob gateway, the attestation daemons and Cardano anchoring. Each is announced when it runs.
 
 The [Mainnet Roadmap](mainnet-roadmap.md) tracks the milestones after launch.
