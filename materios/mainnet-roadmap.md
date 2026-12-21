@@ -131,7 +131,7 @@ A **Strategic Allocation** of 30M cMATRA (3% of supply) is reserved for institut
 |-----------|---------|----------------------|
 | Runtime version | spec 243, tx version 7 (MATRA 6-dec, MOTRA 15-dec) | spec 244, tx version 7 (MATRA 6-dec, MOTRA 15-dec) |
 | Chain ID | `materios_preprod_v6` | `materios_mainnet` |
-| Block time | 6 seconds | 6-second slots |
+| Block time | 6 seconds | 6 seconds per slot; about 8 seconds per block while 3 of 4 seats author |
 | Finality | GRANDPA BFT | GRANDPA BFT |
 | Validators | 4 permissioned cores + 1 SPO-registered (D = `(15, 1)`) | 4 permissioned seats (D = `(4, 0)`), 3 authoring until the fourth seat moves host; registered seats open by a D-parameter update |
 | Attestation threshold | 2-of-N | 2-of-3 |

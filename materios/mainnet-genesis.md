@@ -20,7 +20,7 @@ Materios mainnet's genesis was fixed on **15 December 2026**. **Block 1 was auth
 | Runtime code hash (blake2-256 of `:code`) | `0x69b70928a946b5a11386e820bde2c9890cfbb39be9957b9db5e095a9e56828b7` |
 | Node release | `materios-node` built from commit [`18c2c4ac`](https://github.com/Flux-Point-Labs/materios/commit/18c2c4ac3aa467840e7f30e2e3bd612aac6c4113), sha256 `0x35a8405b13c1db77b64a478628a0540af79f7f775a13fbdd664bf1f77297d744` |
 
-The raw chain spec and the bootnode list are published together with the public RPC endpoint. The spec's sha256 must match the one above, and the bootnode list sits outside the spec file.
+The raw chain spec and the bootnode list will be published together with the public RPC endpoint. The spec's sha256 must match the one above, and the bootnode list sits outside the spec file.
 
 ***
 
@@ -84,7 +84,7 @@ The preflight refuses a genesis if its lock:
 
 | | At block 1 |
 |---|---|
-| Validators | 4 permissioned seats held by Flux Point Studios. D-parameter (4, 0): registered (SPO) seats are 0 at launch, and the Cardano governance authority can open them by updating the D-parameter. Three validators author blocks from block 1. The fourth seat moves to a new host through a Cardano governance update, and its slots stay empty until then. |
+| Validators | 4 permissioned seats held by Flux Point Studios. D-parameter (4, 0): registered (SPO) seats are 0 at launch, and the Cardano governance authority can open them by updating the D-parameter. Three validators author blocks from block 1. The fourth seat moves to a new host through a Cardano governance update, and its slots stay empty until that update takes effect two Cardano epochs later. |
 | Block time / finality | 6-second slots / GRANDPA |
 | Attestation committee | 3 attestors, threshold 2 |
 | Sudo | 2-of-3 multisig |
@@ -104,8 +104,8 @@ After launch:
 
 1. Each validator received the raw chain spec, checked its sha256 against the one above, and staged its node without starting it.
 2. Cardano epoch 675 began at 21:44:51 UTC on 20 December 2026. The genesis-stage preflight passed against a Cardano mainnet index at 22:01 UTC.
-3. The validators started at 22:01 UTC. Block 1 came at 22:41:06 UTC, after the validators' Cardano index caught up to the Cardano tip and finished building its indexes.
-4. The full launch preflight passed against the running validators at 22:45:31 UTC, signed by the pinned launch key.
+3. The validators started at 22:01 UTC, and block 1 came at 22:41:06 UTC.
+4. The launch preflight passed for the three running validators at 22:45:31 UTC, on the launch manifest signed by the pinned launch key. The fourth seat's node checks run when it starts.
 5. Next come the public RPC with the bootnodes and the raw chain spec, then the blob gateway, the attestation daemons and Cardano anchoring. Each is announced when it runs.
 
 The [Mainnet Roadmap](mainnet-roadmap.md) tracks the milestones after launch.
