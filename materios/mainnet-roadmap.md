@@ -1,22 +1,22 @@
 ---
-description: Materios mainnet tracker — genesis set, block 1 from 20 December 2026, and the milestones after launch
+description: Materios mainnet tracker — live since 20 December 2026, and the milestones after launch
 ---
 
 # Mainnet Roadmap
 
-Materios mainnet's genesis was fixed on 15 December 2026, and block 1 can be authored no earlier than **20 December 2026, 22:00 UTC** ([Mainnet Genesis](mainnet-genesis.md)). The **preprod network** (`materios_preprod_v6`, runtime spec 243) keeps running as the test network, with live data, real game integrations and mainnet Cardano anchoring. This page tracks what's done and what remains.
+Materios mainnet is live. Its genesis was fixed on 15 December 2026, and block 1 was authored on **20 December 2026 at 22:41:06 UTC** ([Mainnet Genesis](mainnet-genesis.md)). The **preprod network** (`materios_preprod_v6`, runtime spec 243) keeps running as the test network, with live data, real game integrations and mainnet Cardano anchoring. This page tracks what's done and what remains.
 
 ***
 
-## Mainnet: Genesis Set
+## Mainnet: Live
 
 - **Cardano setup done** — governance initialised, D-parameter (4, 0) and the 4 launch validators registered on Cardano mainnet on 15 December 2026
 - **Genesis lock** — 1 cMATRA locked on Cardano under a 2-of-3 treasury native script, its datum the genesis hash, backs the 0.941763 MATRA genesis issues
 - **Reproducible** — the release node builds from source to the same sha256, and the chain spec was built four times on three machines with identical bytes
 - **Signed off** — the launch manifest is signed by the launch key pinned in the materios repository, and every sudo and guardian key has proved possession
-- **Block 1** — no earlier than 20 December 2026, 22:00 UTC, the first session of Cardano epoch 675
+- **Block 1** — 20 December 2026, 22:41:06 UTC, in Cardano epoch 675; the launch preflight passed against the running validators at 22:45:31 UTC
 
-Hashes, transactions and the steps before block 1: [Mainnet Genesis](mainnet-genesis.md).
+Hashes, transactions and the launch record: [Mainnet Genesis](mainnet-genesis.md).
 
 ***
 
@@ -67,7 +67,9 @@ Preprod runs the same codebase, pallets and protocols as mainnet. The previous s
 | Preprod chain launch | Done | Runtime spec 235 — clean genesis (`materios_preprod_v6`), 5-seat committee, GRANDPA finality working. Operators bootstrap from the current-room snapshot. |
 | Validator key rotation | Done | Production keypairs (mnemonic-derived, April 12 2026). External validators joining. |
 | Mainnet genesis | Done | 15 December 2026 — Cardano setup, genesis lock, chain spec built four times, launch key pinned ([details](mainnet-genesis.md)) |
-| Mainnet block 1 | Scheduled | No earlier than 20 December 2026, 22:00 UTC |
+| Mainnet block 1 | Done | 20 December 2026, 22:41:06 UTC; launch preflight passed at 22:45:31 UTC |
+| Mainnet public RPC | Planned | Published with the bootnodes and the raw chain spec |
+| Fourth validator seat | Planned | Moves to a new host through a Cardano governance update |
 | Governance keys to an offline signing station | Planned | After launch: sudo and guardian keys on hardware cards, the Cardano governance authority to a multisig |
 | Cardano governance contracts | Planned | On-chain voting by cMATRA holders via Cardano smart contracts |
 
@@ -129,9 +131,9 @@ A **Strategic Allocation** of 30M cMATRA (3% of supply) is reserved for institut
 |-----------|---------|----------------------|
 | Runtime version | spec 243, tx version 7 (MATRA 6-dec, MOTRA 15-dec) | spec 244, tx version 7 (MATRA 6-dec, MOTRA 15-dec) |
 | Chain ID | `materios_preprod_v6` | `materios_mainnet` |
-| Block time | 6 seconds | 6 seconds |
+| Block time | 6 seconds | 6 seconds per slot; about 8 seconds per block while 3 of 4 seats author |
 | Finality | GRANDPA BFT | GRANDPA BFT |
-| Validators | 4 permissioned cores + 1 SPO-registered (D = `(15, 1)`) | 4 permissioned (D = `(4, 0)`); registered seats open by a D-parameter update |
+| Validators | 4 permissioned cores + 1 SPO-registered (D = `(15, 1)`) | 4 permissioned seats (D = `(4, 0)`), 3 authoring until the fourth seat moves host; registered seats open by a D-parameter update |
 | Attestation threshold | 2-of-N | 2-of-3 |
 | Cardano anchoring | Mainnet, label `8746` | Same |
 | Governance | 2-of-3 multisig | 2-of-3 sudo multisig and 2-of-2 guardian; Cardano governance contracts planned |
@@ -145,7 +147,7 @@ A **Strategic Allocation** of 30M cMATRA (3% of supply) is reserved for institut
 |------|-----------|
 | 4 December 2026 | cMATRA public redemption window closed |
 | 15 December 2026 | Mainnet genesis fixed: Cardano setup and genesis lock on Cardano mainnet |
-| 20 December 2026, 22:00 UTC | Earliest block 1; the network is announced live once the launch preflight passes against the running validators |
+| 20 December 2026 | Block 1 at 22:41:06 UTC; the launch preflight passed against the running validators at 22:45:31 UTC, and the network went live |
 
 The cMATRA token merger defines the initial cMATRA distribution, which stake-weighted rewards and Cardano governance build on. After launch the remaining work is token economics and decentralization: cMATRA → MOTRA generation, registered validator seats, stake-weighted rewards and Cardano governance contracts.
 
