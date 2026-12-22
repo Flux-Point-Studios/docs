@@ -4,18 +4,22 @@ description: SaturnSwap — Cardano-native order-book DEX with cross-chain routi
 
 # SaturnSwap
 
+{% hint style="danger" %}
+**SaturnSwap is offline.** Our server provider was breached in December 2026. Please don't trade,
+add funds or set up new books until we announce that it is back. We will post updates in the
+Flux Point Studios Discord. We will never send you a link by private message.
+{% endhint %}
+
 SaturnSwap is a **Cardano-native decentralized exchange** built by Flux Point Studios. It pairs
 an on-chain **central limit order book (CLOB)** with liquidity-pool depth, giving traders true
 limit orders and market orders on Cardano while keeping custody of their assets at all times.
 Beyond Cardano, SaturnSwap routes orders across a dozen external chains through an aggregator
 layer, and ships an AI trading assistant for natural-language swaps.
 
-Live at [saturnswap.io](https://saturnswap.io).
 
 ## Design goals
 
-- **Non-custodial by construction.** Every trade is a Cardano transaction the user signs in their
-  own wallet. SaturnSwap never holds user keys or funds.
+- **Wallet-signed trades.** Every trade is a Cardano transaction the user signs in their own wallet.
 - **Real order books on Cardano.** Most Cardano DEXs are pure AMMs. SaturnSwap adds a genuine
   limit-order book so traders can post resting orders at a chosen price, not just swap at spot.
 - **One signature, broad reach.** A single connected wallet can trade Cardano-native pairs and,
@@ -118,9 +122,7 @@ requests signatures for transactions the user explicitly initiates.
 
 ## Status
 
-SaturnSwap is **live on Cardano mainnet** at [saturnswap.io](https://saturnswap.io), with the v3
-interface (swap, tokens, orders, liquidity, leaderboard, portfolio, and the Aurora AI surface)
-in active development.
+SaturnSwap is offline. See the notice at the top of this page.
 
 ## Building on SaturnSwap?
 

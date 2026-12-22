@@ -432,18 +432,14 @@ Materios does **not** set a guaranteed opening market cap. Market cap depends on
 
 What Materios can publish in advance is the fixed supply model and the reference valuation package used to derive redemption weights.
 
-### 41a. Why launch on SaturnSwap (CLOB) instead of Minswap (AMM)?
+### 41a. Where will cMATRA trade?
 
-Materios chose a **CLOB-primary launch** on SaturnSwap for four reasons:
+The earlier launch-liquidity plan is withdrawn. It named SaturnSwap as the main venue, with
+secondary pools on Minswap and WingRiders and target depths for each. Those venues and depths no
+longer apply, and the plan for finishing the SaturnSwap launch sale is under review too.
 
-1. **Capital efficiency.** At the initial liquidity scale (~$250K per pair), a CLOB delivers tighter spreads and deeper effective depth than an AMM pool with the same capital, because capital can be concentrated around the mid-price as resting orders rather than spread along an x·y=k curve.
-2. **Native maker-rebate economics.** The Liquidity sub-bucket funds a maker-rebate program (5M cMATRA over 24 months, 50% annual decay, ~15 bps rebate on a 30 bps maker fee, 20% cap per market-maker address with two-sided-quote requirements). Maker rebates map cleanly onto CLOB economics; forcing them onto AMM LP rewards creates wrong incentives (farm-and-dump, no spread obligation).
-3. **Own infrastructure.** SaturnSwap is part of the same ecosystem Materios is building into (via CIP-68 Liftoff integration), which means the launch venue and the redemption venue share operational context, incident response, and upgrade cadence.
-4. **Price discovery.** An order book makes the launch price legible in real time (visible bids and asks) rather than derived from whatever size happens to hit a bonding curve.
-
-**Secondary AMM listings on Minswap and WingRiders** provide retail access for users and aggregators that only interact with AMMs. Arbitrageurs keep prices aligned between the CLOB and the AMMs. These AMM pools are smaller than the CLOB book and are intentionally designed as arbitrage targets, not as the primary price-discovery venue.
-
-Materios considered a Liquidity Bootstrapping Pool (LBP) and decided against it: the offshore-entity and legal overhead ($30–80K legal, 2–3 month timeline) is not worth it at the $270K launch-pair scale.
+A revised plan is being prepared. No venue, pool size or date is set. It will be announced in the
+Flux Point Studios Discord and published here.
 
 ***
 

@@ -1,5 +1,11 @@
 # Security evidence and its scope
 
+{% hint style="danger" %}
+**SaturnSwap is offline.** Our server provider was breached in December 2026. Please don't trade,
+add funds or set up new books until we announce that it is back. We will post updates in the
+Flux Point Studios Discord. We will never send you a link by private message.
+{% endhint %}
+
 Point-in-time audits are not enough for code that changes every week, so MMaaS is attacked
 continuously and every result is dated. An AI red team attacks the validator and the keeper. What it
 finds gets fixed and re-attacked before it ships. A full combined run (validator, keeper, backend and

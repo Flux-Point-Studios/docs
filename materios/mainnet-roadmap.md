@@ -112,12 +112,12 @@ Long-term governance will be managed through Cardano smart contracts, enabling c
 
 ### 4. Launch Liquidity
 
-Seed the cMATRA/ADA and cMATRA/USDM markets on **SaturnSwap CLOB** (primary) with secondary AMM listings on Minswap and WingRiders at launch. Funded by the 27.5M Liquidity sub-bucket plus a strategic pair-sourcing arrangement:
+The earlier launch-liquidity plan is withdrawn. It named SaturnSwap as the main venue, with
+secondary pools on Minswap and WingRiders and target depths for each. Those venues and depths no
+longer apply, and the plan for finishing the SaturnSwap launch sale is under review too.
 
-- **SaturnSwap CLOB:** $250K book depth within 2% of mid at launch; resting orders at 25/50/100/200/400 bps from mid.
-- **Minswap AMM:** $75–100K depth.
-- **WingRiders AMM:** $25–50K depth.
-- **Maker-rebate program:** 5M cMATRA over 24 months, 50% annual decay, ~15 bps rebate on 30 bps maker fee, 20% cap per MM address with two-sided-quote requirements.
+A revised plan is being prepared. No venue, pool size or date is set. It will be announced in the
+Flux Point Studios Discord and published here.
 
 ### 5. Strategic Fundraise
 

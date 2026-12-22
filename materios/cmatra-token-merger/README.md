@@ -91,12 +91,12 @@ The Liquidity bucket breaks down as 17.5M for Protocol-Owned DEX Liquidity (POL)
 
 ## Launch Venue
 
-Materios is launching cMATRA on **[SaturnSwap](https://saturnswap.io)**, a Central Limit Order Book (CLOB) DEX on Cardano, as the primary venue.
+The earlier launch-liquidity plan is withdrawn. It named SaturnSwap as the main venue, with
+secondary pools on Minswap and WingRiders and target depths for each. Those venues and depths no
+longer apply, and the plan for finishing the SaturnSwap launch sale is under review too.
 
-* **Primary venue — SaturnSwap CLOB:** cMATRA/ADA and cMATRA/USDM pairs, seeded with resting orders at 25/50/100/200/400 bps from mid. Target book depth: $250K within 2% of mid at launch. CLOB gives better capital efficiency and price discovery than AMMs for a launch of this size; native maker-rebate economics are also a better fit than fixed-schedule LP mining.
-* **Secondary venues — AMMs:** [Minswap](https://minswap.org) ($75–100K depth) and [WingRiders](https://www.wingriders.com) ($25–50K depth) for users and routers that only interact with AMMs. These act as arbitrage targets against the CLOB.
-
-A CLOB-primary launch is enabled by SaturnSwap's CIP-68 Liftoff integration, which lets new tokens list with full order-book functionality on day one rather than waiting for AMM liquidity to deepen. The maker-rebate program funded by the Liquidity sub-bucket (5M cMATRA over 24 months, 50% annual decay, paid in cMATRA at ~15 bps of a 30 bps maker fee, 20% cap per market-maker address with two-sided-quote requirements) keeps spread tight from the first block.
+A revised plan is being prepared. No venue, pool size or date is set. It will be announced in the
+Flux Point Studios Discord and published here.
 
 ***
 

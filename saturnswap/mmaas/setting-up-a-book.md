@@ -6,6 +6,12 @@ description: >-
 
 # Setting up a book
 
+{% hint style="danger" %}
+**SaturnSwap is offline.** Our server provider was breached in December 2026. Please don't trade,
+add funds or set up new books until we announce that it is back. We will post updates in the
+Flux Point Studios Discord. We will never send you a link by private message.
+{% endhint %}
+
 {% hint style="warning" %}
 Funding new books through the page is closed until a combined red-team run against the release
 that will take funds returns GREEN. You can still prove your wallet by signing the consent

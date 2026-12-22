@@ -7,6 +7,12 @@ description: >-
 
 # What MMaaS is
 
+{% hint style="danger" %}
+**SaturnSwap is offline.** Our server provider was breached in December 2026. Please don't trade,
+add funds or set up new books until we announce that it is back. We will post updates in the
+Flux Point Studios Discord. We will never send you a link by private message.
+{% endhint %}
+
 A new Cardano token usually has no resting bid and no resting ask. Someone who wants to buy has
 nothing to lift; someone who wants to sell has nothing to hit. The usual fix is to hand a market
 maker your inventory and hope.
