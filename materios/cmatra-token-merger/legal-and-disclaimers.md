@@ -45,7 +45,7 @@ Participating in the cMATRA merger carries real risk. The following list is not 
 
 ### Market risk
 
-* cMATRA will be traded on at least one CLOB and on AMM secondary venues. Trading is voluntary and subject to ordinary market forces.
+* No trading venue for cMATRA is set, and none is guaranteed. Any trading is voluntary and subject to ordinary market forces.
 * **Price can go to zero.** No protocol mechanism guarantees a floor.
 * **Liquidity can disappear.** Maker rebates, Protocol-Owned Liquidity, and other Liquidity sub-bucket programs are designed to keep depth healthy, but none of them are price guarantees. If maker quotes are pulled, spreads widen and slippage rises.
 * **Volatility is normal at launch.** Initial price discovery on a new token routinely produces 30%+ daily swings. Do not redeem capital you cannot afford to see at half price.

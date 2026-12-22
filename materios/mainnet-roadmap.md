@@ -97,7 +97,7 @@ Seven legacy Cardano assets (AGENT, SHARDS, and 5 NFT collections) consolidated 
   - Attestor Emissions — 65M (6.5%)
   - Ecosystem Treasury — 40M (4%)
   - Strategic Allocation — 30M (3%) — long-term on-chain vesting
-  - Liquidity — 27.5M (2.75%) — POL, CLOB maker rebates, 5M unallocated until governance assigns it
+  - Liquidity — 27.5M (2.75%) — POL, maker rebates, 5M unallocated until governance assigns it
 - 6-month public redemption window (May 28 – December 4, 2026, now closed)
 
 See the full merger specification: [cMATRA Token Merger](https://docs.fluxpointstudios.com/materios-partner-chain/cmatra-token-merger)
@@ -117,7 +117,7 @@ secondary pools on Minswap and WingRiders and target depths for each. Those venu
 longer apply, and the plan for finishing the SaturnSwap launch sale is under review too.
 
 A revised plan is being prepared. No venue, pool size or date is set. It will be announced in the
-Flux Point Studios Discord and published here.
+[Flux Point Studios Discord](https://discord.gg/MfYUMnfrJM) and published here.
 
 ### 5. Strategic Fundraise
 

@@ -8,8 +8,8 @@ description: >-
 
 {% hint style="danger" %}
 **SaturnSwap is offline.** Our server provider was breached in December 2026. Please don't trade,
-add funds or set up new books until we announce that it is back. We will post updates in the
-Flux Point Studios Discord. We will never send you a link by private message.
+add funds or set up new books. No return date is set. We will post updates in the
+[Flux Point Studios Discord](https://discord.gg/MfYUMnfrJM). We will never send you a link by private message.
 {% endhint %}
 
 This guide is for developers building **on top of** SaturnSwap — aggregators, routers, bots,
@@ -19,7 +19,7 @@ re-implementing the on-chain transaction logic.
 You do **not** build SaturnSwap transactions yourself. You call the public GraphQL API, which
 returns a ready-to-sign transaction that already carries the Plutus redeemers and SaturnSwap's
 protocol co-signature. Your user signs it in their own wallet, you hand it back, and SaturnSwap
-submits it to the chain. Trades remain fully non-custodial.
+submits it to the chain.
 
 {% hint style="info" %}
 **Why route through the API instead of building txs directly?** SaturnSwap's validators charge a

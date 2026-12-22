@@ -8,8 +8,8 @@ description: >-
 
 {% hint style="danger" %}
 **SaturnSwap is offline.** Our server provider was breached in December 2026. Please don't trade,
-add funds or set up new books until we announce that it is back. We will post updates in the
-Flux Point Studios Discord. We will never send you a link by private message.
+add funds or set up new books. No return date is set. We will post updates in the
+[Flux Point Studios Discord](https://discord.gg/MfYUMnfrJM). We will never send you a link by private message.
 {% endhint %}
 
 Read this before you fund anything. Market making is not a yield product. You are holding both

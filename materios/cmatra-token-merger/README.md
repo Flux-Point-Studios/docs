@@ -85,7 +85,7 @@ The merger uses a fixed supply model with a **Network Incentives Reserve** carve
 | Liquidity (total)             |  27,500,000 |  2.75%  | Protocol-Owned Liquidity, maker rebates, 5M unallocated         |
 | **Total reserve**             | **277,500,000** | **27.75%** |                                                        |
 
-The Liquidity bucket breaks down as 17.5M for Protocol-Owned DEX Liquidity (POL), 5M for maker rebates on the CLOB launch venue, and 5M unallocated. The unallocated 5M was the bridge peg reserve. Materios no longer needs a bridge, so it is held until governance assigns it.
+The Liquidity bucket breaks down as 17.5M for Protocol-Owned DEX Liquidity (POL), 5M for maker rebates, and 5M unallocated. The unallocated 5M was the bridge peg reserve. Materios no longer needs a bridge, so it is held until governance assigns it.
 
 ***
 
@@ -96,7 +96,7 @@ secondary pools on Minswap and WingRiders and target depths for each. Those venu
 longer apply, and the plan for finishing the SaturnSwap launch sale is under review too.
 
 A revised plan is being prepared. No venue, pool size or date is set. It will be announced in the
-Flux Point Studios Discord and published here.
+[Flux Point Studios Discord](https://discord.gg/MfYUMnfrJM) and published here.
 
 ***
 

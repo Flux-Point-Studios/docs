@@ -8,8 +8,8 @@ description: >-
 
 {% hint style="danger" %}
 **SaturnSwap is offline.** Our server provider was breached in December 2026. Please don't trade,
-add funds or set up new books until we announce that it is back. We will post updates in the
-Flux Point Studios Discord. We will never send you a link by private message.
+add funds or set up new books. No return date is set. We will post updates in the
+[Flux Point Studios Discord](https://discord.gg/MfYUMnfrJM). We will never send you a link by private message.
 {% endhint %}
 
 {% hint style="warning" %}
@@ -611,7 +611,6 @@ Stated plainly, because acting on a stale claim here costs real money:
   grant.** Until then it says no market was found for your wallet, and "last worked" on the
   re-entry panel and a block explorer are the honest checks.
 
-None of these can take your funds, and none of them can stop you leaving: every exit is
-authorised by your signature alone.
+Closing your order and retiring your credential each need only your own signature.
 
 Next: [Risks, limits, and how to leave](risks-and-exit.md)

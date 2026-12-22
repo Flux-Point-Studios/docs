@@ -80,7 +80,7 @@ The five sub-buckets are:
 * **Attestor Emissions — 65M (6.5%)** — threshold-attestation rewards + bond/slash economics.
 * **Ecosystem Treasury — 40M (4%)** — grants, ecosystem dev funding, governance-directed programs.
 * **Strategic Allocation — 30M (3%)** — strategic/institutional partners, subject to long-term on-chain vesting.
-* **Liquidity — 27.5M (2.75%)** — 17.5M Protocol-Owned DEX Liquidity, 5M maker rebates on CLOB, and 5M unallocated until governance assigns it (formerly the bridge peg reserve).
+* **Liquidity — 27.5M (2.75%)** — 17.5M Protocol-Owned DEX Liquidity, 5M maker rebates, and 5M unallocated until governance assigns it (formerly the bridge peg reserve).
 
 ### 9. Why does Materios need a Network Incentives Reserve?
 
@@ -90,7 +90,7 @@ Because network security, launch liquidity, and ecosystem growth all have to be 
 2. **Attestor rewards** will be paid from the 65M Attestor Emissions sub-bucket, in cMATRA on Cardano, on mainnet.
 3. **Ecosystem growth** — grants and game integrations — comes from the 40M Ecosystem Treasury.
 4. **Strategic capital** — the 30M Strategic Allocation funds POL seeding, security audits, and team runway beyond the redemption window, under strict vesting.
-5. **Launch liquidity** — the 27.5M Liquidity sub-bucket seeds the CLOB and AMM pairs, funds maker rebates, and holds 5M unallocated until governance assigns it.
+5. **Launch liquidity** — the 27.5M Liquidity sub-bucket is set aside for Protocol-Owned Liquidity and maker rebates, with 5M unallocated until governance assigns it. How and where it is used is under review (see Q41a).
 
 Transaction fees are paid in MOTRA and consumed on use — **no cMATRA is ever burned**, and fee flow does not mint new cMATRA. Live pot balances and vesting schedules are visible on the [Materios explorer's Tokenomics State panel](https://fluxpointstudios.com/materios/explorer#overview).
 
@@ -439,7 +439,7 @@ secondary pools on Minswap and WingRiders and target depths for each. Those venu
 longer apply, and the plan for finishing the SaturnSwap launch sale is under review too.
 
 A revised plan is being prepared. No venue, pool size or date is set. It will be announced in the
-Flux Point Studios Discord and published here.
+[Flux Point Studios Discord](https://discord.gg/MfYUMnfrJM) and published here.
 
 ***
 
