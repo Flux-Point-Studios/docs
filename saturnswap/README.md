@@ -4,18 +4,21 @@ description: SaturnSwap — Cardano-native order-book DEX with cross-chain routi
 
 # SaturnSwap
 
+{% hint style="danger" %}
+**SaturnSwap is offline.** Our server provider was breached in December 2026. Please don't trade,
+add funds or set up new books. No return date is set. We will post updates in the
+[Flux Point Studios Discord](https://discord.gg/MfYUMnfrJM). We will never send you a link by private message.
+{% endhint %}
+
 SaturnSwap is a **Cardano-native decentralized exchange** built by Flux Point Studios. It pairs
 an on-chain **central limit order book (CLOB)** with liquidity-pool depth, giving traders true
-limit orders and market orders on Cardano while keeping custody of their assets at all times.
+limit orders and market orders on Cardano.
 Beyond Cardano, SaturnSwap routes orders across a dozen external chains through an aggregator
 layer, and ships an AI trading assistant for natural-language swaps.
 
-Live at [saturnswap.io](https://saturnswap.io).
-
 ## Design goals
 
-- **Non-custodial by construction.** Every trade is a Cardano transaction the user signs in their
-  own wallet. SaturnSwap never holds user keys or funds.
+- **Wallet-signed trades.** Every trade is a Cardano transaction the user signs in their own wallet.
 - **Real order books on Cardano.** Most Cardano DEXs are pure AMMs. SaturnSwap adds a genuine
   limit-order book so traders can post resting orders at a chosen price, not just swap at spot.
 - **One signature, broad reach.** A single connected wallet can trade Cardano-native pairs and,
@@ -60,7 +63,7 @@ implement each trade. It never signs on the user's behalf.
 
 ### Transaction flow
 
-Every state-changing action follows the same non-custodial pattern:
+Every state-changing action follows the same build-sign-submit pattern:
 
 1. **Build** — the client calls a GraphQL mutation (e.g. `createOrderTransaction`,
    `createLiquidityTransaction`); the backend returns an *unsigned* transaction.
@@ -108,19 +111,17 @@ requests signatures for transactions the user explicitly initiates.
 
 ## Security model
 
-- **Self-custody** — keys and funds never leave the user's wallet.
+- **Wallet signing** — users sign their own transactions. Funds in an open order or liquidity
+  position sit at an on-chain contract address until it is filled, cancelled or withdrawn.
 - **Validator-enforced settlement** — fills and cancellations are constrained by the on-chain
-  validators, not by backend trust. A malicious or buggy backend cannot move funds against the
-  validator rules.
+  validators.
 - **Reviewable actions** — every transaction (including AI-proposed ones) is shown before signing.
 - **Minimums and guardrails** — order minimums and slippage are validated client-side before a
   wallet prompt, with backend validation as the authoritative check.
 
 ## Status
 
-SaturnSwap is **live on Cardano mainnet** at [saturnswap.io](https://saturnswap.io), with the v3
-interface (swap, tokens, orders, liquidity, leaderboard, portfolio, and the Aurora AI surface)
-in active development.
+SaturnSwap is offline. See the notice at the top of this page.
 
 ## Building on SaturnSwap?
 

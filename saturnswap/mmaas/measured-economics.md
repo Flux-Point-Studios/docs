@@ -6,6 +6,12 @@ description: >-
 
 # Measured economics
 
+{% hint style="danger" %}
+**SaturnSwap is offline.** Our server provider was breached in December 2026. Please don't trade,
+add funds or set up new books. No return date is set. We will post updates in the
+[Flux Point Studios Discord](https://discord.gg/MfYUMnfrJM). We will never send you a link by private message.
+{% endhint %}
+
 The measured figures on this page come from settled preprod transactions on SaturnSwap's own
 book, its own taker filling its own maker. None of it is third-party flow, and the transaction
 ladder below links to each transaction it cites. The desk comparison uses published DAO
