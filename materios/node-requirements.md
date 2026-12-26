@@ -4,7 +4,7 @@ description: Hardware, software, keys, and infrastructure needed to run a Materi
 
 # Node Requirements
 
-> **🧪 Preprod is a public testnet.** Rewards on this network are paid in **tMATRA** — testnet tokens with no economic value. Running a preprod node is for testing the operator workflow and demonstrating uptime; it is not a revenue stream. Mainnet, with rewards paid in cMATRA, has not launched yet — see [Mainnet Roadmap](mainnet-roadmap.md).
+> **🧪 Preprod is a public testnet.** Rewards on this network are paid in **tMATRA** — testnet tokens with no economic value. Running a preprod node is for testing the operator workflow and demonstrating uptime; it is not a revenue stream. Mainnet has been live since 20 December 2026 ([Mainnet Genesis](mainnet-genesis.md)). This page covers preprod only: mainnet has no guide for outside validators yet, and Cardano stake pool operators can [apply to run one](https://fluxpointlabs.io/validators). Rewards in cMATRA are planned and not live ([Mainnet Roadmap](mainnet-roadmap.md)).
 
 Materios is a Cardano Partner Chain. Committee selection uses Ariadne with two tracks: a **permissioned-candidate allowlist** managed via partner-chains governance, and an **SPO-registered pool** weighted by preprod-ADA delegation. The current preprod D-parameter is `(15, 1)` — 15 permissioned seats, 1 SPO-registered seat. The registered seat is filled; the parameter is raised as more external SPOs register. **You can run a validator without being a Cardano SPO** by joining the permissioned-candidate list (see below).
 
