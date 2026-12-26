@@ -84,7 +84,7 @@ The preflight refuses a genesis if its lock:
 
 | | At block 1 |
 |---|---|
-| Validators | 4 permissioned seats held by Flux Point Studios. D-parameter (4, 0): registered (SPO) seats are 0 at launch, and the Cardano governance authority can open them by updating the D-parameter. Three validators author blocks from block 1. The fourth seat moves to a new host through a Cardano governance update, and its slots stay empty until that update takes effect two Cardano epochs later. |
+| Validators | 4 permissioned seats held by Flux Point Labs. D-parameter (4, 0): registered (SPO) seats are 0 at launch, and the Cardano governance authority can open them by updating the D-parameter. Three validators author blocks from block 1. The fourth seat moves to a new host through a Cardano governance update, and its slots stay empty until that update takes effect two Cardano epochs later. |
 | Block time / finality | 6-second slots / GRANDPA |
 | Attestation committee | 3 attestors, threshold 2 |
 | Sudo | 2-of-3 multisig |
