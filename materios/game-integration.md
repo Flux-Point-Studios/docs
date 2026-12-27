@@ -160,8 +160,6 @@ The `contentHash` is a SHA-256 hash of the blob data. You need this for the on-c
 
 The blob gateway authenticates uploads via **sr25519 signature** — no API key is required. Sign the request body with your sr25519 keypair and include the public key and signature in headers.
 
-> **Orynq managed service (optional):** Studios that prefer a managed pipeline can request an API key from the Materios team in [Discord](https://discord.gg/MfYUMnfrJM). The Orynq service handles blob uploads, receipt submission, and monitoring on your behalf.
-
 ***
 
 ## Step 3: Submit Receipt On-Chain
