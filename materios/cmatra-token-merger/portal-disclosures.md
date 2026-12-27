@@ -36,6 +36,10 @@ The portal showed this text before each surrender, with the amount for the conne
 >
 > You are about to permanently surrender all eligible legacy assets in this wallet to a quarantine address; surrendered assets cannot be recovered. You will receive \[amount] cMATRA in return. cMATRA is a utility token; it confers no equity, dividend, or investment rights, and no future value is guaranteed. You are responsible for any taxes that may apply in your jurisdiction. By proceeding you accept the [Terms of Service](https://fluxpointstudios.com/tos), [Privacy Policy](https://fluxpointstudios.com/privacy-policy), and the cMATRA Merger Disclosures shown below.
 
+For a surrender that did not fit into one transaction, it also showed this text, with the number filled in:
+
+> Because of Cardano transaction-size limits, this surrender will be split into **\[number] separate transactions**. Your wallet will prompt you to sign each one in sequence. Please approve every prompt to complete the full surrender.
+
 It showed this text under the button:
 
 > By clicking Surrender, you confirm you have read the disclosures below and agree to the [Terms of Service](https://fluxpointstudios.com/tos) and [Privacy Policy](https://fluxpointstudios.com/privacy-policy). You will be asked to sign the transaction in your wallet.

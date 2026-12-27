@@ -7,7 +7,7 @@ description: >-
 
 # Legal & Disclaimers
 
-This page sets the legal context for the cMATRA Token Merger. The redemption window closed on **December 4, 2026**. The counsel-approved disclosures rendered on the [redemption portal](portal-disclosures.md) and the FPS [Terms of Service](https://fluxpointstudios.com/tos) are the canonical form; if anything here conflicts with the portal disclosures or the ToS, the portal and the ToS control.
+This page sets the legal context for the cMATRA Token Merger. The redemption window closed on **December 4, 2026**. The disclosures shown on the [redemption portal](portal-disclosures.md) and the FPS [Terms of Service](https://fluxpointstudios.com/tos) are the canonical form; if anything here conflicts with the portal disclosures or the ToS, the portal and the ToS control.
 
 ***
 
@@ -77,7 +77,7 @@ The cMATRA Merger Portal is operated by **Flux Point Studios, Inc.**, a Delaware
 
 You are solely responsible for compliance with the laws, regulations, and tax rules of your jurisdiction. Materios reserves the right to geoblock the redemption frontend in any jurisdiction where it cannot comply with local law.
 
-The full counsel-approved restricted-persons clause, dispute-resolution terms (Utah governing law, AAA binding individual arbitration, class-action and jury-trial waiver, 30-day opt-out), and corporate-law venue were rendered on the [redemption portal](portal-disclosures.md) and are in the [Terms of Service](https://fluxpointstudios.com/tos).
+The full restricted-persons clause, the dispute-resolution terms (Utah governing law, AAA binding individual arbitration, class-action and jury-trial waiver, 30-day opt-out), and the corporate-law venue are in the [Portal Disclosures](portal-disclosures.md). The dispute-resolution terms are also in the [Terms of Service](https://fluxpointstudios.com/tos).
 
 ***
 
