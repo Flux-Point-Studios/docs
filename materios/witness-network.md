@@ -21,7 +21,7 @@ A phone registers once. It sends the certificate chain of its key, and the gatew
 | Field | Meaning |
 |---|---|
 | `url` | The address that the phone opened |
-| `evidence_type` | The kind of check |
+| `evidence_type` | The kind of hardware that signed, always `arm_trustzone` |
 | `status_code` | The HTTP status of the answer |
 | `body_bytes` | The size of what came back |
 | `body_sha256_hex` | The SHA-256 fingerprint of what came back |
