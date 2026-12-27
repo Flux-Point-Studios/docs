@@ -47,6 +47,6 @@ Anchor experimental AI runs to enable independent verification of research resul
 
 - [Orynq SDK](orynq-sdk.md) - Developer documentation
 - [Orynq Observe](../orynq/observe.md) - Attested model observation receipts
-- [Try it](https://fluxpointstudios.com/materios/try) - Make a test wallet in your browser and certify a record on the Materios test network
+- [Try it](https://materios.network/try) - Make a test wallet in your browser and certify a record on the Materios test network
 - [PoI Litepaper (Legacy)](litepaper.md) - The superseded PoI-era specification, kept for the record
 - [GitHub](https://github.com/Flux-Point-Studios/orynq-sdk) - Source code

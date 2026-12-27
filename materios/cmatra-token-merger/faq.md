@@ -92,7 +92,7 @@ Because network security, launch liquidity, and ecosystem growth all have to be 
 4. **Strategic capital** — the 30M Strategic Allocation funds POL seeding, security audits, and team runway beyond the redemption window, under strict vesting.
 5. **Launch liquidity** — the 27.5M Liquidity sub-bucket is set aside for Protocol-Owned Liquidity and maker rebates, with 5M unallocated until governance assigns it. How and where it is used is under review (see Q41a).
 
-Transaction fees are paid in MOTRA and consumed on use — **no cMATRA is ever burned**, and fee flow does not mint new cMATRA. Live pot balances and vesting schedules are visible on the [Materios explorer's Tokenomics State panel](https://fluxpointstudios.com/materios/explorer#overview).
+Transaction fees are paid in MOTRA and consumed on use — **no cMATRA is ever burned**, and fee flow does not mint new cMATRA. Live pot balances and vesting schedules are visible in the [Materios explorer](https://materios.network/explorer).
 
 ***
 

@@ -47,7 +47,7 @@ Preprod runs the same codebase, pallets and protocols as mainnet. The previous s
 | Cardano L1 anchoring | Done | Mainnet metadata TXs, label `8746`, v2 format |
 | Blob gateway + locator registry | Done | Off-chain data storage with integrity verification |
 | Content validation schemas | Done | Per-game plausibility checks (Clay Monster Dash v1 live) |
-| Explorer dashboard | Done | [fluxpointstudios.com/materios/explorer](https://fluxpointstudios.com/materios/explorer) (Preprod/Preview toggle) |
+| Explorer dashboard | Done | [materios.network/explorer](https://materios.network/explorer) (Mainnet and Preprod) |
 
 ### Attestation Committee
 
@@ -153,7 +153,7 @@ The cMATRA token merger defines the initial cMATRA distribution, which stake-wei
 
 ### Long-term sustainability
 
-Validator, delegator and attestor rewards come from the **Network Incentives Reserve emission sub-buckets** (115M Validator Emissions, 65M Attestor Emissions), in cMATRA on Cardano. Transaction fees themselves are paid in **MOTRA** — non-transferable, decaying if unused, consumed when spent, and planned to be generated from cMATRA ([FAQ Q49](cmatra-token-merger/faq.md#49-how-will-cmatra-generate-motra)) — so fee flow never burns, mints, or dilutes cMATRA. On mainnet, MATRA is a fixed amount under one MATRA, held by the chain's own accounts for deposits, and nothing is minted after genesis. Live pot balances, the v5.1 allocation table, and active vesting schedules are visible on the [Materios explorer's Tokenomics State panel](https://fluxpointstudios.com/materios/explorer#overview).
+Validator, delegator and attestor rewards come from the **Network Incentives Reserve emission sub-buckets** (115M Validator Emissions, 65M Attestor Emissions), in cMATRA on Cardano. Transaction fees themselves are paid in **MOTRA** — non-transferable, decaying if unused, consumed when spent, and planned to be generated from cMATRA ([FAQ Q49](cmatra-token-merger/faq.md#49-how-will-cmatra-generate-motra)) — so fee flow never burns, mints, or dilutes cMATRA. On mainnet, MATRA is a fixed amount under one MATRA, held by the chain's own accounts for deposits, and nothing is minted after genesis. Live pot balances and vesting schedules are visible in the [Materios explorer](https://materios.network/explorer).
 
 At the 1,000-validator + 3,000-attestor target scale, the combined annual reward requirement is approximately 11M cMATRA/year. The 180M combined Validator + Attestor Emissions sub-buckets provide ~16 years of runway at that scale on emissions alone — MOTRA fees are burned when spent and never fund rewards. Unredeemed cMATRA in the public redemption pool is withdrawn to the project treasury after the window, for allocation decisions such as validator incentives or ecosystem development, determined by governance ([cMATRA Token Merger](cmatra-token-merger/README.md)).
 
@@ -161,7 +161,7 @@ At the 1,000-validator + 3,000-attestor target scale, the combined annual reward
 
 ## Links
 
-- [Explorer](https://fluxpointstudios.com/materios/explorer) — Live network dashboard (Preprod/Preview toggle)
+- [Explorer](https://materios.network/explorer) — Live network dashboard (Mainnet and Preprod)
 - [Operator Guide](operator-guide.md) — Run an attestor node
 - [Cardano L1 Anchoring](cardano-anchoring.md) — Metadata format for anchor transactions
 - [Game Integration](game-integration.md) — Add certified anti-cheat to your game

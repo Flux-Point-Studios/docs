@@ -10,7 +10,7 @@ Receipts are published to a public registry where they are queryable by anyone a
 
 * **Schema:** [`ai_capability_observation_v1`](https://github.com/Flux-Point-Studios/orynq-sdk/blob/main/packages/anchors-materios/src/schemas/ai_capability_observation_v1.ts) — byte-pinned canonical CBOR, Python ↔ TypeScript lockstep.
 * **Taxonomy:** [Flux-Point-Studios/ai-capability-taxonomy](https://github.com/Flux-Point-Studios/ai-capability-taxonomy) — public CVE-style stable identifiers for the observed capability classification.
-* **Public registry:** browseable at `fluxpointstudios.com/observations` (rolling out).
+* **Public registry:** a JSON API on the test network, see [Querying observations](#querying-observations).
 
 ## Installation
 
@@ -133,11 +133,10 @@ After step 4, anyone with the `content_hash` can verify the full chain of custod
 
 ## Querying observations
 
-Receipts are queryable through three surfaces:
+Receipts on the test network can be read in two ways:
 
-* **Public registry UI** — `fluxpointstudios.com/observations`, with filters for model, taxonomy ID, severity, observer, TEE tier, and date range. An RSS feed lives at `/observations.rss`.
-* **JSON API** — `GET https://materios.fluxpointstudios.com/api/observations` (list) and `GET …/api/observations/:contentHash` (detail). The list endpoint accepts the same filter parameters as the UI.
-* **Provenance graph** — every receipt's full lineage is renderable at `fluxpointstudios.com/materios/trace/<contentHash>`.
+* **JSON API** — `GET https://materios.fluxpointstudios.com/api/observations` (list) and `GET …/api/observations/:contentHash` (detail). The list takes the filters `model`, `taxonomy_id`, `severity`, `observer`, `tee_tier`, `from_ts` and `to_ts` (both in milliseconds), a `limit` of up to 50, and the `cursor` that the answer before gave as `next_cursor`. One call reads at most 10,000 receipts and can take half a minute, so an empty list with a `next_cursor` means that there is more to read.
+* **Trace** — `https://materios.network/explorer/trace/<contentHash>?network=preprod` shows the way of one receipt from the attestors to Cardano.
 
 ## Networks
 
