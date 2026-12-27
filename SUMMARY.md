@@ -29,6 +29,7 @@
 * [cMATRA FAQ](materios/cmatra-token-merger/faq.md)
 * [cMATRA Launch Readiness](materios/cmatra-token-merger/launch-readiness.md)
 * [cMATRA Legal & Disclaimers](materios/cmatra-token-merger/legal-and-disclaimers.md)
+* [cMATRA Portal Disclosures](materios/cmatra-token-merger/portal-disclosures.md)
 
 ## Orynq
 
