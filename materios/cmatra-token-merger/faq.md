@@ -94,7 +94,7 @@ Because network security, launch liquidity, and ecosystem growth all have to be 
 4. **Strategic capital** — the 30M Strategic Allocation funds POL seeding, security audits, and team runway beyond the redemption window, under strict vesting.
 5. **Launch liquidity** — the 27.5M Liquidity sub-bucket is set aside for Protocol-Owned Liquidity and maker rebates, with 5M unallocated until governance assigns it. How and where it is used is under review (see Q41a).
 
-Transaction fees are paid in MOTRA and consumed on use — **no cMATRA is ever burned**, and fee flow does not mint new cMATRA. Live pot balances and vesting schedules are visible in the [Materios explorer](https://materios.network/explorer).
+Transaction fees are paid in MOTRA and consumed on use — **no cMATRA is ever burned**, and fee flow does not mint new cMATRA. For the test network only, the [Materios explorer](https://materios.network/explorer) shows live pot balances and vesting schedules.
 
 ***
 
@@ -400,11 +400,11 @@ On December 27, 2026, Flux Point Labs decided the rule for Materios mainnet, bec
 
 * **Who earns:** Outside validators, from their first mainnet block. Flux Point Labs' own four seats earn none of it. No outside validator is running on mainnet yet. They are added one at a time, without fixed dates ([apply here](https://materios.network/validators)).
 * **How much:** 5 cMATRA for each block an outside validator makes, or less when the yearly limit requires it.
-* **Yearly limit:** At most a tenth of what is left in the reserve per year. From the full reserve of 150,000,000 cMATRA that is 15,000,000. The rule can't empty the reserve, because at least nine tenths of it are left after each year.
-* **Monthly rate:** The rate is fixed before each month begins. It is 5 cMATRA or a twelfth of the year's limit divided by the outside validators' block slots of that month, whichever is lower. So it can drop below 5 when more validators join. For example, a month of 30 days has 432,000 block slots. With a yearly limit of 15,000,000, the rate is 5 while outside validators have up to 250,000 of those slots. If they had all of them, it would be about 2.89.
-* **Payout:** Rewards will be paid monthly in arrears, in cMATRA on Cardano. The first payout has no date yet. Blocks made before it count.
+* **Yearly limit:** At most a tenth of what is left in the reserve per year. A month here is 30 days, and a year is twelve of them. From the full reserve of 150,000,000 cMATRA that is 15,000,000. The rule can't empty the reserve, because at least nine tenths of it are left after each year.
+* **Monthly rate:** The rate is fixed before each month begins. It is 5 cMATRA or a twelfth of the year's limit divided by the outside validators' block slots of that month, whichever is lower. So it can drop below 5 when more validators join. For example, a month has 432,000 block slots. With a yearly limit of 15,000,000, the rate is 5 while outside validators have up to 250,000 of those slots. If they had all of them, it would be about 2.89.
+* **Payout:** Rewards will be paid in arrears, at first monthly, in cMATRA on Cardano. The first payout has no date yet. Blocks made before it count. How blocks are counted, and what can cost a month's pay, is published before the first payout.
 * **Pools and delegators:** Each pool sets its own public fee, at least 2.5 percent. It can declare a flat fee instead, which is never less than 2.5 percent. The rest goes to its ADA delegators by stake (Q39a).
-* **Before a seat opens:** A seat on the permissioned list opens only after the validator is linked to its pool and the payout address is checked. The pool's cold key signs at most once, on the operator's offline machine, and never leaves it. No ADA is locked.
+* **Before a seat opens:** A seat on the permissioned list opens only after the validator is linked to its pool and the payout address is checked. To open the seat, the pool's cold key may have to sign. It does so on the operator's offline machine and never leaves it. No stake or pledge is locked.
 * **Address:** Before the first payout, the validators' reserve moves to its own public address, so anyone can check it.
 
 These rewards are not guaranteed ([Legal & Disclaimers](legal-and-disclaimers.md#staking-rewards-are-network-rewards-not-revenue-share)) and are no revenue share (Q39b). No trading venue for cMATRA is set (Q41a). It only trades in tiny pools today, and it may be worth nothing.
@@ -415,14 +415,14 @@ Attestors are rewarded separately from the **Attestor Emissions sub-bucket (65M 
 
 ### 39a. How do Cardano SPO delegators earn cMATRA?
 
-Through cross-validation, Cardano stake pool operators participate in Materios consensus alongside dedicated Materios validators. Once the program launches, delegators to participating pools (starting with **TALOS**) will receive cMATRA from the Validator Emissions sub-bucket in proportion to their stake, for the security their delegation provides. The program follows the rule in Q39 and is not live yet: no pool earns it today, and the first payout has no date.
+Through cross-validation, Cardano stake pool operators participate in Materios consensus alongside dedicated Materios validators. Once the program launches, delegators to participating pools will receive cMATRA from the Validator Emissions sub-bucket in proportion to their stake, for the security their delegation provides. The program follows the rule in Q39 and is not live yet: no pool earns it today, and the first payout has no date. Whether delegators of Flux Point's own pool TALOS take part is not decided yet.
 
 * **Source:** The Validator Emissions sub-bucket inside the Network Incentives Reserve: 150,000,000 cMATRA (15% of total supply) since December 27, 2026, and 115,000,000 at genesis.
 * **Rationale:** Cross-validation (Minotaur) means SPO delegators directly secure the Materios network. Distributing validator rewards to them is the sub-bucket doing its job.
 * **Duration:** No end date. The yearly limit in Q39 takes the place of the start and end dates that this page had announced before December 27, 2026.
 * **Rate:** What a pool receives depends on the blocks its validator makes, and what a delegator receives depends on their share of the pool's stake. This takes the place of the fixed cMATRA-per-ADA-per-epoch rate that this page had announced before December 27, 2026.
 * **Pool fee:** The pool first keeps the fee it declares, at least 2.5 percent (Q39).
-* **Distribution:** Monthly in arrears to delegator wallets on Cardano, based on epoch snapshots.
+* **Distribution:** At first monthly in arrears on Cardano, based on epoch snapshots. Delegators first name a payout address or claim their share, and small shares add up. The steps are published before the first payout.
 * **Impact on public redemptions:** None. The redemption rates and everything paid out during the window stay as they were. The 35,000,000 cMATRA added to Validator Emissions were still unclaimed when the window closed (Q36).
 * **ADA rewards:** Delegators continue to receive their normal ADA staking rewards. cMATRA delegation rewards are additional.
 
@@ -432,7 +432,7 @@ No, on both counts.
 
 * **There is no Cardano-side staking or revenue-share program for cMATRA.** The legacy AGENT/SHARDS staking program — including its revenue-rewards streams — concluded with the merger launch and is not being replaced with a cMATRA equivalent.
 * **Earning more cMATRA means securing the network.** The paths to additional cMATRA are delegation, validation and attestation: delegate ADA to SPOs participating in Materios cross-validation (Q39a), run a Materios validator as an SPO, or run an attestor. The rule for validators and their delegators was decided on December 27, 2026 (Q39). The attestors' rates are published before their first payout. Rewards come from the Validator and Attestor Emissions sub-buckets — protocol rewards for validation work, in the same category as Cardano's ADA staking rewards.
-* **Nothing here is a revenue share.** Staking rewards are paid by the protocol for securing the chain. They are not interest, not dividends, and not a share of Flux Point Studios' (or anyone's) revenue or profits.
+* **Nothing here is a revenue share.** Staking rewards for securing the chain come from the fixed supply under a published rule. They are not interest, not dividends, and not a share of Flux Point Studios' (or anyone's) revenue or profits.
 
 ### 40. Can unused reserve sub-buckets be repurposed later?
 
