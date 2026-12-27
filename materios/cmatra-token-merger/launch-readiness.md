@@ -13,7 +13,7 @@ description: >-
 **May 28, 2026.** The redemption window opens on this date.
 
 * The redemption window was **6 months** long. It closed on **December 4, 2026** at 23:59 UTC (originally November 28; extended by the 6 days the portal was paused). See [README → Window mechanics](README.md#window-mechanics) for the full window rules and [FAQ Q35](faq.md#35-what-happens-after-six-months) for what happens at expiry.
-* The redemption portal is at [fluxpointstudios.com/matra-merger](https://fluxpointstudios.com/matra-merger). Surrenders are no longer possible there.
+* The redemption portal was removed on December 27, 2026. Its disclosures and rates are at [Portal Disclosures](portal-disclosures.md). Surrenders are no longer possible.
 * The redemption window has closed. Security was handled through **continuous adversarial testing** rather than a one-off audit. See [Attacked, with dates](#attacked-with-dates) and the [risk disclosures](legal-and-disclaimers.md#risk-disclosure).
 
 ***
@@ -36,7 +36,7 @@ description: >-
 
 ## Rate Table
 
-The reference rates are published on the live portal: [fluxpointstudios.com/matra-merger](https://fluxpointstudios.com/matra-merger).
+The reference rates published on the portal are at [Portal Disclosures](portal-disclosures.md#redemption-rates).
 
 The rate table is locked for the full 6-month redemption window once published, except under the governance-approved correction clause in [README → Window mechanics](README.md#window-mechanics). Source code and historical rate-table revisions are public at [github.com/Flux-Point-Studios/matra-token-merger](https://github.com/Flux-Point-Studios/matra-token-merger).
 
@@ -94,5 +94,5 @@ Before the redemption window opens:
 
 ***
 
-**Version:** 1.2 | **Launch:** May 28, 2026 | **Window closed:** December 4, 2026 | **Last updated:** December 5, 2026\
+**Version:** 1.2 | **Launch:** May 28, 2026 | **Window closed:** December 4, 2026 | **Last updated:** December 27, 2026\
 **Owner:** Flux Point Studios.
