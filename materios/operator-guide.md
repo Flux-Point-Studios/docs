@@ -112,4 +112,4 @@ On preprod the chain mints tMATRA instead: a per-block credit distributed at era
 - Chain / runtime issues: [Flux-Point-Studios/materios](https://github.com/Flux-Point-Studios/materios/issues)
 - Operator-kit / attestor: [Flux-Point-Studios/materios-operator-kit](https://github.com/Flux-Point-Studios/materios-operator-kit/issues)
 - Cardano-side registration: [preprod.cexplorer.io](https://preprod.cexplorer.io/)
-- Live committee + leaderboard: [explorer](https://fluxpointstudios.com/materios/explorer)
+- Live committee: [explorer](https://materios.network/explorer?network=preprod#committee)
