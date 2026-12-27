@@ -95,8 +95,10 @@ New operators: **prefer the trustless SPO path.** It puts you in control of your
 
 | Pool | Reserve (mainnet design) | Paid on mainnet | Earners |
 |---|---|---|---|
-| Block production | 115M cMATRA ([Validator Emissions](cmatra-token-merger/README.md#network-incentives-reserve-sub-buckets)) | Planned: cMATRA on Cardano, rates and dates published before the first distribution | Validators (SPO + permissioned), and delegators to SPO validators ([FAQ Q39a](cmatra-token-merger/faq.md#39a-how-do-cardano-spo-delegators-earn-cmatra)) |
+| Block production | 150M cMATRA since 27 December 2026, 115M at genesis ([Validator Emissions](cmatra-token-merger/README.md#change-of-december-27-2026)) | 5 cMATRA per block within a yearly limit, to be paid monthly in arrears on Cardano. The first payout has no date yet ([FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded)) | Outside validators, and the ADA delegators of their pools ([FAQ Q39a](cmatra-token-merger/faq.md#id-39a.-how-do-cardano-spo-delegators-earn-cmatra)) |
 | Attestation | 65M cMATRA ([Attestor Emissions](cmatra-token-merger/README.md#network-incentives-reserve-sub-buckets)) | Planned: cMATRA on Cardano, monthly in arrears, per certification signed | Attestors |
+
+A mainnet seat for an outside validator opens only after the validator is linked to its pool and the payout address is checked ([FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded)).
 
 On preprod the chain mints tMATRA instead: a per-block credit distributed at era end (~24 h), and 10 tMATRA per certification per signer, paid instantly. tMATRA is not exchangeable; preprod participation is for operational hardening and leaderboard credit ahead of mainnet.
 
