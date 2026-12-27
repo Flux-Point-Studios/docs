@@ -72,7 +72,7 @@ await addEvent(run, span.id, {
 await closeSpan(run, span.id);
 const bundle = await finalizeTrace(run);
 
-// 2. Build the Cardano metadata (hashes only)
+// 2. Build the Cardano metadata
 const { manifest } = await createManifest(bundle);
 const entry = createAnchorEntryFromManifest(manifest);
 const metadata = serializeForCbor(buildAnchorMetadata(entry));
@@ -98,7 +98,7 @@ WALLET_SEED="your test wallet's seed phrase" node anchor.mjs
 
 Test ADA is free from the [Cardano faucet](https://docs.cardano.org/cardano-testnets/tools/faucet/). For mainnet, use `https://api.koios.rest/api/v1` and `"Mainnet"`.
 
-Keep `bundle`: it is the full record, and only its hashes go on-chain. The SDK prints a warning when a run doesn't name the exact model it used. To name it, pass a model `manifest` to `createTrace`.
+Keep `bundle`: it is the full record. The chain gets its hashes, the number of events, the agent ID and the time. The SDK prints a warning when a run doesn't name the exact model it used. To name it, pass a model `manifest` to `createTrace`.
 
 ### Cost
 
@@ -232,7 +232,7 @@ Self-hosted anchors are stored under Cardano metadata **label 2222**:
 | `timestamp` | string | ISO 8601 time at which the anchor was built |
 | `agentId` | string | The agent ID you chose (optional) |
 
-**Important**: Prompts, responses and other content are never written to the blockchain. The agent ID is, so don't put private details in it.
+**Important**: Prompts, responses and other recorded content are never written to the blockchain. The agent ID is, so don't put private details in it.
 
 ---
 

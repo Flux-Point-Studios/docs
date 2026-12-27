@@ -30,7 +30,7 @@ The verification idea was right. The token economics wrapped around it were not 
 ## Where to go instead
 
 * **[Orynq overview](README.md)** — the current verifiable-AI stack
-* **[Orynq SDK](orynq-sdk.md)** — process-trace anchoring and Anchor-as-a-Service
+* **[Orynq SDK](orynq-sdk.md)** — record what an AI agent did and anchor it to Cardano with your own wallet
 * **[Orynq Observe](../orynq/observe.md)** — attested AI model observation receipts and the public registry
 * **[Materios Partner Chain](../materios/README.md)** — the chain that certifies and anchors Orynq receipts
 * **[cMATRA Token Merger](../materios/cmatra-token-merger/README.md)** — how to trade $AGENT for the network token

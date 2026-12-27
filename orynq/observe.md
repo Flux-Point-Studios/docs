@@ -156,7 +156,7 @@ The preprod path is free for researchers and evaluation orgs. A sponsored Bearer
 
 ## Related
 
-* [Orynq SDK](../proof-of-inference/orynq-sdk.md) — the broader Orynq SDK family, including process-trace anchoring and the Anchor-as-a-Service API.
+* [Orynq SDK](../proof-of-inference/orynq-sdk.md) — the broader Orynq SDK family, including process-trace anchoring with your own wallet.
 * [Materios Partner Chain Overview](../materios/README.md) — the L2 that observation receipts are anchored to.
 
 ## Support
