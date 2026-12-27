@@ -386,7 +386,7 @@ To watch the transition, open your [SPO journey page](#verify-the-registration-l
 
 At the next Materios `mc_epoch` boundary after your snapshot becomes `set`, Ariadne runs a fresh committee draw. With the current D-parameter `(15, 1)` you compete with other SPOs for 1 registered seat; probability is proportional to your active delegated stake.
 
-Watch the [explorer Committee tab](https://fluxpointstudios.com/materios/explorer) — your SS58 (derived from your sidechain pubkey) shows up when selected.
+Watch the [explorer's Validators tab](https://materios.network/explorer?network=preprod#validators) — your SS58 (derived from your sidechain pubkey) shows up when selected.
 
 Or query directly. The call returns the committee SCALE-encoded, so match your own sidechain pubkey against it:
 
@@ -486,6 +486,6 @@ Full sync diagnostics, RPC reference, and recovery playbooks: [OPERATOR_KIT.md](
 ## Getting help
 
 - Materios Discord: open a `#support-ticket`
-- Chain explorer: [fluxpointstudios.com/materios/explorer](https://fluxpointstudios.com/materios/explorer)
+- Chain explorer: [materios.network/explorer](https://materios.network/explorer?network=preprod)
 - Issue tracker: [Flux-Point-Studios/materios-operator-kit](https://github.com/Flux-Point-Studios/materios-operator-kit/issues)
 - Preprod faucet: [docs.cardano.org/cardano-testnets/tools/faucet](https://docs.cardano.org/cardano-testnets/tools/faucet)

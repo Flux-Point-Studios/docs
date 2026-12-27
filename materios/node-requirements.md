@@ -34,7 +34,7 @@ See the [Operator Guide](operator-guide.md) for end-to-end setup flows.
 | Main-chain epoch length | 5 days |
 | D-parameter | `(15, 1)` — 15 permissioned seats, 1 SPO-registered seat (preprod). The registered bucket grows as external SPOs register. |
 | Public RPC (WSS) | `wss://materios.fluxpointstudios.com/preprod-rpc` |
-| Explorer | [fluxpointstudios.com/materios/explorer](https://fluxpointstudios.com/materios/explorer) |
+| Explorer | [materios.network/explorer](https://materios.network/explorer?network=preprod) |
 
 > **🔁 v6 chain reset, 2026-04-28.** Preprod was reset from v5 to v6 to fix accumulated state issues. v5 registrations did NOT carry over — operators previously on v5 must re-onboard. The v5 → v6 incident notes are documented in our internal runbook.
 
@@ -268,7 +268,7 @@ Fields: `peers`, `isSyncing`, `shouldHavePeers`.
 
 ### Finality
 
-Healthy = finalized trails best by ≤ 3 blocks. Any gap > 10 persisting for more than a minute is suspicious; check peer connectivity first and our [explorer](https://fluxpointstudios.com/materios/explorer) to see if the whole network is gapping or just you.
+Healthy = finalized trails best by ≤ 3 blocks. Any gap > 10 persisting for more than a minute is suspicious; check peer connectivity first and our [explorer](https://materios.network/explorer?network=preprod) to see if the whole network is gapping or just you.
 
 ### Prometheus
 

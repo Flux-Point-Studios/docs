@@ -92,7 +92,7 @@ Materios Chain          Cardano L1
 - **Cardano anchoring**: Mainnet, label `8746`
 - **RPC**: `wss://materios.fluxpointstudios.com/preprod-rpc`
 - **Gateway**: `https://materios.fluxpointstudios.com/preprod-blobs`
-- **Explorer**: [fluxpointstudios.com/materios/explorer](https://fluxpointstudios.com/materios/explorer)
+- **Explorer**: [materios.network/explorer](https://materios.network/explorer?network=preprod)
 - **Genesis hash**: `0x0e46e33f639a56cc8780fd871d9a15e16d99af248526f907cb560cb40849f7bf`
 - **Node bootstrap**: restore the current-room snapshot. A fresh node replaying preprod from genesis stalls at block 0; [Current-snapshot bootstrap](current-snapshot-bootstrap.md) has the recipe.
 
