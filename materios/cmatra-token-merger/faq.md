@@ -445,9 +445,9 @@ A revised plan is being prepared. No venue, pool size or date is set. It will be
 
 ## Legal and Disclosures
 
-### 41b. Who operates the Portal, and what governs my use of it?
+### 41b. Who operated the Portal, and what governed my use of it?
 
-The cMATRA Merger Portal is operated by **Flux Point Studios, Inc.**, a Delaware corporation. Use of the Portal is governed by the FPS [Terms of Service](https://fluxpointstudios.com/tos) and [Privacy Policy](https://fluxpointstudios.com/privacy-policy), and by the cMATRA Merger Disclosures published on the Portal itself, which are kept at [Portal Disclosures](portal-disclosures.md), and in the [Legal and Disclosures](README.md#legal-and-disclosures) section of this docs page. By connecting a wallet and submitting a surrender transaction, you agree to those terms.
+The cMATRA Merger Portal was operated by **Flux Point Studios, Inc.**, a Delaware corporation, until it closed. Use of the Portal was governed by the FPS [Terms of Service](https://fluxpointstudios.com/tos) and [Privacy Policy](https://fluxpointstudios.com/privacy-policy), and by the cMATRA Merger Disclosures published on the Portal itself, which are kept at [Portal Disclosures](portal-disclosures.md), and in the [Legal and Disclosures](README.md#legal-and-disclosures) section of this docs page. By connecting a wallet and submitting a surrender transaction, you agreed to those terms.
 
 ### 41c. Is cMATRA a security or an investment?
 
