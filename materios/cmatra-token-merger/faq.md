@@ -399,14 +399,26 @@ From the **Validator Emissions sub-bucket** within the Network Incentives Reserv
 On December 27, 2026, Flux Point Labs decided the rule for Materios mainnet, because cMATRA holders can't vote on such things yet.
 
 * **Who earns:** Outside validators, from their first mainnet block. Flux Point Labs' own four seats earn none of it. No outside validator is running on mainnet yet. They are added one at a time, without fixed dates ([apply here](https://materios.network/validators)).
-* **How much:** 5 cMATRA for each block an outside validator makes, or less when the yearly limit requires it.
-* **Yearly limit:** At most a tenth of what is left in the reserve per year. A month here is 30 days, and a year is twelve of them. From the full reserve of 150,000,000 cMATRA that is 15,000,000. The rule can't empty the reserve, because at least nine tenths of it are left after each year.
-* **Monthly rate:** The rate is fixed before each month begins. It is 5 cMATRA or a twelfth of the year's limit divided by the outside validators' block slots of that month, places that a validator has left included, whichever is lower. So it can drop below 5 when more validators join. For example, a month has 432,000 block slots. With a yearly limit of 15,000,000, the rate is 5 while outside validators have up to 250,000 of those slots. If they had all of them, it would be about 2.89.
-* **Payout:** Rewards will be paid in arrears, at first monthly, in cMATRA on Cardano. The first payout has no date yet. Blocks made before it count, with the exceptions below. If a month's rate is published late, the month is still paid, at the rate that the rule gives.
-* **What can be lost:** A validator that makes two different blocks for one block slot loses the pay of that month. A validator whose owner gave a false declaration, for example to get a second seat under another name, loses what could not be paid yet. In both cases, what could be paid before the fault was shown stays paid. While it isn't proven who owns a validator, its pay is held for 73 Cardano epochs, which is one year, and is lost after that. If two owners claim one validator's key, the validator needs new keys. From the period in which that happens, it earns nothing. A period is one Cardano epoch, five days. How blocks are counted, and every case that can cost pay, is published before the first payout.
+* **How much:** At most 5 cMATRA for each block an outside validator makes. It is less when the yearly limit requires it.
+* **Yearly limit:** At most a tenth of what is left in the reserve per year. A month here is 30 days, and a year is twelve of them. A month can cost one 120th of what is left when it begins. From the full reserve of 150,000,000 cMATRA that is 1,250,000 in the first month, and at most 15,000,000 in the first year. The rule can't empty the reserve, because at least nine tenths of it are left after each year.
+* **Rate:** A month has six periods of five days, each as long as a Cardano epoch, and each period has a sixth of the month's limit. When a period is over, its part is divided by all block slots that outside validators had in it. That is what each of their blocks brings, up to 5 cMATRA. Nobody sets the rate, and anyone can work it out from the chain. A missed block makes nobody else's worth more.
+* **Payout:** Rewards will be paid in arrears, at first monthly, in cMATRA on Cardano. The first payout has no date yet. Blocks made before it count, with the exceptions below.
+* **What can be lost:** A validator that makes two different blocks for one block slot loses the pay of that month. A validator whose owner gave a false declaration, for example to get a second seat under another name, loses what could not be paid yet. In both cases, what could be paid before the fault was shown stays paid. While it isn't proven who owns a validator, its pay is held for 73 Cardano epochs, which is one year, and is lost after that. If two owners claim one validator's key, the validator needs new keys. From the period in which that happens, it earns nothing. How blocks are counted, and every case that can cost pay, is published before the first payout.
 * **Pools and delegators:** Each pool sets its own public fee, at least 2.5 percent. It can declare a flat fee instead, which is never less than 2.5 percent. The rest goes to its ADA delegators by stake (Q39a).
 * **Before a seat opens:** A seat on the permissioned list opens only after the validator is linked to its pool and the payout address is checked. To open the seat, the pool's cold key may have to sign. It does so on the operator's offline machine and never leaves it. No stake or pledge is locked.
 * **Address:** Before the first payout, the validators' reserve moves to its own public address, so anyone can check it.
+
+This is what a block brings in the first month, with Flux Point Labs' own four seats and the full reserve:
+
+| Outside validators | cMATRA for each block |
+|---|---|
+| 1 to 5 | 5 |
+| 8 | about 4.34 |
+| 12 | about 3.86 |
+| 16 | about 3.62 |
+| 28, the most there is room for | about 3.31 |
+
+What the blocks have earned lowers the limit of the months after, so a block can bring less later.
 
 These rewards are not guaranteed ([Legal & Disclaimers](legal-and-disclaimers.md#staking-rewards-are-network-rewards-not-revenue-share)) and are no revenue share (Q39b). No trading venue for cMATRA is set (Q41a). It only trades in tiny pools today, and it may be worth nothing.
 
