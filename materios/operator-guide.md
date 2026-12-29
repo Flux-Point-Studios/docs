@@ -14,11 +14,11 @@ A Materios validator is a Substrate node that produces blocks and signs finality
 |---|---|---|---|
 | **Trustless SPO** *(canonical)* | Anyone with a Cardano preprod stake pool | Register a candidate tx on Cardano L1 binding your pool to a sidechain key. No FPS approval. | One `mc_epoch` boundary after your registration's snapshot becomes `set` — ~10 days on preprod. |
 | Permissioned | Vetted operators on the FPS allowlist | Send three pubkeys to FPS; we submit `upsert-permissioned-candidates`. | ~3 hours after the Cardano tx lands. |
-| Attestor | Anyone | One-line installer, runs `cert-daemon` only — does not run a Materios node. | Immediate. |
+| Attestor, on the test network only | Operators with a seat from FPS | One-line installer, runs `cert-daemon` only — does not run a Materios node. Then send us your address. | It makes no blocks. It signs once we have granted the seat. |
 
 **The trustless SPO path is the right answer for new operators.** Skip the FPS approval loop, own your registration end-to-end, and earn the same rewards as a permissioned validator once selected. The permissioned path exists for the initial backbone and stays available for vetted partners; new operators should not request it.
 
-If you don't have a Cardano stake pool, you have two options: register one (the [SPO Onboarding](spo-onboarding.md) recipe is end-to-end including the pool itself), or run an attestor instead (no Cardano-side prerequisite, attestation rewards only).
+The trustless path needs a Cardano stake pool on preprod. If you don't have one, the [SPO Onboarding](spo-onboarding.md) recipe also covers registering the pool.
 
 ## Hardware
 
@@ -55,9 +55,11 @@ For the concrete step-by-step recipe, see [SPO Onboarding](spo-onboarding.md).
 
 For chain spec, ports, and per-component memory budgets, see [Node Requirements](node-requirements.md).
 
-## Attestor (permissionless)
+## Attestor (test network)
 
-Anyone can run an attestor; no Cardano-side prerequisite, no Materios validator node, no approval step. The cert-daemon polls Materios for new receipts, verifies blob integrity, signs an attestation, and submits on-chain. Each attestation that helps a receipt cross the threshold pays 10 tMATRA.
+You can run an attestor on the test network only. Mainnet will have no separate role for attestors and no rewards for them ([what changed](cmatra-token-merger/README.md#change-of-december-28-2026)), so running one here leads to neither.
+
+You need no Cardano stake pool and no Materios validator node. You do need a seat on the committee, and Flux Point Labs grants it: after the install, send us the SS58 address of your key. Until then the daemon waits. The cert-daemon polls Materios for new receipts, verifies blob integrity, signs an attestation, and submits on-chain. Each attestation that helps a receipt cross the threshold pays 10 tMATRA.
 
 ```bash
 curl -sSL https://raw.githubusercontent.com/Flux-Point-Studios/materios-operator-kit/main/install.sh \
@@ -95,8 +97,10 @@ New operators: **prefer the trustless SPO path.** It puts you in control of your
 
 | Pool | Reserve (mainnet design) | Paid on mainnet | Earners |
 |---|---|---|---|
-| Block production | 115M cMATRA ([Validator Emissions](cmatra-token-merger/README.md#network-incentives-reserve-sub-buckets)) | Planned: cMATRA on Cardano, rates and dates published before the first distribution | Validators (SPO + permissioned), and delegators to SPO validators ([FAQ Q39a](cmatra-token-merger/faq.md#39a-how-do-cardano-spo-delegators-earn-cmatra)) |
-| Attestation | 65M cMATRA ([Attestor Emissions](cmatra-token-merger/README.md#network-incentives-reserve-sub-buckets)) | Planned: cMATRA on Cardano, monthly in arrears, per certification signed | Attestors |
+| Block production | 215M cMATRA since 28 December 2026, 115M at genesis ([Validator Emissions](cmatra-token-merger/README.md#change-of-december-28-2026)) | At most 5 cMATRA per block within a yearly limit, half for the work and half by the ADA staked with the pool, to be paid in arrears on Cardano, at first monthly. The first payout has no date yet ([FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded)) | Outside validators, and the ADA delegators of their pools ([FAQ Q39a](cmatra-token-merger/faq.md#id-39a.-how-do-cardano-spo-delegators-earn-cmatra)) |
+| Attestation | 0 since 28 December 2026, 65M cMATRA at genesis ([Attestor Emissions](cmatra-token-merger/README.md#network-incentives-reserve-sub-buckets)) | Nothing. The plan was dropped on 28 December 2026 ([what changed](cmatra-token-merger/README.md#change-of-december-28-2026)) | Nobody |
+
+On mainnet, only stake pools can get a seat for now. A seat on the permissioned list opens only after the validator is linked to its pool and the payout address is checked ([FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded)).
 
 On preprod the chain mints tMATRA instead: a per-block credit distributed at era end (~24 h), and 10 tMATRA per certification per signer, paid instantly. tMATRA is not exchangeable; preprod participation is for operational hardening and leaderboard credit ahead of mainnet.
 

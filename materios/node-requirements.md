@@ -4,7 +4,7 @@ description: Hardware, software, keys, and infrastructure needed to run a Materi
 
 # Node Requirements
 
-> **🧪 Preprod is a public testnet.** Rewards on this network are paid in **tMATRA** — testnet tokens with no economic value. Running a preprod node is for testing the operator workflow and demonstrating uptime; it is not a revenue stream. Mainnet has been live since 20 December 2026 ([Mainnet Genesis](mainnet-genesis.md)). This page covers preprod only: mainnet has no guide for outside validators yet, and Cardano stake pool operators can [apply to run one](https://fluxpointlabs.io/validators). Rewards in cMATRA are planned and not live ([Mainnet Roadmap](mainnet-roadmap.md)).
+> **🧪 Preprod is a public testnet.** Rewards on this network are paid in **tMATRA** — testnet tokens with no economic value. Running a preprod node is for testing the operator workflow and demonstrating uptime; it is not a revenue stream. Mainnet has been live since 20 December 2026 ([Mainnet Genesis](mainnet-genesis.md)). This page covers preprod only: mainnet has no guide for outside validators yet, and Cardano stake pool operators can [apply to run one](https://materios.network/validators). No rewards in cMATRA have been paid yet. The rule for mainnet validators is on the [Mainnet Roadmap](mainnet-roadmap.md).
 
 Materios is a Cardano Partner Chain. Committee selection uses Ariadne with two tracks: a **permissioned-candidate allowlist** managed via partner-chains governance, and an **SPO-registered pool** weighted by preprod-ADA delegation. The current preprod D-parameter is `(15, 1)` — 15 permissioned seats, 1 SPO-registered seat. The registered seat is filled; the parameter is raised as more external SPOs register. **You can run a validator without being a Cardano SPO** by joining the permissioned-candidate list (see below).
 
@@ -13,8 +13,8 @@ There are four roles:
 | Role | What it does | Requires Cardano SPO? |
 |------|---------|---|
 | **SPO Validator** | Produces blocks, votes on finality, signs attestations. Earns **tMATRA** (testnet, no economic value) on preprod; cMATRA on Cardano after mainnet launch. Selected by Ariadne weighted by preprod-ADA stake. | **Yes** — register on Cardano preprod via `partner-chains-node smart-contracts register`. |
-| **Permissioned Validator** | Same chain duties as SPO Validator. Same **tMATRA** preprod reward; same future mainnet earning curve. Selected from the operator-managed permissioned-candidate list. | **No** — submit your sidechain/Aura/Grandpa pubkeys to Flux Point Studios; we add you to the permissioned-candidates list via governance tx. No Cardano stake pool, no tADA, no 10-day stake-snapshot wait. |
-| **Attestor** | Verifies blobs and signs attestations. Earns **10 tMATRA** (testnet, no economic value) per certified receipt on preprod. | No. Permissionless, one-liner install. |
+| **Permissioned Validator** | Same chain duties as SPO Validator. Same **tMATRA** preprod reward. On mainnet, half of the pay depends on the ADA staked with the validator's pool ([FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded)). Selected from the operator-managed permissioned-candidate list. | **No** — submit your sidechain/Aura/Grandpa pubkeys to Flux Point Studios; we add you to the permissioned-candidates list via governance tx. No Cardano stake pool, no tADA, no 10-day stake-snapshot wait. |
+| **Attestor** | Verifies blobs and signs attestations. Earns **10 tMATRA** (testnet, no economic value) per certified receipt on preprod. Open to others on the test network only ([what changed](cmatra-token-merger/README.md#change-of-december-28-2026)). | No. One-line install, and Flux Point Labs grants the seat. |
 | **Full Node** | RPC + archive / read-only peer. | No. |
 
 See the [Operator Guide](operator-guide.md) for end-to-end setup flows.
@@ -149,7 +149,7 @@ Required for **SPO registration** (`smart-contracts register`) and for the Mater
 
 ### Attestor
 
-Standalone attestors only need the cert daemon (no Substrate node, no db-sync). One line to install:
+You can run a standalone attestor on the test network only. It only needs the cert daemon (no Substrate node, no db-sync). One line to install:
 
 | Resource | Minimum |
 |---|---|
@@ -159,7 +159,7 @@ Standalone attestors only need the cert daemon (no Substrate node, no db-sync). 
 | Network | Outbound HTTPS + WSS only; no inbound ports |
 | OS | Linux, macOS, or Windows with Docker |
 
-See [Operator Guide → Attestor](operator-guide.md#attestor-permissionless).
+See [Operator Guide → Attestor](operator-guide.md#attestor-test-network).
 
 ## Network Ports
 

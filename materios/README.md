@@ -48,7 +48,7 @@ Materios Chain          Cardano L1
 
 | Token | Type | Purpose |
 |-------|------|---------|
-| **cMATRA** | Cardano native token (6 decimals) | The network token. Validator, delegator and attestor rewards are denominated in it; planned to generate MOTRA and to vote in Cardano governance contracts. |
+| **cMATRA** | Cardano native token (6 decimals) | The network token. Validator and delegator rewards are denominated in it; planned to generate MOTRA and to vote in Cardano governance contracts. |
 | **MATRA** | Chain-native balance (6 decimals) | The chain's internal balance. On mainnet, a fixed amount under one MATRA, held by the chain's own accounts for deposits; nothing is minted after genesis and no signed call moves it. On preprod, test MATRA from the faucet. |
 | **MOTRA** | Non-transferable (15 decimals) | Capacity/fee token. Generated per block from an account's MATRA balance today, planned from registered cMATRA; decays per block. Pays transaction fees. |
 
@@ -100,7 +100,7 @@ Materios Chain          Cardano L1
 > chain that will break a naive integration: a non-standard fee extension and an SS58
 > prefix mismatch. Both are documented in [Wallet & SDK Integration](wallet-integration.md).
 > Read that page before writing signing code.
-- **Attestor install (permissionless)**: `curl -sSL https://raw.githubusercontent.com/Flux-Point-Studios/materios-operator-kit/main/install.sh | bash -s -- --mode attestor`
+- **Attestor install (test network only, we grant the seat)**: `curl -sSL https://raw.githubusercontent.com/Flux-Point-Studios/materios-operator-kit/main/install.sh | bash -s -- --mode attestor`
 - **SPO Validator install**: see [SPO Onboarding](spo-onboarding.md).
 
 ### Preview (deprecated)
@@ -112,5 +112,5 @@ The original preview/staging network (`materios_staging`, runtime 115, 5 validat
 - [Mainnet Genesis](mainnet-genesis.md) — The mainnet genesis, its Cardano transactions and block 1
 - [Mainnet Roadmap](mainnet-roadmap.md) — Current status and remaining milestones for mainnet
 - [Cardano L1 Anchoring](cardano-anchoring.md) — Metadata format for Materios checkpoint transactions on Cardano mainnet
-- [Operator Guide](operator-guide.md) — Become an attestation operator with a single command
+- [Operator Guide](operator-guide.md) — Run a validator or an attestor on the test network
 - [Node Requirements](node-requirements.md) — Hardware, software, and configuration for running a full Materios node

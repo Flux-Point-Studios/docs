@@ -22,8 +22,8 @@ The verification idea was right. The token economics wrapped around it were not 
 | ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
 | Signed inference receipts, anchored on Cardano (2222) | **Orynq receipts** — threshold-attested on Materios, batch-anchored to Cardano L1 under label **8746**                       |
 | $AGENT as gas / Babel-fee job payments                | Ordinary **Materios network fees** — paid in MOTRA capacity, planned to be generated from cMATRA                              |
-| 28% staker fee-share, epoch-rolled payouts            | **Retired.** Network security will be compensated with validator and attestor **rewards in cMATRA** from the emission sub-buckets |
-| $AGENT inference-pool bonds and slashing              | **Attestor bond/slash economics** on Materios (Attestor Emissions sub-bucket)                                                |
+| 28% staker fee-share, epoch-rolled payouts            | **Retired.** Network security will be compensated with validator **rewards in cMATRA** from the Validator Emissions sub-bucket |
+| $AGENT inference-pool bonds and slashing              | **Retired.** Materios planned bonds and rewards for attestors in its place, and dropped them in December 2026                 |
 | PoI governance ($AGENT-weighted voting)               | **Retired.** Materios chain governance, planned to move to Cardano contracts in which cMATRA holders vote                     |
 | $AGENT token                                          | Consolidated into **cMATRA**, the network token of the Materios blockchain, via the merger                                   |
 

@@ -17,7 +17,7 @@ Seven legacy Cardano assets were consolidated into **cMATRA**, the Cardano-side 
 
 A legacy asset surrendered in the merger was traded for one thing: **cMATRA, the network token of the Materios blockchain**, held on Cardano.
 
-* **Rewards for securing the network.** Cardano SPOs that run Materios validators will earn cMATRA, and ADA delegators to those pools will receive cMATRA in proportion to their stake, the same way ADA holders delegate to stake pools and earn ADA; rates and dates are published before the first distribution. Attestors will earn cMATRA for the certifications they sign. These rewards are **protocol rewards for securing the network**, funded by the Validator and Attestor Emissions sub-buckets. They are not payments from Flux Point Studios and not a share of any company's revenue. See [FAQ Q39–39b](faq.md#39-how-are-validators-expected-to-be-rewarded).
+* **Rewards for securing the network.** Outside validators earn at most 5 cMATRA for each block they make on Materios mainnet, within a yearly limit. Half is for the work, and the other half grows with the ADA staked with the validator's pool. Their Cardano pools keep a fee, and the pools' ADA delegators receive the rest in proportion to their stake, the same way ADA holders delegate to stake pools and earn ADA. Nothing has been paid yet, and the first payout has no date. There will be no separate rewards for attestors ([what changed](#change-of-december-28-2026)). These rewards are **protocol rewards for securing the network**, funded by the Validator Emissions sub-bucket. They are not a share of any company's revenue. See [FAQ Q39–39b](faq.md#id-39.-how-are-validators-expected-to-be-rewarded).
 * **Network capacity.** cMATRA is planned to generate [MOTRA](faq.md#6-what-is-motra), the non-transferable capacity token that pays transaction fees, so using the network never requires spending the token itself. This is not live yet ([FAQ Q49](faq.md#49-how-will-cmatra-generate-motra)).
 * **Governance.** Materios governance is planned to move to Cardano smart contracts in which cMATRA holders vote ([Mainnet Roadmap](../mainnet-roadmap.md)).
 
@@ -36,8 +36,8 @@ Flux Point's early ecosystem spread utility across seven separate assets — two
 | Output token                 | cMATRA                                         |
 | Max supply                   | 1,000,000,000                                  |
 | Decimals                     | 6                                              |
-| Network Incentives Reserve   | 277,500,000 (27.75%)                           |
-| Public Redemption Pool       | 722,500,000 (72.25%)                           |
+| Network Incentives Reserve   | 277,500,000 (27.75%) at genesis; 312,500,000 (31.25%) [since December 27, 2026](#change-of-december-27-2026) |
+| Public Redemption Pool       | 722,500,000 (72.25%) at genesis                |
 | Public window                | 6 months from launch — closed **December 4, 2026** (23:59 UTC) |
 | Public model                 | Surrender legacy assets, receive cMATRA        |
 | Snapshot role                | Audit baseline, not normal fungible entitlement |
@@ -69,23 +69,56 @@ Flux Point's early ecosystem spread utility across seven separate assets — two
 
 The merger uses a fixed supply model with a **Network Incentives Reserve** carved out at genesis, split into five purpose-built sub-buckets.
 
-* The **27.75% Network Incentives Reserve (277.5M cMATRA)** is non-circulating at launch and funds long-term network security, ecosystem growth, strategic partnerships, and launch liquidity. It is not a later inflation switch — it is part of the genesis supply plan.
-* The **72.25% Public Redemption Pool (722.5M cMATRA)** is the only pool used for ordinary public redemptions. Network Incentives sub-bucket distributions do not draw from this pool.
-* **Fee model — no cMATRA burn.** Transaction fees are paid in **MOTRA**, the non-transferable capacity token, planned to be generated from cMATRA holdings ([FAQ Q49](faq.md#49-how-will-cmatra-generate-motra)); it decays if unused and is consumed when spent. Fee flow therefore never burns, mints, or dilutes cMATRA. Validator, delegator and attestor rewards come from the genesis reserve emission sub-buckets, in cMATRA on Cardano.
+* The **27.75% Network Incentives Reserve (277.5M cMATRA)** is non-circulating at launch and funds long-term network security, ecosystem growth, strategic partnerships, and launch liquidity. It is not a later inflation switch — it is part of the genesis supply plan. On December 27, 2026 it grew by 35M cMATRA from the fixed supply ([what changed](#change-of-december-27-2026)).
+* The **72.25% Public Redemption Pool (722.5M cMATRA)** was the only pool used for ordinary public redemptions, and no Network Incentives sub-bucket drew from it during the window. After the window closed, 35M of the cMATRA that nobody had claimed was assigned to Validator Emissions ([what changed](#change-of-december-27-2026)).
+* **Fee model — no cMATRA burn.** Transaction fees are paid in **MOTRA**, the non-transferable capacity token, planned to be generated from cMATRA holdings ([FAQ Q49](faq.md#49-how-will-cmatra-generate-motra)); it decays if unused and is consumed when spent. Fee flow therefore never burns, mints, or dilutes cMATRA. Validator and delegator rewards come from the Validator Emissions sub-bucket, in cMATRA on Cardano.
 * **Team treasury softening** is handled through explicit waiver and disclosure. Team treasury balances locked in on-chain DAOs are waived from the public rate denominator and receive cMATRA directly at mint time at the same published rate. This reduces the surrender pool by the carve amount (~26.7M cMATRA at v5.1 rates) but does not change public rates. See [FAQ](faq.md) for details.
 
 ### Network Incentives Reserve sub-buckets
 
+The split at genesis:
+
 | Sub-bucket                    | cMATRA     | % of 1B  | Purpose                                                         |
 | ----------------------------- | ---------: | -------: | --------------------------------------------------------------- |
 | Validator Emissions           | 115,000,000 |  11.5%  | Block-production rewards schedule; Cardano SPO cross-validation |
-| Attestor Emissions            |  65,000,000 |   6.5%  | Threshold-attestation rewards + bond/slash economics            |
+| Attestor Emissions            |  65,000,000 |   6.5%  | Threshold-attestation rewards + bond/slash economics, given to Validator Emissions on December 28, 2026 |
 | Ecosystem Treasury            |  40,000,000 |   4.0%  | Grants, dev funding, governance-directed programs               |
 | Strategic Allocation          |  30,000,000 |   3.0%  | Strategic/institutional partners (long-term on-chain vesting)   |
 | Liquidity (total)             |  27,500,000 |  2.75%  | Protocol-Owned Liquidity, maker rebates, 5M unallocated         |
 | **Total reserve**             | **277,500,000** | **27.75%** |                                                        |
 
 The Liquidity bucket breaks down as 17.5M for Protocol-Owned DEX Liquidity (POL), 5M for maker rebates, and 5M unallocated. The unallocated 5M was the bridge peg reserve. Materios no longer needs a bridge, so it is held until governance assigns it.
+
+### Change of December 27, 2026
+
+Flux Point Labs assigned 35,000,000 more cMATRA to Validator Emissions, for the validator rewards described in [FAQ Q39](faq.md#id-39.-how-are-validators-expected-to-be-rewarded). They come from the cMATRA in the Public Redemption Pool that nobody had claimed when the window closed on December 4, 2026. This page and [FAQ Q36](faq.md#id-36.-what-happens-to-any-unreleased-cmatra-from-the-722.5m-public-redemption-pool-after-the-deadline) had named validator incentives as a possible use of them, and had said that governance would determine the uses. Flux Point Labs decided this, because cMATRA holders can't vote on such things yet.
+
+| Sub-bucket           | At genesis               | Since December 27, 2026      |
+| -------------------- | -----------------------: | ---------------------------: |
+| Validator Emissions  | 115,000,000 (11.5%)      | **150,000,000 (15.0%)**      |
+| Attestor Emissions   | 65,000,000 (6.5%)        | 65,000,000 (6.5%)            |
+| Ecosystem Treasury   | 40,000,000 (4.0%)        | 40,000,000 (4.0%)            |
+| Strategic Allocation | 30,000,000 (3.0%)        | 30,000,000 (3.0%)            |
+| Liquidity (total)    | 27,500,000 (2.75%)       | 27,500,000 (2.75%)           |
+| **Total reserve**    | **277,500,000 (27.75%)** | **312,500,000 (31.25%)**     |
+
+The supply stays at 1,000,000,000 cMATRA. Before the first payout, the validators' reserve moves to its own public address, so anyone can check it.
+
+### Change of December 28, 2026
+
+On Materios mainnet there will be one role for others, the validator. There will be no separate role for attestors, and no rewards for them in cMATRA. These pages had promised attestors cMATRA for each certification they sign, paid monthly from the Attestor Emissions. Flux Point Labs dropped that plan. It decided this itself, because cMATRA holders can't vote on such things yet.
+
+Nobody has earned anything as an attestor on mainnet so far. Flux Point Labs runs the three attestors that check the receipts there today, and they earn nothing. On the test network, attestors work as before and earn tMATRA, which has no value.
+
+The 65,000,000 cMATRA of the Attestor Emissions go to Validator Emissions. Validators will do this work, so what was set aside for it goes to them. Flux Point Labs decided this too. [FAQ Q40](faq.md#40-can-unused-reserve-sub-buckets-be-repurposed-later) had said that governance should decide such a change.
+
+| Sub-bucket           | Since December 27, 2026  | Since December 28, 2026      |
+| -------------------- | -----------------------: | ---------------------------: |
+| Validator Emissions  | 150,000,000 (15.0%)      | **215,000,000 (21.5%)**      |
+| Attestor Emissions   | 65,000,000 (6.5%)        | **0**                        |
+| **Total reserve**    | **312,500,000 (31.25%)** | **312,500,000 (31.25%)**     |
+
+A block brings at most 5 cMATRA, as before. The yearly limit is still a tenth of what is left in the validators' reserve, so it grows with the reserve ([FAQ Q39](faq.md#id-39.-how-are-validators-expected-to-be-rewarded)). The supply and the other sub-buckets are unchanged.
 
 ***
 
@@ -323,7 +356,7 @@ Surrendered legacy assets are **not** intended to remain in free circulation. Wh
 
 * The ordinary public window closed on **December 4, 2026** at 23:59 UTC.
 * The normal public surrender path is now permanently closed. The on-chain validator enforces this — the `ProcessSurrender` spending path is disabled after the deadline.
-* Any unreleased cMATRA remaining in the pool is withdrawn by the administrator and returned to the project treasury for future allocation decisions (validator incentives, ecosystem development, or other uses to be determined by governance).
+* Any unreleased cMATRA remaining in the pool is withdrawn by the administrator and returned to the project treasury for future allocation decisions (validator incentives, ecosystem development, or other uses to be determined by governance). On December 27, 2026, Flux Point Labs assigned 35,000,000 cMATRA of it to Validator Emissions, because cMATRA holders can't vote on such things yet ([what changed](#change-of-december-27-2026)).
 * **The deadline was extended once, by 6 days (November 28 → December 4, 2026), to give back the time the redemption portal was paused for maintenance (November 6–12).** There will be no further extension and no late-surrender mechanism.
 
 ***
@@ -360,7 +393,11 @@ If earlier reports, Discord posts, or snapshot-era drafts conflict with this doc
 
 ***
 
-**Version:** 4.4 | **Date:** December 5, 2026 | **Status:** Public — redemption window closed December 4, 2026
+**Version:** 4.6 | **Date:** December 28, 2026 | **Status:** Public — redemption window closed December 4, 2026
+
+**What changed in 4.6 (December 28, 2026):** there will be no separate role for attestors on mainnet, and no rewards for them in cMATRA. Nobody has earned anything as an attestor on mainnet so far. The 65,000,000 cMATRA of the Attestor Emissions go to Validator Emissions, which grow from 150,000,000 to 215,000,000 cMATRA. Flux Point Labs decided both ([what changed](#change-of-december-28-2026)). The supply, the total reserve, the other sub-buckets, eligibility and redemption rates are unchanged.
+
+**What changed in 4.5 (December 28, 2026):** outside validators earn at most 5 cMATRA for each block they make on Materios mainnet, within a yearly limit. Half is for the work, and the other half grows with the ADA staked with the validator's pool ([FAQ Q39](faq.md#id-39.-how-are-validators-expected-to-be-rewarded)). Validator Emissions grew from 115,000,000 to 150,000,000 cMATRA with 35,000,000 unclaimed cMATRA from the Public Redemption Pool ([what changed](#change-of-december-27-2026)). Flux Point Labs decided both, because cMATRA holders can't vote on such things yet. For delegators, the rule replaces the fixed rate per ADA and the start and end dates that [FAQ Q39a](faq.md#id-39a.-how-do-cardano-spo-delegators-earn-cmatra) had announced. The supply, the other sub-buckets, eligibility and redemption rates are unchanged.
 
 **What changed in 4.4 (December 2026):** the public redemption window closed on December 4, 2026 at 23:59 UTC, and the page now says so. There will be no bridge: the plan is for cMATRA to generate MOTRA on Materios directly ([FAQ Q49](faq.md#49-how-will-cmatra-generate-motra)). The 5M bridge peg reserve inside the Liquidity sub-bucket is now unallocated until governance assigns it, and the published split is unchanged. cMATRA is the network token: rewards and the planned governance contracts use it, and MATRA is the chain's internal balance ([FAQ Q5](faq.md#5-what-exactly-is-cmatra)). For what Flux Point Studios' focus on Aegis means for Materios, see [FAQ Q44–Q48](faq.md#flux-points-focus-and-materios). Eligibility and rates are unchanged.
 

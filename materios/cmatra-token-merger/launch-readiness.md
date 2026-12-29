@@ -18,6 +18,25 @@ description: >-
 
 ***
 
+## Announcements
+
+### Validator rewards, decided on December 28, 2026
+
+This is the rule for outside validators on Materios mainnet. Flux Point Labs decided it, because cMATRA holders can't vote on such things yet.
+
+* Outside validators earn at most 5 cMATRA for each block they make, from their first mainnet block. Flux Point Labs' own four seats earn none of it.
+* Half of that is for the work. The other half grows with the ADA staked with the validator's pool and is paid in full from 1 million ADA.
+* There is a yearly limit: at most a tenth of what is left in the Validator Emissions reserve. So the rate can drop below 5, for example when more validators join. It is worked out after every five days, from the block slots that outside validators had.
+* Rewards will be paid in arrears on Cardano, at first monthly. The first payout has no date yet. Blocks made before it count, with the exceptions in [FAQ Q39](faq.md#id-39.-how-are-validators-expected-to-be-rewarded).
+* Each pool sets its own public fee, at least 2.5 percent. The rest goes to its ADA delegators by stake. This replaces the fixed rate per ADA and the start and end dates that the FAQ had announced.
+* Validator Emissions grow from 115,000,000 to 215,000,000 cMATRA. 35,000,000 of that were still unclaimed in the Public Redemption Pool when the window closed on December 4, 2026. The other 65,000,000 had been set aside for attestors. There will be no separate role and no rewards for attestors on mainnet, and nobody has earned anything as one there so far. The supply and the other sub-buckets stay the same. Before the first payout, the reserve moves to its own public address, so anyone can check it.
+* No outside validator is running on mainnet yet. They are added one at a time, without fixed dates. Cardano stake pool operators can [apply here](https://materios.network/validators).
+* The [legal page](legal-and-disclaimers.md#staking-rewards-are-network-rewards-not-revenue-share) no longer adds that these rewards are not funded by Flux Point Studios. They come from the fixed supply under a published rule, and they are still no share of any company's revenue.
+
+The rule is in [FAQ Q39](faq.md#id-39.-how-are-validators-expected-to-be-rewarded), and the figures are in [README → Change of December 27, 2026](README.md#change-of-december-27-2026) and [Change of December 28, 2026](README.md#change-of-december-28-2026).
+
+***
+
 ## Attacked, with dates
 
 **Point-in-time audits are not enough for code that keeps changing, so we attack it continuously and date every result.**
@@ -94,5 +113,5 @@ Before the redemption window opens:
 
 ***
 
-**Version:** 1.2 | **Launch:** May 28, 2026 | **Window closed:** December 4, 2026 | **Last updated:** December 27, 2026\
+**Version:** 1.3 | **Launch:** May 28, 2026 | **Window closed:** December 4, 2026 | **Last updated:** December 28, 2026\
 **Owner:** Flux Point Studios.
