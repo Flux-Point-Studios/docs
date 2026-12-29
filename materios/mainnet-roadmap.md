@@ -80,7 +80,7 @@ Preprod runs the same codebase, pallets and protocols as mainnet. The previous s
 | MOTRA fee token | Done | Non-transferable capacity token with generation and decay; generated from test MATRA on preprod |
 | cMATRA token merger | Window closed | 7 legacy Cardano assets → cMATRA; public redemption ran May 28 – December 4, 2026 ([details](https://docs.fluxpointstudios.com/materios-partner-chain/cmatra-token-merger)) |
 | cMATRA → MOTRA generation | Planned | Holders register a Cardano stake credential to a Materios account; cMATRA held there generates MOTRA. No bridge. |
-| Validator rewards | Rule decided | 5 cMATRA per block for outside validators, within a yearly limit. Decided on 27 December 2026, and the first payout has no date yet ([FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded)) |
+| Validator rewards | Rule decided | At most 5 cMATRA per block for outside validators, within a yearly limit: half for the work, half by the ADA staked with their pool. Decided on 28 December 2026, and the first payout has no date yet ([FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded)) |
 
 ***
 
@@ -104,9 +104,9 @@ See the full merger specification: [cMATRA Token Merger](https://docs.fluxpoints
 
 ### 2. Validator Rewards
 
-On 27 December 2026 Flux Point Labs decided the rule, because cMATRA holders can't vote on such things yet. Outside validators earn 5 cMATRA for each block they make on mainnet. The yearly limit is at most a tenth of what is left in the Validator Emissions reserve, so the rate can drop below 5, for example when more validators join. Flux Point Labs' own four seats earn none of it. The rule is in [FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded). Before the first payout, which has no date yet, the reserve moves to its own public address.
+On 28 December 2026 Flux Point Labs decided the rule, because cMATRA holders can't vote on such things yet. Outside validators earn at most 5 cMATRA for each block they make on mainnet. Half is for the work, and the other half grows with the ADA staked with the validator's pool and is paid in full from 1 million ADA. The yearly limit is at most a tenth of what is left in the Validator Emissions reserve, so the rate can drop below 5, for example when more validators join. Flux Point Labs' own four seats earn none of it. The rule is in [FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded). Before the first payout, which has no date yet, the reserve moves to its own public address.
 
-Earlier versions of this page planned to move from paying by block to paying by stake, with a target of ~5K cMATRA a year for each validator. The rule takes the place of both. Stake still decides how a pool's delegators share the rewards.
+Earlier versions of this page planned to pay validators by stake alone and named a yearly target for each of them. The rule takes the place of both. Stake also decides how a pool's delegators share the rewards.
 
 The target scale stays at **1,000 validators + 3,000 attestors** at steady state, with a per-attestor target of ~2K cMATRA/year.
 
@@ -159,9 +159,9 @@ The cMATRA token merger defines the initial cMATRA distribution, which validator
 
 Validator, delegator and attestor rewards come from the **Network Incentives Reserve emission sub-buckets** (150M Validator Emissions since 27 December 2026, 65M Attestor Emissions), in cMATRA on Cardano. Transaction fees themselves are paid in **MOTRA** — non-transferable, decaying if unused, consumed when spent, and planned to be generated from cMATRA ([FAQ Q49](cmatra-token-merger/faq.md#49-how-will-cmatra-generate-motra)) — so fee flow never burns, mints, or dilutes cMATRA. On mainnet, MATRA is a fixed amount under one MATRA, held by the chain's own accounts for deposits, and nothing is minted after genesis. For the test network only, the [Materios explorer](https://materios.network/explorer) shows live pot balances and vesting schedules.
 
-The validators' reserve never runs dry under the rule of 27 December 2026, because at most a tenth of what is left is paid per year. From the full 150M, that is at most 15M cMATRA in the first year. If every year used its whole limit, the limit would fall by a tenth each year, to about 5.8M in the tenth year, and about 35% of the reserve would be left after it.
+The validators' reserve never runs dry under this rule, because at most a tenth of what is left is paid per year. From the full 150M, that is at most 15M cMATRA in the first year. If every year used its whole limit, the limit would fall by a tenth each year, to about 5.8M in the tenth year, and about 35% of the reserve would be left after it.
 
-For attestors nothing has changed. At the target scale of 3,000 attestors with ~2K cMATRA a year each, the 65M Attestor Emissions last almost 11 years. Earlier versions of this page gave ~16 years for both reserves together.
+At the target scale of 3,000 attestors with ~2K cMATRA a year each, the 65M Attestor Emissions last almost 11 years.
 
 MOTRA fees are burned when spent and never fund rewards. Unredeemed cMATRA in the public redemption pool is withdrawn to the project treasury after the window, for allocation decisions such as validator incentives or ecosystem development ([cMATRA Token Merger](cmatra-token-merger/README.md)). This page had said that governance would determine them. On 27 December 2026 Flux Point Labs itself assigned 35M of it to Validator Emissions, because cMATRA holders can't vote on such things yet.
 

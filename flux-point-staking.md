@@ -23,7 +23,7 @@ The redemption window closed on **December 4, 2026**, and the on-chain surrender
 
 The era of many assets with bolted-on utility — and of Cardano-side staking programs paying out revenue-rewards — is over. Everything consolidates into **cMATRA, the network token of the [Materios blockchain](materios/README.md)**, whose utility is the network itself:
 
-* **Delegate to earn cMATRA (planned).** ADA delegators to Cardano SPOs that run Materios validators will receive cMATRA from the Validator Emissions sub-bucket, the same way ADA holders delegate to Cardano stake pools and earn ADA. The rule was decided on December 27, 2026. The first payout has no date yet, and no revenue share is involved. See [FAQ Q39–39b](materios/cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded).
+* **Delegate to earn cMATRA (planned).** ADA delegators to Cardano SPOs that run Materios validators will receive cMATRA from the Validator Emissions sub-bucket, the same way ADA holders delegate to Cardano stake pools and earn ADA. The rule was decided on December 28, 2026. The first payout has no date yet, and no revenue share is involved. See [FAQ Q39–39b](materios/cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded).
 * **Use the network.** cMATRA is planned to generate MOTRA, the capacity token that pays Materios transaction fees ([FAQ Q49](materios/cmatra-token-merger/faq.md#49-how-will-cmatra-generate-motra)).
 * **Govern the network.** Materios governance is planned to move to Cardano smart contracts in which cMATRA holders vote.
 
