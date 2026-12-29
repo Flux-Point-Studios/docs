@@ -26,7 +26,7 @@ The Materios preprod network (`materios_preprod_v6`) is fully operational with r
 
 - **Live game integration** — Clay Monster Dash submits certified receipts through the full pipeline
 - **Cardano mainnet anchoring** — Checkpoint transactions are submitted to Cardano L1 with label `8746` ([view format](cardano-anchoring.md))
-- **Permissionless attestation** — External operators join the attestation committee with a single command ([operator guide](operator-guide.md))
+- **Attestation by others** — External operators run attestors in the test network's committee, where Flux Point Labs grants the seats ([operator guide](operator-guide.md))
 - **Permissionless SPO validators** — Cardano preprod SPOs can register via `smart-contracts register` and compete for the open registered committee seat (D = `(15, 1)`); see [SPO Onboarding](spo-onboarding.md)
 - **~12-second certification** — Receipts go from submitted to certified in approximately 12 seconds
 - **Runtime overrides** — IOG IDP-None fallback + Ariadne output dedup ship as `--wasm-runtime-overrides`; upstream fixes pending
@@ -54,9 +54,9 @@ Preprod runs the same codebase, pallets and protocols as mainnet. The previous s
 | Milestone | Status | Details |
 |-----------|--------|---------|
 | Threshold attestation | Done | Multi-party certification with configurable quorum |
-| Permissionless attestor onboarding | Done | One-command install, auto-join committee, auto-register |
+| Attestor onboarding | Done | One-command install on the test network, where Flux Point Labs grants the seat |
 | Health watchdog for operators | Done | Discord/email alerting for daemon issues |
-| External attestors onboarding | In progress | Multiple external operators joining the committee |
+| External attestors on mainnet | Dropped | Mainnet will have no separate role for attestors ([what changed](cmatra-token-merger/README.md#change-of-december-28-2026)) |
 
 ### Governance
 
@@ -93,8 +93,8 @@ Seven legacy Cardano assets (AGENT, SHARDS, and 5 NFT collections) consolidated 
 - Maximum supply: 1 billion cMATRA
 - **Public Redemption Pool:** 722.5M (72.25%) at genesis
 - **Network Incentives Reserve:** 277.5M (27.75%) at genesis, 312.5M (31.25%) since 27 December 2026 ([what changed](cmatra-token-merger/README.md#change-of-december-27-2026)) — split into five purpose-built sub-buckets:
-  - Validator Emissions — 115M (11.5%) at genesis, 150M (15%) since 27 December 2026
-  - Attestor Emissions — 65M (6.5%)
+  - Validator Emissions — 115M (11.5%) at genesis, 150M (15%) since 27 December 2026, 215M (21.5%) since 28 December 2026
+  - Attestor Emissions — 65M (6.5%) at genesis, 0 since 28 December 2026, when they went to Validator Emissions ([what changed](cmatra-token-merger/README.md#change-of-december-28-2026))
   - Ecosystem Treasury — 40M (4%)
   - Strategic Allocation — 30M (3%) — long-term on-chain vesting
   - Liquidity — 27.5M (2.75%) — POL, maker rebates, 5M unallocated until governance assigns it
@@ -108,7 +108,7 @@ On 28 December 2026 Flux Point Labs decided the rule, because cMATRA holders can
 
 Earlier versions of this page planned to pay validators by stake alone and named a yearly target for each of them. The rule takes the place of both. Stake also decides how a pool's delegators share the rewards.
 
-The target scale stays at **1,000 validators + 3,000 attestors** at steady state, with a per-attestor target of ~2K cMATRA/year.
+There will be no separate role for attestors, and no rewards for them ([what changed](cmatra-token-merger/README.md#change-of-december-28-2026)). Earlier versions of this page named a target of 1,000 validators and 3,000 attestors, with about 2,000 cMATRA a year for each attestor. These targets are dropped.
 
 ### 3. Cardano Governance
 
@@ -157,20 +157,18 @@ The cMATRA token merger defines the initial cMATRA distribution, which validator
 
 ### Long-term sustainability
 
-Validator, delegator and attestor rewards come from the **Network Incentives Reserve emission sub-buckets** (150M Validator Emissions since 27 December 2026, 65M Attestor Emissions), in cMATRA on Cardano. Transaction fees themselves are paid in **MOTRA** — non-transferable, decaying if unused, consumed when spent, and planned to be generated from cMATRA ([FAQ Q49](cmatra-token-merger/faq.md#49-how-will-cmatra-generate-motra)) — so fee flow never burns, mints, or dilutes cMATRA. On mainnet, MATRA is a fixed amount under one MATRA, held by the chain's own accounts for deposits, and nothing is minted after genesis. For the test network only, the [Materios explorer](https://materios.network/explorer) shows live pot balances and vesting schedules.
+Validator and delegator rewards come from the **Validator Emissions** in the Network Incentives Reserve (215M since 28 December 2026), in cMATRA on Cardano. Transaction fees themselves are paid in **MOTRA** — non-transferable, decaying if unused, consumed when spent, and planned to be generated from cMATRA ([FAQ Q49](cmatra-token-merger/faq.md#49-how-will-cmatra-generate-motra)) — so fee flow never burns, mints, or dilutes cMATRA. On mainnet, MATRA is a fixed amount under one MATRA, held by the chain's own accounts for deposits, and nothing is minted after genesis. For the test network only, the [Materios explorer](https://materios.network/explorer) shows live pot balances and vesting schedules.
 
-The validators' reserve never runs dry under this rule, because at most a tenth of what is left is paid per year. From the full 150M, that is at most 15M cMATRA in the first year. If every year used its whole limit, the limit would fall by a tenth each year, to about 5.8M in the tenth year, and about 35% of the reserve would be left after it.
+The validators' reserve never runs dry under this rule, because at most a tenth of what is left is paid per year. From the full 215M, that is less than 21.5M cMATRA in the first year. If every year took a full tenth, the yearly amount would fall to about 8.3M in the tenth year, and about 35% of the reserve would be left after it.
 
-At the target scale of 3,000 attestors with ~2K cMATRA a year each, the 65M Attestor Emissions last almost 11 years.
-
-MOTRA fees are burned when spent and never fund rewards. Unredeemed cMATRA in the public redemption pool is withdrawn to the project treasury after the window, for allocation decisions such as validator incentives or ecosystem development ([cMATRA Token Merger](cmatra-token-merger/README.md)). This page had said that governance would determine them. On 27 December 2026 Flux Point Labs itself assigned 35M of it to Validator Emissions, because cMATRA holders can't vote on such things yet.
+MOTRA fees are burned when spent and never fund rewards. Unredeemed cMATRA in the public redemption pool is withdrawn to the project treasury after the window, for allocation decisions such as validator incentives or ecosystem development ([cMATRA Token Merger](cmatra-token-merger/README.md)). This page had said that governance would determine them. On 27 December 2026 Flux Point Labs itself assigned 35M of it to Validator Emissions, because cMATRA holders can't vote on such things yet. On 28 December 2026 it also gave Validator Emissions the 65M that were set aside for attestors ([what changed](cmatra-token-merger/README.md#change-of-december-28-2026)).
 
 ***
 
 ## Links
 
 - [Explorer](https://materios.network/explorer) — Live network dashboard (Mainnet and Preprod)
-- [Operator Guide](operator-guide.md) — Run an attestor node
+- [Operator Guide](operator-guide.md) — Run a validator or an attestor on the test network
 - [Cardano L1 Anchoring](cardano-anchoring.md) — Metadata format for anchor transactions
 - [Game Integration](game-integration.md) — Add certified anti-cheat to your game
 - [cMATRA Token Merger](https://docs.fluxpointstudios.com/materios-partner-chain/cmatra-token-merger) — Legacy asset consolidation

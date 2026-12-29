@@ -14,7 +14,7 @@ There are four roles:
 |------|---------|---|
 | **SPO Validator** | Produces blocks, votes on finality, signs attestations. Earns **tMATRA** (testnet, no economic value) on preprod; cMATRA on Cardano after mainnet launch. Selected by Ariadne weighted by preprod-ADA stake. | **Yes** — register on Cardano preprod via `partner-chains-node smart-contracts register`. |
 | **Permissioned Validator** | Same chain duties as SPO Validator. Same **tMATRA** preprod reward. On mainnet, half of the pay depends on the ADA staked with the validator's pool ([FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded)). Selected from the operator-managed permissioned-candidate list. | **No** — submit your sidechain/Aura/Grandpa pubkeys to Flux Point Studios; we add you to the permissioned-candidates list via governance tx. No Cardano stake pool, no tADA, no 10-day stake-snapshot wait. |
-| **Attestor** | Verifies blobs and signs attestations. Earns **10 tMATRA** (testnet, no economic value) per certified receipt on preprod. | No. Permissionless, one-liner install. |
+| **Attestor** | Verifies blobs and signs attestations. Earns **10 tMATRA** (testnet, no economic value) per certified receipt on preprod. Open to others on the test network only ([what changed](cmatra-token-merger/README.md#change-of-december-28-2026)). | No. One-line install, and Flux Point Labs grants the seat. |
 | **Full Node** | RPC + archive / read-only peer. | No. |
 
 See the [Operator Guide](operator-guide.md) for end-to-end setup flows.
@@ -149,7 +149,7 @@ Required for **SPO registration** (`smart-contracts register`) and for the Mater
 
 ### Attestor
 
-Standalone attestors only need the cert daemon (no Substrate node, no db-sync). One line to install:
+You can run a standalone attestor on the test network only. It only needs the cert daemon (no Substrate node, no db-sync). One line to install:
 
 | Resource | Minimum |
 |---|---|
@@ -159,7 +159,7 @@ Standalone attestors only need the cert daemon (no Substrate node, no db-sync). 
 | Network | Outbound HTTPS + WSS only; no inbound ports |
 | OS | Linux, macOS, or Windows with Docker |
 
-See [Operator Guide → Attestor](operator-guide.md#attestor-permissionless).
+See [Operator Guide → Attestor](operator-guide.md#attestor-test-network).
 
 ## Network Ports
 

@@ -358,4 +358,4 @@ The current threshold is **2 of 10** committee members. This means at least 2 in
 
 ### Can I run my own attestor?
 
-Yes. Anyone can run a cert daemon and earn **tMATRA** (testnet tokens, no economic value) for every receipt they help certify on preprod. Mainnet attestor rewards will be paid in cMATRA on Cardano — see [Mainnet Roadmap](mainnet-roadmap.md). See the [Attestor Guide](operator-guide.md#attestor-permissionless) for the one-command setup.
+On the test network, yes, once Flux Point Labs has granted you a seat. You then earn **tMATRA** (testnet tokens, no economic value) for every receipt your cert daemon helps certify. On mainnet there will be no separate role for attestors, and no rewards for them ([what changed](cmatra-token-merger/README.md#change-of-december-28-2026)). See the [Attestor Guide](operator-guide.md#attestor-test-network) for the one-command setup.

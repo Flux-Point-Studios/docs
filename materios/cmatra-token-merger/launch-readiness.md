@@ -29,11 +29,11 @@ This is the rule for outside validators on Materios mainnet. Flux Point Labs dec
 * There is a yearly limit: at most a tenth of what is left in the Validator Emissions reserve. So the rate can drop below 5, for example when more validators join. It is worked out after every five days, from the block slots that outside validators had.
 * Rewards will be paid in arrears on Cardano, at first monthly. The first payout has no date yet. Blocks made before it count, with the exceptions in [FAQ Q39](faq.md#id-39.-how-are-validators-expected-to-be-rewarded).
 * Each pool sets its own public fee, at least 2.5 percent. The rest goes to its ADA delegators by stake. This replaces the fixed rate per ADA and the start and end dates that the FAQ had announced.
-* Validator Emissions grow from 115,000,000 to 150,000,000 cMATRA. The added 35,000,000 were still unclaimed in the Public Redemption Pool when the window closed on December 4, 2026. The supply and all other sub-buckets stay the same. Before the first payout, the reserve moves to its own public address, so anyone can check it.
+* Validator Emissions grow from 115,000,000 to 215,000,000 cMATRA. 35,000,000 of that were still unclaimed in the Public Redemption Pool when the window closed on December 4, 2026. The other 65,000,000 had been set aside for attestors. There will be no separate role and no rewards for attestors on mainnet, and nobody has earned anything as one there so far. The supply and the other sub-buckets stay the same. Before the first payout, the reserve moves to its own public address, so anyone can check it.
 * No outside validator is running on mainnet yet. They are added one at a time, without fixed dates. Cardano stake pool operators can [apply here](https://materios.network/validators).
 * The [legal page](legal-and-disclaimers.md#staking-rewards-are-network-rewards-not-revenue-share) no longer adds that these rewards are not funded by Flux Point Studios. They come from the fixed supply under a published rule, and they are still no share of any company's revenue.
 
-The rule is in [FAQ Q39](faq.md#id-39.-how-are-validators-expected-to-be-rewarded), and the figures are in [README → Change of December 27, 2026](README.md#change-of-december-27-2026).
+The rule is in [FAQ Q39](faq.md#id-39.-how-are-validators-expected-to-be-rewarded), and the figures are in [README → Change of December 27, 2026](README.md#change-of-december-27-2026) and [Change of December 28, 2026](README.md#change-of-december-28-2026).
 
 ***
 

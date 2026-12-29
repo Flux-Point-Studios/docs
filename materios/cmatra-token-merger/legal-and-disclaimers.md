@@ -22,9 +22,9 @@ cMATRA is a **utility token**: the network token of the Materios blockchain, hel
 
 ### Staking rewards are network rewards, not revenue share
 
-Any cMATRA a holder may earn through delegation, validation or attestation is a **protocol-level reward** paid for validation work and delegated security — the same category as Cardano's ADA staking rewards. Such rewards:
+Any cMATRA a holder may earn through delegation or validation is a **protocol-level reward** paid for validation work and delegated security — the same category as Cardano's ADA staking rewards. Such rewards:
 
-* are funded by the published Validator and Attestor Emissions sub-buckets;
+* are funded by the published Validator Emissions sub-bucket;
 * are **not** interest, dividends, revenue share, profit share, or any other claim on FPS or any affiliate;
 * are contingent on network operation, published schedules, and the holder's own participation — they are not guaranteed, and no revenue-sharing or profit-sharing program exists for cMATRA or MATRA. Any earlier description of Cardano-side staking programs with revenue-rewards streams refers to a **concluded legacy program** and does not apply to cMATRA or MATRA.
 
