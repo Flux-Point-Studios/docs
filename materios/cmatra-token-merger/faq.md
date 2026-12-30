@@ -587,5 +587,5 @@ The Cardano registration contract is merged in [matra-token-merger](https://gith
 
 ***
 
-**Version:** 7.6 | **Date:** December 28, 2026 | **Status:** Public — redemption window closed December 4, 2026\
+**Version:** 7.7 | **Date:** December 29, 2026 | **Status:** Public — redemption window closed December 4, 2026\
 **Companion documents:** Litepaper, eligibility rules, fixed rate table, legacy reward reconciliation package, validator incentives spec

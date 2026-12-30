@@ -113,5 +113,5 @@ Before the redemption window opens:
 
 ***
 
-**Version:** 1.3 | **Launch:** May 28, 2026 | **Window closed:** December 4, 2026 | **Last updated:** December 28, 2026\
+**Version:** 1.3 | **Launch:** May 28, 2026 | **Window closed:** December 4, 2026 | **Last updated:** December 29, 2026\
 **Owner:** Flux Point Studios.
