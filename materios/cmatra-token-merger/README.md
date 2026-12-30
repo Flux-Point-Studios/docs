@@ -17,7 +17,7 @@ Seven legacy Cardano assets were consolidated into **cMATRA**, the Cardano-side 
 
 A legacy asset surrendered in the merger was traded for one thing: **cMATRA, the network token of the Materios blockchain**, held on Cardano.
 
-* **Rewards for securing the network.** Outside validators earn at most 5 cMATRA for each block they make on Materios mainnet, within a yearly limit. Half is for the work, and the other half grows with the ADA staked with the validator's pool. Their Cardano pools keep a fee, and the pools' ADA delegators receive the rest in proportion to their stake, the same way ADA holders delegate to stake pools and earn ADA. Nothing has been paid yet, and the first payout has no date. There will be no separate rewards for attestors ([what changed](#change-of-december-28-2026)). These rewards are **protocol rewards for securing the network**, funded by the Validator Emissions sub-bucket. They are not a share of any company's revenue. See [FAQ Q39–39b](faq.md#id-39.-how-are-validators-expected-to-be-rewarded).
+* **Rewards for securing the network.** Outside validators, and our own stake pool TALOS once it is linked, earn at most 5 cMATRA for each block they make on Materios mainnet, within a yearly limit. Half is for the work, and the other half grows with the ADA staked with the validator's pool. The Cardano pools keep a fee, and the pools' ADA delegators receive the rest in proportion to their stake, the same way ADA holders delegate to stake pools and earn ADA. Nothing has been paid yet, and the first payout has no date. There will be no separate rewards for attestors ([what changed](#change-of-december-28-2026)). These rewards are **protocol rewards for securing the network**, funded by the Validator Emissions sub-bucket. They are not a share of any company's revenue. See [FAQ Q39–39b](faq.md#id-39.-how-are-validators-expected-to-be-rewarded).
 * **Network capacity.** cMATRA is planned to generate [MOTRA](faq.md#6-what-is-motra), the non-transferable capacity token that pays transaction fees, so using the network never requires spending the token itself. This is not live yet ([FAQ Q49](faq.md#49-how-will-cmatra-generate-motra)).
 * **Governance.** Materios governance is planned to move to Cardano smart contracts in which cMATRA holders vote ([Mainnet Roadmap](../mainnet-roadmap.md)).
 
@@ -393,7 +393,9 @@ If earlier reports, Discord posts, or snapshot-era drafts conflict with this doc
 
 ***
 
-**Version:** 4.6 | **Date:** December 28, 2026 | **Status:** Public — redemption window closed December 4, 2026
+**Version:** 4.7 | **Date:** December 29, 2026 | **Status:** Public — redemption window closed December 4, 2026
+
+**What changed in 4.7 (December 29, 2026):** Flux Point Labs' own stake pool TALOS earns by the same rules as outside validators, once its validator is linked to it on Cardano ([FAQ Q39](faq.md#id-39.-how-are-validators-expected-to-be-rewarded)). These pages had said that none of Flux Point Labs' own four seats earns anything. The other three still earn nothing. Flux Point Labs decided this, because cMATRA holders can't vote on such things yet. The supply, all sub-buckets, eligibility and redemption rates are unchanged.
 
 **What changed in 4.6 (December 28, 2026):** there will be no separate role for attestors on mainnet, and no rewards for them in cMATRA. Nobody has earned anything as an attestor on mainnet so far. The 65,000,000 cMATRA of the Attestor Emissions go to Validator Emissions, which grow from 150,000,000 to 215,000,000 cMATRA. Flux Point Labs decided both ([what changed](#change-of-december-28-2026)). The supply, the total reserve, the other sub-buckets, eligibility and redemption rates are unchanged.
 

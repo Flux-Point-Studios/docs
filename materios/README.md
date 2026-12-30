@@ -73,7 +73,7 @@ Materios Chain          Cardano L1
 - **Genesis hash**: `0x045fc1e5e730b19f25bdc6371eb6cf0821609456d67243fb6a11442b1d595836`
 - **Runtime version**: spec **244**, transaction version **7**
 - **Block 1**: `0xb4542fabf6ab8edd0a2582f7819bdf08e905c605cbd0547a81b20f996a284ddd`, 20 December 2026, 22:41:06 UTC
-- **Validators**: 4 permissioned seats, D-parameter `(4, 0)`; 3 author blocks until the fourth seat moves to a new host
+- **Validators**: 4 permissioned seats, D-parameter `(4, 0)`
 - **Governance**: 2-of-3 multisig sudo, 2-of-2 guardian
 - **Details**: [Mainnet Genesis](mainnet-genesis.md). The public RPC, the bootnodes and the raw chain spec will be published together.
 
