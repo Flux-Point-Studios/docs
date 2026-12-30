@@ -396,13 +396,13 @@ Yes, and they do different jobs. cMATRA is the network token, with the fixed 1B 
 
 From the **Validator Emissions sub-bucket** within the Network Incentives Reserve: 115M cMATRA at genesis, 150M since December 27, 2026 ([what changed](README.md#change-of-december-27-2026)), and 215M (21.5% of supply) since December 28, 2026 ([what changed](README.md#change-of-december-28-2026)). MOTRA fees are consumed on use and pay no one, so they fund no rewards.
 
-On December 28, 2026, Flux Point Labs decided the rule for Materios mainnet, because cMATRA holders can't vote on such things yet.
+On December 28, 2026, Flux Point Labs decided the rule for Materios mainnet, because cMATRA holders can't vote on such things yet. On December 29 it decided that its own stake pool TALOS earns by the same rule. Before that, this page said that none of the four seats that Flux Point Labs runs earns anything.
 
-* **Who earns:** Outside validators, from their first mainnet block. Flux Point Labs' own four seats earn none of it. No outside validator is running on mainnet yet. They are added one at a time, without fixed dates ([apply here](https://materios.network/validators)). For now only stake pools can get a seat. Later there will also be places for small validators without a stake pool.
-* **How much:** At most 5 cMATRA for each block an outside validator makes. The yearly limit can lower that rate.
+* **Who earns:** Outside validators, from their first mainnet block. Three of the four seats that Flux Point Labs runs earn none of it. The fourth will belong to our stake pool TALOS once that link is public on Cardano. TALOS is then paid by the same rules as any other pool: its ADA delegators get 97.5 percent, and we keep the lowest fee, 2.5 percent. Its blocks count at the earliest from the five-day period in which the first seat of another pool opens. No outside validator is running on mainnet yet. They are added one at a time, without fixed dates ([apply here](https://materios.network/validators)). For now only stake pools can get a seat. Later there will also be places for small validators without a stake pool.
+* **How much:** At most 5 cMATRA for each block that an outside validator or TALOS makes. The yearly limit can lower that rate.
 * **Work and stake:** Half of the rate is for the work. The other half grows with the ADA staked with the validator's pool and is paid in full from 1 million ADA, so 500,000 ADA bring half of it. The stake is the active stake of the Cardano epoch in which the block is made. A pool's ADA counts once: for full pay on two validators, a pool would need 2 million ADA. For now each pool gets one seat. What isn't paid stays in the reserve.
 * **Yearly limit:** At most a tenth of what is left in the reserve per year. A month here is 30 days, and a year is twelve of them. A month can cost one 120th of what is left when it begins. From the full reserve of 215,000,000 cMATRA that is about 1,791,667 in the first month at most, and less than 21,500,000 in the first year. The rule can't empty the reserve, because at least nine tenths of it are left after each year.
-* **Rate:** A month has six periods of five days, each as long as a Cardano epoch, and each period has a sixth of the month's limit. When a period is over, its part is divided by all block slots that outside validators had in it. That is the rate, and it is never more than 5 cMATRA. Nobody sets it, and anyone can work it out from the chain. A missed block makes nobody else's worth more.
+* **Rate:** A month has six periods of five days, each as long as a Cardano epoch, and each period has a sixth of the month's limit. When a period is over, its part is divided by all block slots that outside validators and TALOS had in it. That is the rate, and it is never more than 5 cMATRA. Nobody sets it, and anyone can work it out from the chain. A missed block makes nobody else's worth more.
 * **Payout:** Rewards will be paid in arrears, at first monthly, in cMATRA on Cardano. Pay waits at least ten days, so that a fault can be shown before it goes out. The first payout has no date yet. Blocks made before it count, with the exceptions below.
 * **What can be lost:** A turn without a block brings nothing, and nothing that a validator already has is taken for it.
   * **An owner who isn't proven:** The blocks bring only the half for the work. That half is held and is paid once the owner is proven, for up to 73 Cardano epochs, which is one year. After that it is lost. The other half isn't made up for. An owner who is proven before the first block loses nothing.
@@ -412,17 +412,18 @@ On December 28, 2026, Flux Point Labs decided the rule for Materios mainnet, bec
 
   How blocks are counted, and every case that can cost pay, is published before the first payout.
 * **Pools and delegators:** Each pool sets its own public fee, at least 2.5 percent. It can declare a flat fee instead, which is never less than 2.5 percent. The rest goes to its ADA delegators by stake (Q39a).
-* **Before a seat opens:** A seat on the permissioned list opens only after the validator is linked to its pool and the payout address is checked. To open the seat, the pool's cold key may have to sign. It does so on the operator's offline machine and never leaves it. No stake or pledge is locked.
+* **Before an outside seat opens:** An outside seat on the permissioned list opens only after the validator is linked to its pool and the payout address is checked. To open the seat, the pool's cold key may have to sign. It does so on the operator's offline machine and never leaves it. No stake or pledge is locked.
 * **Address:** Before the first payout, the validators' reserve moves to its own public address, so anyone can check it.
 
-This is what a block brings in the first month, with Flux Point Labs' own four seats, the full reserve and one seat for each pool:
+This is what a block brings in the first month, with three seats of Flux Point Labs that earn nothing, the full reserve and one seat for each pool:
 
-| Outside validators | cMATRA for each block, from 1 million ADA | cMATRA for each block, with 500,000 ADA |
+| Validators that earn, TALOS included | cMATRA for each block, from 1 million ADA | cMATRA for each block, with 500,000 ADA |
 |---|---|---|
-| 1 to 19 | 5 | 3.75 |
-| 20 | about 4.98 | about 3.73 |
-| 24 | about 4.84 | about 3.63 |
-| 28, the most there is room for | about 4.74 | about 3.55 |
+| 1 to 14 | 5 | 3.75 |
+| 15 | about 4.98 | about 3.73 |
+| 18 | about 4.84 | about 3.63 |
+| 21 | about 4.74 | about 3.55 |
+| 29, the most there is room for | about 4.58 | about 3.43 |
 
 What the blocks have earned lowers the limit of the months after, so a block can bring less later.
 
@@ -434,7 +435,7 @@ There are no separate rewards for attestors. This page had promised them cMATRA 
 
 ### 39a. How do Cardano SPO delegators earn cMATRA?
 
-Through cross-validation, Cardano stake pool operators participate in Materios consensus alongside dedicated Materios validators. Once the program launches, delegators to participating pools will receive cMATRA from the Validator Emissions sub-bucket in proportion to their stake, for the security their delegation provides. The program follows the rule in Q39 and is not live yet: no pool earns it today, and the first payout has no date. Whether delegators of Flux Point's own pool TALOS take part is not decided yet.
+Through cross-validation, Cardano stake pool operators participate in Materios consensus alongside dedicated Materios validators. Once the program launches, delegators to participating pools will receive cMATRA from the Validator Emissions sub-bucket in proportion to their stake, for the security their delegation provides. The program follows the rule in Q39 and is not live yet: no pool earns it today, and the first payout has no date. Delegators of Flux Point's own pool TALOS take part by the same rules.
 
 * **Source:** The Validator Emissions sub-bucket inside the Network Incentives Reserve: 215,000,000 cMATRA (21.5% of total supply) since December 28, 2026, and 115,000,000 at genesis.
 * **Rationale:** Cross-validation (Minotaur) means SPO delegators directly secure the Materios network. Distributing validator rewards to them is the sub-bucket doing its job.

@@ -80,7 +80,7 @@ Preprod runs the same codebase, pallets and protocols as mainnet. The previous s
 | MOTRA fee token | Done | Non-transferable capacity token with generation and decay; generated from test MATRA on preprod |
 | cMATRA token merger | Window closed | 7 legacy Cardano assets → cMATRA; public redemption ran May 28 – December 4, 2026 ([details](https://docs.fluxpointstudios.com/materios-partner-chain/cmatra-token-merger)) |
 | cMATRA → MOTRA generation | Planned | Holders register a Cardano stake credential to a Materios account; cMATRA held there generates MOTRA. No bridge. |
-| Validator rewards | Rule decided | At most 5 cMATRA per block for outside validators, within a yearly limit: half for the work, half by the ADA staked with their pool. Decided on 28 December 2026, and the first payout has no date yet ([FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded)) |
+| Validator rewards | Rule decided | At most 5 cMATRA per block for outside validators and our stake pool TALOS, within a yearly limit: half for the work, half by the ADA staked with their pool. Decided on 28 December 2026, and the first payout has no date yet ([FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded)) |
 
 ***
 
@@ -104,7 +104,7 @@ See the full merger specification: [cMATRA Token Merger](https://docs.fluxpoints
 
 ### 2. Validator Rewards
 
-On 28 December 2026 Flux Point Labs decided the rule, because cMATRA holders can't vote on such things yet. Outside validators earn at most 5 cMATRA for each block they make on mainnet. Half is for the work, and the other half grows with the ADA staked with the validator's pool and is paid in full from 1 million ADA. The yearly limit is at most a tenth of what is left in the Validator Emissions reserve, so the rate can drop below 5, for example when more validators join. Flux Point Labs' own four seats earn none of it. The rule is in [FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded). Before the first payout, which has no date yet, the reserve moves to its own public address.
+On 28 December 2026 Flux Point Labs decided the rule, because cMATRA holders can't vote on such things yet. Outside validators earn at most 5 cMATRA for each block they make on mainnet. Half is for the work, and the other half grows with the ADA staked with the validator's pool and is paid in full from 1 million ADA. The yearly limit is at most a tenth of what is left in the Validator Emissions reserve, so the rate can drop below 5, for example when more validators join. Three of the four seats that Flux Point Labs runs earn none of it. The fourth will belong to our stake pool TALOS once that link is public on Cardano. TALOS is then paid by the same rules as any other pool: its ADA delegators get 97.5 percent, and we keep the lowest fee, 2.5 percent. Its blocks count at the earliest from the five-day period in which the first seat of another pool opens. The rule is in [FAQ Q39](cmatra-token-merger/faq.md#id-39.-how-are-validators-expected-to-be-rewarded). Before the first payout, which has no date yet, the reserve moves to its own public address.
 
 Earlier versions of this page planned to pay validators by stake alone and named a yearly target for each of them. The rule takes the place of both. Stake also decides how a pool's delegators share the rewards.
 

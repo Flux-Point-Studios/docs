@@ -22,11 +22,11 @@ description: >-
 
 ### Validator rewards, decided on December 28, 2026
 
-This is the rule for outside validators on Materios mainnet. Flux Point Labs decided it, because cMATRA holders can't vote on such things yet.
+This is the rule for outside validators on Materios mainnet. Flux Point Labs decided it, because cMATRA holders can't vote on such things yet. On December 29 it decided that its own stake pool TALOS earns by the same rule.
 
-* Outside validators earn at most 5 cMATRA for each block they make, from their first mainnet block. Flux Point Labs' own four seats earn none of it.
+* Outside validators earn at most 5 cMATRA for each block they make, from their first mainnet block. Three of the four seats that Flux Point Labs runs earn none of it. The fourth will belong to our stake pool TALOS once that link is public on Cardano. TALOS is then paid by the same rules as any other pool: its ADA delegators get 97.5 percent, and we keep the lowest fee, 2.5 percent. Its blocks count at the earliest from the five-day period in which the first seat of another pool opens.
 * Half of that is for the work. The other half grows with the ADA staked with the validator's pool and is paid in full from 1 million ADA.
-* There is a yearly limit: at most a tenth of what is left in the Validator Emissions reserve. So the rate can drop below 5, for example when more validators join. It is worked out after every five days, from the block slots that outside validators had.
+* There is a yearly limit: at most a tenth of what is left in the Validator Emissions reserve. So the rate can drop below 5, for example when more validators join. It is worked out after every five days, from the block slots that outside validators and TALOS had.
 * Rewards will be paid in arrears on Cardano, at first monthly. The first payout has no date yet. Blocks made before it count, with the exceptions in [FAQ Q39](faq.md#id-39.-how-are-validators-expected-to-be-rewarded).
 * Each pool sets its own public fee, at least 2.5 percent. The rest goes to its ADA delegators by stake. This replaces the fixed rate per ADA and the start and end dates that the FAQ had announced.
 * Validator Emissions grow from 115,000,000 to 215,000,000 cMATRA. 35,000,000 of that were still unclaimed in the Public Redemption Pool when the window closed on December 4, 2026. The other 65,000,000 had been set aside for attestors. There will be no separate role and no rewards for attestors on mainnet, and nobody has earned anything as one there so far. The supply and the other sub-buckets stay the same. Before the first payout, the reserve moves to its own public address, so anyone can check it.
